@@ -1,0 +1,6 @@
+# Raw loose video recordings in root
+Recording*.mp4
+WhatsApp*.mp4
+*.tmp
+*.log
+.system_generated/

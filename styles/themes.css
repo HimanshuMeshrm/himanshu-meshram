@@ -1,0 +1,24 @@
+/* Minimal Dark & Neon Orange Gamer Cyber Theme */
+:root {
+  /* Permanent Brand Theme: Neon Orange & Deep Matte Obsidian */
+  --bg-primary: #070709;
+  --bg-secondary: #0e0e12;
+  --bg-tertiary: #16161c;
+  --bg-card: rgba(14, 14, 18, 0.88);
+  --bg-card-hover: rgba(22, 22, 28, 0.95);
+  --border-color: rgba(255, 107, 0, 0.18);
+  --border-glow: rgba(255, 107, 0, 0.6);
+  --accent-primary: #ff6b00;
+  --accent-secondary: #00d2ff;
+  --accent-tertiary: #ffa600;
+  --text-primary: #ffffff;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  --hud-grid: rgba(255, 107, 0, 0.035);
+  --font-display: 'Orbitron', 'Rajdhani', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --cursor-color: #ff6b00;
+  --shadow-glow: 0 0 30px rgba(255, 107, 0, 0.35);
+  --badge-bg: rgba(255, 107, 0, 0.12);
+}

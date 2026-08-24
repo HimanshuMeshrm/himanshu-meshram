@@ -1,0 +1,304 @@
+/**
+ * Himanshu Meshram - Mobile Game Showcase & GDD Controller
+ * Stasis Run (Freeze Run) Gameplay Showcase
+ */
+
+class MobileShowcaseController {
+  constructor() {
+    this.video = document.getElementById('stasis-gameplay-video');
+    this.phoneContainer = document.getElementById('stasis-phone-mockup');
+    this.playBtn = document.getElementById('btn-phone-play');
+    this.freezeBtn = document.getElementById('btn-phone-freeze');
+    this.audioBtn = document.getElementById('btn-phone-audio');
+    this.restartBtn = document.getElementById('btn-phone-restart');
+
+    // GDD Modal elements
+    this.openGddBtns = document.querySelectorAll('.btn-open-gdd-modal');
+    this.gddModal = document.getElementById('gdd-modal-overlay');
+    this.closeGddBtn = document.getElementById('btn-close-gdd-modal');
+
+    this.isFrozen = false;
+    this.init();
+  }
+
+  init() {
+    this.bindVideoControls();
+    this.bindGddModal();
+  }
+
+  bindVideoControls() {
+    if (!this.video) return;
+
+    // Auto-play muted loop on page load
+    this.video.play().catch(() => {
+      console.log("Autoplay waiting for user interaction");
+    });
+
+    // Play / Pause toggle
+    if (this.playBtn) {
+      this.playBtn.addEventListener('click', () => {
+        if (this.video.paused) {
+          this.video.play();
+          this.playBtn.innerHTML = '⏸️ PAUSE';
+          this.playBtn.classList.add('active');
+        } else {
+          this.video.pause();
+          this.playBtn.innerHTML = '▶️ PLAY';
+          this.playBtn.classList.remove('active');
+        }
+        if (window.soundFX) window.soundFX.playClick();
+      });
+    }
+
+    // Freeze Time Simulation Toggle
+    if (this.freezeBtn) {
+      this.freezeBtn.addEventListener('click', () => {
+        this.toggleTimeFreeze();
+      });
+
+      // Also allow holding on the phone screen itself to freeze time (just like the real mobile game!)
+      if (this.phoneContainer) {
+        this.phoneContainer.addEventListener('mousedown', () => this.setTimeFreeze(true));
+        window.addEventListener('mouseup', () => this.setTimeFreeze(false));
+        this.phoneContainer.addEventListener('touchstart', (e) => {
+          e.preventDefault();
+          this.setTimeFreeze(true);
+        }, { passive: false });
+        window.addEventListener('touchend', () => this.setTimeFreeze(false));
+      }
+    }
+
+    // Audio SFX Toggle
+    if (this.audioBtn) {
+      this.audioBtn.addEventListener('click', () => {
+        this.video.muted = !this.video.muted;
+        this.audioBtn.classList.toggle('active', !this.video.muted);
+        this.audioBtn.innerHTML = this.video.muted ? '🔇 MUTED' : '🔊 AUDIO';
+        if (window.soundFX) window.soundFX.playClick();
+      });
+    }
+
+    // Restart Video
+    if (this.restartBtn) {
+      this.restartBtn.addEventListener('click', () => {
+        this.video.currentTime = 0;
+        this.video.play();
+        if (window.soundFX) window.soundFX.playClick();
+      });
+    }
+  }
+
+  setTimeFreeze(freeze) {
+    if (!this.video || !this.phoneContainer) return;
+    this.isFrozen = freeze;
+    if (freeze) {
+      this.video.playbackRate = 0.08; // Dramatic ultra slow motion
+      this.phoneContainer.classList.add('freeze-active');
+      if (this.freezeBtn) {
+        this.freezeBtn.classList.add('active');
+        this.freezeBtn.innerHTML = '❄️ TIME FROZEN';
+      }
+      if (window.soundFX) window.soundFX.playLaser();
+    } else {
+      this.video.playbackRate = 1.0;
+      this.phoneContainer.classList.remove('freeze-active');
+      if (this.freezeBtn) {
+        this.freezeBtn.classList.remove('active');
+        this.freezeBtn.innerHTML = '❄️ FREEZE TIME';
+      }
+      if (window.soundFX) window.soundFX.playClick();
+    }
+  }
+
+  toggleTimeFreeze() {
+    this.setTimeFreeze(!this.isFrozen);
+  }
+
+  bindGddModal() {
+    if (this.openGddBtns) {
+      this.openGddBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          if (this.gddModal) {
+            this.gddModal.classList.add('open');
+            document.body.style.overflow = 'hidden';
+            if (window.soundFX) window.soundFX.playPowerUp();
+          }
+        });
+      });
+    }
+
+    if (this.closeGddBtn && this.gddModal) {
+      this.closeGddBtn.addEventListener('click', () => {
+        this.gddModal.classList.remove('open');
+        document.body.style.overflow = '';
+        if (window.soundFX) window.soundFX.playClick();
+      });
+
+      this.gddModal.addEventListener('click', (e) => {
+        if (e.target === this.gddModal) {
+          this.gddModal.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+      });
+    }
+
+    // Don't Look Back GDD Modal
+    const openDlbGddBtns = document.querySelectorAll('.btn-open-dont-look-back-gdd');
+    const dlbGddModal = document.getElementById('dont-look-back-gdd-modal');
+    const closeDlbGddBtn = document.getElementById('btn-close-dont-look-back-gdd');
+
+    if (openDlbGddBtns) {
+      openDlbGddBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          if (dlbGddModal) {
+            dlbGddModal.classList.add('open');
+            document.body.style.overflow = 'hidden';
+            if (window.soundFX) window.soundFX.playPowerUp();
+          }
+        });
+      });
+    }
+
+    if (closeDlbGddBtn && dlbGddModal) {
+      closeDlbGddBtn.addEventListener('click', () => {
+        dlbGddModal.classList.remove('open');
+        document.body.style.overflow = '';
+        if (window.soundFX) window.soundFX.playClick();
+      });
+
+      dlbGddModal.addEventListener('click', (e) => {
+        if (e.target === dlbGddModal) {
+          dlbGddModal.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+      });
+    }
+
+    // UE5 Don't Look Back Video Controls
+    const ue5Video = document.getElementById('dont-look-back-video');
+    const ue5PlayBtn = document.getElementById('btn-ue5-play');
+    const ue5AudioBtn = document.getElementById('btn-ue5-audio');
+    const ue5RestartBtn = document.getElementById('btn-ue5-restart');
+
+    if (ue5Video) {
+      ue5Video.play().catch(() => {
+        console.log("UE5 Autoplay waiting for interaction");
+      });
+
+      if (ue5PlayBtn) {
+        ue5PlayBtn.addEventListener('click', () => {
+          if (ue5Video.paused) {
+            ue5Video.play();
+            ue5PlayBtn.innerHTML = '⏸️ PAUSE';
+            ue5PlayBtn.classList.add('active');
+          } else {
+            ue5Video.pause();
+            ue5PlayBtn.innerHTML = '▶️ PLAY';
+            ue5PlayBtn.classList.remove('active');
+          }
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+
+      if (ue5AudioBtn) {
+        ue5AudioBtn.addEventListener('click', () => {
+          ue5Video.muted = !ue5Video.muted;
+          ue5AudioBtn.classList.toggle('active', !ue5Video.muted);
+          ue5AudioBtn.innerHTML = ue5Video.muted ? '🔇 MUTED' : '🔊 AUDIO';
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+
+      if (ue5RestartBtn) {
+        ue5RestartBtn.addEventListener('click', () => {
+          ue5Video.currentTime = 0;
+          ue5Video.play();
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+    }
+
+    // Time Shards GDD Modal
+    const openTsGddBtns = document.querySelectorAll('.btn-open-time-shards-gdd');
+    const tsGddModal = document.getElementById('time-shards-gdd-modal');
+    const closeTsGddBtn = document.getElementById('btn-close-time-shards-gdd');
+
+    if (openTsGddBtns) {
+      openTsGddBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          if (tsGddModal) {
+            tsGddModal.classList.add('open');
+            document.body.style.overflow = 'hidden';
+            if (window.soundFX) window.soundFX.playPowerUp();
+          }
+        });
+      });
+    }
+
+    if (closeTsGddBtn && tsGddModal) {
+      closeTsGddBtn.addEventListener('click', () => {
+        tsGddModal.classList.remove('open');
+        document.body.style.overflow = '';
+        if (window.soundFX) window.soundFX.playClick();
+      });
+
+      tsGddModal.addEventListener('click', (e) => {
+        if (e.target === tsGddModal) {
+          tsGddModal.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+      });
+    }
+
+    // Time Shards Video Controls
+    const tsVideo = document.getElementById('time-shards-video');
+    const tsPlayBtn = document.getElementById('btn-ts-play');
+    const tsAudioBtn = document.getElementById('btn-ts-audio');
+    const tsRestartBtn = document.getElementById('btn-ts-restart');
+
+    if (tsVideo) {
+      tsVideo.play().catch(() => {
+        console.log("Time Shards Autoplay waiting for interaction");
+      });
+
+      if (tsPlayBtn) {
+        tsPlayBtn.addEventListener('click', () => {
+          if (tsVideo.paused) {
+            tsVideo.play();
+            tsPlayBtn.innerHTML = '⏸️ PAUSE';
+            tsPlayBtn.classList.add('active');
+          } else {
+            tsVideo.pause();
+            tsPlayBtn.innerHTML = '▶️ PLAY';
+            tsPlayBtn.classList.remove('active');
+          }
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+
+      if (tsAudioBtn) {
+        tsAudioBtn.addEventListener('click', () => {
+          tsVideo.muted = !tsVideo.muted;
+          tsAudioBtn.classList.toggle('active', !tsVideo.muted);
+          tsAudioBtn.innerHTML = tsVideo.muted ? '🔇 MUTED' : '🔊 AUDIO';
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+
+      if (tsRestartBtn) {
+        tsRestartBtn.addEventListener('click', () => {
+          tsVideo.currentTime = 0;
+          tsVideo.play();
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+    }
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  window.mobileShowcase = new MobileShowcaseController();
+});

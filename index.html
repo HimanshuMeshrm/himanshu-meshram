@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Himanshu Meshram | Game Programmer & Unity Developer</title>
+  <meta name="description" content="Portfolio of Himanshu Meshram — Game Programmer & Unity Developer. Game Development student specializing in gameplay programming, AI state machines, object pooling, and systems design." />
+  <meta name="author" content="Himanshu Meshram" />
+  <meta name="keywords" content="Himanshu Meshram, Game Programmer, Unity Developer, Gameplay Programmer, C#, C++, Game Development Portfolio, Seamedu" />
+
+  <!-- OpenGraph / Social Metadata -->
+  <meta property="og:title" content="Himanshu Meshram | Game Programmer & Unity Developer Portfolio" />
+  <meta property="og:description" content="Gameplay programming, AI systems, custom physics, and interactive experiences built with Unity & C#." />
+  <meta property="og:type" content="website" />
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="styles/themes.css" />
+  <link rel="stylesheet" href="styles/animations.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Ambient VFX Layers -->
+  <div class="bg-grid-overlay"></div>
+  <div class="bg-vignette"></div>
+  <div class="crt-overlay"></div>
+
+  <!-- Custom Game Cursor -->
+  <div id="custom-cursor">
+    <div class="cursor-ring"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-reticle-top"></div>
+    <div class="cursor-reticle-bottom"></div>
+    <div class="cursor-reticle-left"></div>
+    <div class="cursor-reticle-right"></div>
+  </div>
+
+  <!-- Fixed Top HUD Header (Minimalist & Gamer) -->
+  <header class="game-hud-header">
+    <a href="#hero-section" class="hud-brand">
+      <span class="hud-brand-symbol">&lt;/&gt;</span>
+      <span class="brand-name">HIMANSHU</span>
+    </a>
+
+    <!-- Clean Navigation -->
+    <nav class="hud-nav">
+      <a href="#hero-section" class="nav-link active">HOME</a>
+      <a href="#projects-section" class="nav-link">PROJECTS</a>
+      <a href="#skills-section" class="nav-link">SKILLS</a>
+      <a href="#specializations-section" class="nav-link">SPECIALIZATIONS</a>
+      <a href="#arcade-section" class="nav-link">PLAYABLE</a>
+      <a href="#about-section" class="nav-link">ABOUT</a>
+      <a href="#contact-section" class="nav-link">CONTACT</a>
+    </nav>
+
+    <!-- Sleek Action Controls -->
+    <div class="hud-actions">
+      <button id="btn-audio-toggle" class="hud-icon-btn active" title="Sound Effects (Web Audio API)">
+        🔊
+      </button>
+      <button id="btn-music-toggle" class="hud-icon-btn" title="Toggle Ambient Synth">
+        🎵
+      </button>
+      <button id="btn-crt-toggle" class="hud-icon-btn" title="Toggle CRT Scanlines">
+        📺
+      </button>
+      <button id="btn-console-toggle" class="hud-icon-btn" title="Developer Cheat Console (~)">
+        ⌨️
+      </button>
+      <button id="btn-mobile-menu" class="hud-icon-btn mobile-menu-toggle" title="Toggle Navigation Menu" aria-label="Toggle Navigation Menu">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION (REAL PHOTO CUTOUT & REFERENCE COMPOSITION) -->
+  <section id="hero-section" class="hero-section">
+    <div class="hero-grid">
+      <!-- Left Column: Typography & CTAs -->
+      <div>
+        <h1 class="hero-headline">
+          HIMANSHU <span class="highlight-orange">MESHRAM</span>
+        </h1>
+        <span class="hero-role-tag">GAME PROGRAMMER | UNITY & UNREAL ENGINE 5</span>
+
+        <p class="hero-subtitle">
+          Game Development student specializing in gameplay programming, AI state machines, object pooling, and systems architecture across <strong>Unity (C#)</strong> and <strong>Unreal Engine 5 (Blueprints)</strong>.
+        </p>
+
+        <!-- Primary Action Buttons -->
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="#projects-section" class="cyber-btn">
+            VIEW MY GAMES 🕹️
+          </a>
+          <button id="btn-hero-resume" class="cyber-btn btn-secondary">
+            DOWNLOAD RESUME 📄
+          </button>
+        </div>
+
+        <!-- Social Links Strip -->
+        <div class="hero-social-strip">
+          <span class="hero-social-label">LET'S CONNECT</span>
+          <div class="hero-social-icons">
+            <a href="https://github.com/HimanshuMeshrm" target="_blank" class="hero-social-btn" title="GitHub">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/himanshu-meshram-2782b4313/" target="_blank" class="hero-social-btn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="https://himanshumeshrm.itch.io/" target="_blank" class="hero-social-btn" title="Itch.io">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                <path d="M2.5 4.5A2.5 2.5 0 0 0 0 7v9.5a2.5 2.5 0 0 0 2.5 2.5h19a2.5 2.5 0 0 0 2.5-2.5V7a2.5 2.5 0 0 0-2.5-2.5h-19zm4 4.5h2v2h2v2H8.5v2H6.5v-2H4.5v-2h2v-2zm11 1a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm-3 3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/>
+              </svg>
+              <span>Itch.io</span>
+            </a>
+
+            <a href="https://www.youtube.com/@GameDevHimshu" target="_blank" class="hero-social-btn" title="YouTube">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              <span>YouTube</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Real Photo Cutout + Glowing Neon Diamond Halo + Floating Code Card -->
+      <div class="hero-visual-stage">
+        <div class="hero-halo-glow"></div>
+        <div class="hero-neon-diamond"></div>
+
+        <!-- Real Authentic Cutout Image -->
+        <div class="hero-portrait-cutout">
+          <img id="hero-real-photo" src="assets/himanshu_real_cutout.png" alt="Himanshu Meshram - Game Programmer" />
+        </div>
+
+        <!-- Floating Code Card on Right -->
+        <div class="hero-floating-code">
+          <div><span class="code-keyword">const</span> dev = {</div>
+          <div style="padding-left: 0.75rem;">
+            name: <span class="code-str">"Himanshu"</span>,<br>
+            role: <span class="code-str">"Game Programmer"</span>,<br>
+            engine: <span class="code-str">"Unity 6 / C#"</span>,<br>
+            focus: <span class="code-str">"Gameplay & AI"</span>,<br>
+            code: <span class="code-val">"Modular, Performant"</span>
+          </div>
+          <div>};</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. FEATURED PROJECTS (ALL PROJECTS IN ONE PLACE) -->
+  <section id="projects-section" style="padding-top: 3rem; padding-bottom: 2.5rem;">
+    <div class="section-tag">PORTFOLIO SPOTLIGHT</div>
+    <h2 class="section-title">FEATURED GAME PROJECTS</h2>
+    <p class="section-desc">
+      Original game releases, gameplay systems programming, and technical architecture. Inspect gameplay video captures, interactive time mechanics, and complete Game Concept Documents below.
+    </p>
+
+    <!-- Premier Spotlight: Stasis Run -->
+    <div class="mobile-showcase-grid" style="margin-bottom: 3.5rem;">
+      <!-- Left Column: Interactive Cyber Smartphone Frame & Video Player -->
+      <div class="cyber-phone-container">
+        <div id="stasis-phone-mockup" class="cyber-phone-mockup">
+          <div class="phone-speaker-notch"></div>
+          <div class="phone-camera-punch"></div>
+          
+          <div class="phone-video-screen">
+            <video id="stasis-gameplay-video" class="phone-gameplay-video" src="assets/videos/stasis_run_gameplay.mp4" poster="assets/stasis_run_thumbnail.jpg" loop playsinline muted autoplay></video>
+            
+            <div class="freeze-fx-overlay"></div>
+            <div class="freeze-badge-indicator">❄️ TIME FROZEN (0.08x)</div>
+          </div>
+        </div>
+
+        <!-- Phone Cyber Controls -->
+        <div class="phone-controls-bar">
+          <button id="btn-phone-play" class="phone-ctrl-btn active" title="Play / Pause Video">
+            ⏸️ PAUSE
+          </button>
+          <button id="btn-phone-freeze" class="phone-ctrl-btn freeze-btn" title="Simulate In-Game Time Freeze Mechanic">
+            ❄️ FREEZE TIME
+          </button>
+          <button id="btn-phone-audio" class="phone-ctrl-btn" title="Toggle Sound">
+            🔇 MUTED
+          </button>
+          <button id="btn-phone-restart" class="phone-ctrl-btn" title="Restart Gameplay Loop">
+            🔄 REPLAY
+          </button>
+        </div>
+        <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted); text-align: center;">
+          💡 <em>Tip: Hold click/touch on the phone screen to freeze time!</em>
+        </span>
+      </div>
+
+      <!-- Right Column: GDD Deep Dive & Interactive Pillars -->
+      <div class="cyber-card" style="padding: 2.25rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <span class="tech-pill" style="border-color: var(--accent-primary); color: var(--accent-primary);">🎮 Unity 3D</span>
+            <span class="tech-pill" style="border-color: var(--accent-secondary); color: var(--accent-secondary);">📱 Android Mobile</span>
+            <span class="tech-pill" style="border-color: #39ff14; color: #39ff14;">⚡ 60 FPS Locked</span>
+            <span class="tech-pill">🧠 Solo Design & Code</span>
+          </div>
+          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-tertiary);">GDD VERIFIED ✓</span>
+        </div>
+
+        <h3 style="font-family: var(--font-display); font-size: 1.35rem; color: var(--text-primary); margin-bottom: 0.75rem;">
+          Stasis Run // High Concept & Core Mechanics
+        </h3>
+        <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
+          Instead of controlling movement direction, the player automatically accelerates forward and controls <strong>time itself</strong>. Holding the screen freezes time and obstacles to let the player analyze safe timing gaps; releasing the screen resumes forward movement.
+        </p>
+
+        <!-- 4 GDD Highlight Cards -->
+        <div class="gdd-features-grid">
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">⏱️</div>
+            <h4 class="gdd-feature-title">One-Touch Time Freeze</h4>
+            <p class="gdd-feature-desc">Tap & hold screen freezes time via <code>Time.timeScale</code>. Zero directional steering keeps 100% focus on pure temporal timing.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">⚡</div>
+            <h4 class="gdd-feature-title">Energy Tension System</h4>
+            <p class="gdd-feature-desc">Freezing consumes energy; releasing regenerates it. If energy drops to 0%, time forcibly unfreezes, preventing stalling.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">🚧</div>
+            <h4 class="gdd-feature-title">Deterministic Obstacles</h4>
+            <p class="gdd-feature-desc">Left/right sliding blocks, rotating hammer arms, and sliding gates engineered with always-fair safe passage windows.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">📈</div>
+            <h4 class="gdd-feature-title">Progressive Difficulty</h4>
+            <p class="gdd-feature-desc">Continuous score based on survival time and distance. Intensity escalates via faster hazard speeds and tighter energy drain.</p>
+          </div>
+        </div>
+
+        <!-- Action / Download Buttons -->
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+          <a href="assets/docs/STASIS_RUN_GAME_CONCEPT_DOCUMENT.docx" download="STASIS_RUN_GAME_CONCEPT_DOCUMENT.docx" class="cyber-btn" style="background: rgba(0, 210, 255, 0.15); border-color: #00d2ff; color: #00d2ff; text-decoration: none;">
+            DOWNLOAD GDD (.DOCX) 📄
+          </a>
+          <button class="cyber-btn btn-secondary btn-open-gdd-modal">
+            READ GDD ONLINE 📖
+          </button>
+          <a href="https://himanshumeshrm.itch.io/" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            PLAY ON ITCH.IO 🕹️
+          </a>
+          <a href="https://github.com/HimanshuMeshrm" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            GITHUB REPO 💻
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Premier Spotlight 2: Don't Look Back (Unreal Engine 5 Horror) -->
+    <div class="mobile-showcase-grid" style="margin-bottom: 3.5rem;">
+      <!-- Left Column: Desktop Cinema Frame & Video Player -->
+      <div class="cyber-phone-container">
+        <div class="cyber-desktop-mockup" style="border: 2px solid rgba(255, 60, 60, 0.4); border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 0 30px rgba(255, 60, 60, 0.15);">
+          <div style="background: #111; padding: 0.5rem 0.8rem; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1);">
+            <div style="display: flex; gap: 6px;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #ff5f56; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #ffbd2e; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #27c93f; display: inline-block;"></span>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #ff5555;">UNREAL ENGINE 5.x // PC VIEWPORT</span>
+          </div>
+          
+          <div style="position: relative; width: 100%; aspect-ratio: 16/9; background: #000;">
+            <video id="dont-look-back-video" class="phone-gameplay-video" src="assets/videos/dont_look_back_gameplay.mp4" poster="assets/dont_look_back_thumbnail.jpg" loop playsinline muted autoplay style="width: 100%; height: 100%; object-fit: cover;"></video>
+            <div class="ue5-badge-indicator" style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.75); border: 1px solid #ff3c3c; color: #ff5555; padding: 0.25rem 0.6rem; font-family: var(--font-mono); font-size: 0.72rem; border-radius: 4px;">🔴 LIVE HORROR RECORDING</div>
+          </div>
+        </div>
+
+        <!-- Desktop Controls Bar -->
+        <div class="phone-controls-bar" style="margin-top: 0.75rem;">
+          <button id="btn-ue5-play" class="phone-ctrl-btn active" title="Play / Pause Video">
+            ⏸️ PAUSE
+          </button>
+          <button id="btn-ue5-audio" class="phone-ctrl-btn" title="Toggle Sound">
+            🔇 MUTED
+          </button>
+          <button id="btn-ue5-restart" class="phone-ctrl-btn" title="Restart Gameplay Loop">
+            🔄 REPLAY
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Column: UE5 GDD Deep Dive & Interactive Pillars -->
+      <div class="cyber-card" style="padding: 2.25rem; border-color: rgba(255, 60, 60, 0.25);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <span class="tech-pill" style="border-color: #ff3c3c; color: #ff5555;">🎮 Unreal Engine 5</span>
+            <span class="tech-pill" style="border-color: var(--accent-primary); color: var(--accent-primary);">⚡ Blueprints Graph</span>
+            <span class="tech-pill" style="border-color: #a855f7; color: #c084fc;">👁️ First-Person Horror</span>
+            <span class="tech-pill">🧠 Solo Design & GDD</span>
+          </div>
+          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #ff5555;">GDD VERIFIED ✓</span>
+        </div>
+
+        <h3 style="font-family: var(--font-display); font-size: 1.35rem; color: var(--text-primary); margin-bottom: 0.75rem;">
+          Don't Look Back // Story & Mechanics
+        </h3>
+        <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
+          A story-driven first-person psychological horror experience built in <strong>Unreal Engine 5</strong>. You awaken trapped inside an abandoned subterranean research facility stalked by an ominous shadow entity. Your only defense: reaching focused <strong>spotlight light safe zones</strong> to stun and halt the creature while navigating to the exit door.
+        </p>
+
+        <!-- 4 GDD Highlight Cards -->
+        <div class="gdd-features-grid">
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">🔦</div>
+            <h4 class="gdd-feature-title">Spotlight Safe Zones</h4>
+            <p class="gdd-feature-desc">Dynamic trigger box collision volumes where light temporarily weakens and halts the pursuing shadow entity.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">👤</div>
+            <h4 class="gdd-feature-title">Shadow Entity AI</h4>
+            <p class="gdd-feature-desc">NavMesh chase behavior with instant-kill contact triggers and aggressive acceleration in Level 2.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">🚪</div>
+            <h4 class="gdd-feature-title">Corridor Progression</h4>
+            <p class="gdd-feature-desc">Environmental narrative pacing, atmospheric door interaction triggers, and seamless level transition loops.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">⚡</div>
+            <h4 class="gdd-feature-title">UE5 Blueprints</h4>
+            <p class="gdd-feature-desc">Complete visual blueprint architecture for player controllers, UMG menus, audio whispers, and lumen lighting.</p>
+          </div>
+        </div>
+
+        <!-- Action / Download Buttons -->
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+          <a href="assets/docs/DONT_LOOK_BACK_GDD.pdf" download="DONT_LOOK_BACK_GDD.pdf" class="cyber-btn" style="background: rgba(255, 60, 60, 0.15); border-color: #ff3c3c; color: #ff5555; text-decoration: none;">
+            DOWNLOAD GDD (.PDF) 📄
+          </a>
+          <button class="cyber-btn btn-secondary btn-open-dont-look-back-gdd">
+            READ GDD ONLINE 📖
+          </button>
+          <a href="https://himanshumeshrm.itch.io/" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            PLAY ON ITCH.IO 🕹️
+          </a>
+          <a href="https://github.com/HimanshuMeshrm" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            GITHUB REPO 💻
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Premier Spotlight 3: Time Shards (3D Isometric Puzzle-Action) -->
+    <div class="mobile-showcase-grid" style="margin-bottom: 3.5rem;">
+      <!-- Left Column: Desktop Cinema Frame & Video Player -->
+      <div class="cyber-phone-container">
+        <div class="cyber-desktop-mockup" style="border: 2px solid rgba(255, 170, 0, 0.4); border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 0 30px rgba(255, 170, 0, 0.15);">
+          <div style="background: #111; padding: 0.5rem 0.8rem; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1);">
+            <div style="display: flex; gap: 6px;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #ff5f56; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #ffbd2e; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #27c93f; display: inline-block;"></span>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #ffbb33;">UNITY 3D // 1080p ISOMETRIC VIEWPORT</span>
+          </div>
+          
+          <div style="position: relative; width: 100%; aspect-ratio: 16/9; background: #000;">
+            <video id="time-shards-video" class="phone-gameplay-video" src="assets/videos/time_shards_gameplay.mp4" poster="assets/time_shards_thumbnail.jpg" loop playsinline muted autoplay style="width: 100%; height: 100%; object-fit: cover;"></video>
+            <div class="ue5-badge-indicator" style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.75); border: 1px solid #ffaa00; color: #ffbb33; padding: 0.25rem 0.6rem; font-family: var(--font-mono); font-size: 0.72rem; border-radius: 4px;">🎮 1080p GAMEPLAY CAPTURE</div>
+          </div>
+        </div>
+
+        <!-- Desktop Controls Bar -->
+        <div class="phone-controls-bar" style="margin-top: 0.75rem;">
+          <button id="btn-ts-play" class="phone-ctrl-btn active" title="Play / Pause Video">
+            ⏸️ PAUSE
+          </button>
+          <button id="btn-ts-audio" class="phone-ctrl-btn" title="Toggle Sound">
+            🔇 MUTED
+          </button>
+          <button id="btn-ts-restart" class="phone-ctrl-btn" title="Restart Gameplay Loop">
+            🔄 REPLAY
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Column: Time Shards GDD Deep Dive & Interactive Pillars -->
+      <div class="cyber-card" style="padding: 2.25rem; border-color: rgba(255, 170, 0, 0.25);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <span class="tech-pill" style="border-color: #ffaa00; color: #ffbb33;">🎮 Unity 3D</span>
+            <span class="tech-pill" style="border-color: var(--accent-primary); color: var(--accent-primary);">⚡ C# Architecture</span>
+            <span class="tech-pill" style="border-color: #00d2ff; color: #00d2ff;">📐 3D Isometric</span>
+            <span class="tech-pill">🧠 Solo Design & GDD</span>
+          </div>
+          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #ffbb33;">GDD VERIFIED ✓</span>
+        </div>
+
+        <h3 style="font-family: var(--font-display); font-size: 1.35rem; color: var(--text-primary); margin-bottom: 0.75rem;">
+          Time Shards // Concept & Mechanics
+        </h3>
+        <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
+          A futuristic 3D isometric puzzle-action game built around <strong>controlling time to control the environment</strong>. Instead of simply avoiding obstacles, players manipulate them—freezing rotating saw blades, halting moving platforms in mid-air, defeating mechanical enemies, and recovering three Time Shards to unlock the final security laser.
+        </p>
+
+        <!-- 4 GDD Highlight Cards -->
+        <div class="gdd-features-grid">
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">⏱️</div>
+            <h4 class="gdd-feature-title">Hazard Freezing (Q)</h4>
+            <p class="gdd-feature-desc">Freeze high-speed rotating saw blades on command to construct safe passage windows.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">🏗️</div>
+            <h4 class="gdd-feature-title">Platform Stopping (E)</h4>
+            <p class="gdd-feature-desc">Halt continuous moving platforms in mid-flight to create customized player bridge pathways.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">💎</div>
+            <h4 class="gdd-feature-title">3-Shard Progression</h4>
+            <p class="gdd-feature-desc">Collect 3 temporal shards across hazard, moving platform, combat, and laboratory puzzle zones.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">🚨</div>
+            <h4 class="gdd-feature-title">Laser Puzzle (F)</h4>
+            <p class="gdd-feature-desc">Environmental interaction system disabling security laser grids and activating the red terminal button.</p>
+          </div>
+        </div>
+
+        <!-- Action / Download Buttons -->
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+          <a href="assets/docs/TIME_SHARDS_GDD.pdf" download="TIME_SHARDS_GDD.pdf" class="cyber-btn" style="background: rgba(255, 170, 0, 0.15); border-color: #ffaa00; color: #ffbb33; text-decoration: none;">
+            DOWNLOAD GDD (.PDF) 📄
+          </a>
+          <button class="cyber-btn btn-secondary btn-open-time-shards-gdd">
+            READ GDD ONLINE 📖
+          </button>
+          <a href="https://himanshumeshrm.itch.io/" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            PLAY ON ITCH.IO 🕹️
+          </a>
+          <a href="https://github.com/HimanshuMeshrm" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            GITHUB REPO 💻
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="projects-filter-bar" style="margin-bottom: 2rem;">
+      <button class="filter-btn active" data-filter="all">ALL PROJECTS (3)</button>
+      <button class="filter-btn" data-filter="unity">UNITY / C# (2)</button>
+      <button class="filter-btn" data-filter="unreal">UNREAL ENGINE 5 (1)</button>
+      <button class="filter-btn" data-filter="mobile">MOBILE</button>
+      <button class="filter-btn" data-filter="pc">PC (2)</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div id="projects-grid" class="projects-grid"></div>
+  </section>
+
+  <!-- 4. SKILLS SECTION (CATEGORIZED & INTERACTIVE CODE INSPECTOR) -->
+  <section id="skills-section">
+    <div class="section-tag">TECHNICAL ARSENAL</div>
+    <h2 class="section-title">SKILLS & SPECIALIZATIONS</h2>
+    <p class="section-desc">
+      Organized technical proficiencies across game engines, programming concepts, production tools, and active learning. Click any card to inspect real code snippets.
+    </p>
+
+    <div class="skilltree-wrapper">
+      <div class="skilltree-branches">
+        <!-- Category 1: Game Engines & Mechanics -->
+        <div class="skilltree-col">
+          <div class="skilltree-col-title">ENGINES & MECHANICS</div>
+
+          <div class="skill-node unlocked" data-skill="unity-csharp">
+            <div class="skill-node-header">
+              <span class="skill-node-name">Unity 3D & C#</span>
+              <span class="skill-node-badge">CORE ENGINE</span>
+            </div>
+            <p class="skill-node-desc">ScriptableObjects architecture, New Input System, Kinematics & Physics, Universal Render Pipeline (URP), and Animation Controllers.</p>
+            <div class="skill-inspect-cue">🔍 Click to inspect C# code</div>
+          </div>
+
+          <div class="skill-node unlocked" data-skill="unreal-blueprints">
+            <div class="skill-node-header">
+              <span class="skill-node-name">Unreal Engine 5</span>
+              <span class="skill-node-badge" style="color: #ff5555; border-color: rgba(255, 60, 60, 0.4); background: rgba(255, 60, 60, 0.12);">BLUEPRINTS</span>
+            </div>
+            <p class="skill-node-desc">First-person controllers, Trigger Box overlap event dispatchers, Shadow entity AI chase logic, UMG UI widgets, and Lumen lighting.</p>
+            <div class="skill-inspect-cue">🔍 Click to inspect UE5 logic</div>
+          </div>
+
+          <div class="skill-node unlocked" data-skill="time-mechanics">
+            <div class="skill-node-header">
+              <span class="skill-node-name">Time Manipulation</span>
+              <span class="skill-node-badge" style="color: #ffbb33; border-color: rgba(255, 170, 0, 0.4); background: rgba(255, 170, 0, 0.12);">MECHANICS</span>
+            </div>
+            <p class="skill-node-desc">Custom Time.timeScale dilation, ITimeManipulatable interface contracts, kinematic platform stopping, and energy drain loops.</p>
+            <div class="skill-inspect-cue">🔍 Click to inspect time systems</div>
+          </div>
+        </div>
+
+        <!-- Category 2: Systems & AI -->
+        <div class="skilltree-col">
+          <div class="skilltree-col-title">SYSTEMS & AI</div>
+
+          <div class="skill-node unlocked" data-skill="ai-navmesh">
+            <div class="skill-node-header">
+              <span class="skill-node-name">AI & NavMesh</span>
+              <span class="skill-node-badge" style="color: #00d2ff; border-color: rgba(0, 210, 255, 0.4); background: rgba(0, 210, 255, 0.12);">STATE MACHINES</span>
+            </div>
+            <p class="skill-node-desc">Finite State Machines (FSM), NavMesh path caching, sensory field-of-view visual cones, and safe zone AI stun interrupts.</p>
+            <div class="skill-inspect-cue">🔍 Click to inspect AI FSM code</div>
+          </div>
+
+          <div class="skill-node unlocked" data-skill="object-pooling">
+            <div class="skill-node-header">
+              <span class="skill-node-name">Object Pooling</span>
+              <span class="skill-node-badge" style="color: #27c93f; border-color: rgba(39, 201, 63, 0.4); background: rgba(39, 201, 63, 0.12);">ZERO-GC ALLOC</span>
+            </div>
+            <p class="skill-node-desc">Generic, type-safe Object Pool frameworks in C# to eliminate Instantiate/Destroy GC frame drops during hazard & projectile storms.</p>
+            <div class="skill-inspect-cue">🔍 Click to inspect pool code</div>
+          </div>
+        </div>
+
+        <!-- Category 3: Architecture & CS -->
+        <div class="skilltree-col">
+          <div class="skilltree-col-title">ARCHITECTURE & CS</div>
+
+          <div class="skill-node unlocked" data-skill="oop-patterns">
+            <div class="skill-node-header">
+              <span class="skill-node-name">OOP & Design Patterns</span>
+              <span class="skill-node-badge">SOLID PATTERNS</span>
+            </div>
+            <p class="skill-node-desc">Polymorphism, Interfaces, Command Pattern, Observer & Action Delegates, State Pattern, Singleton, and Factory Pattern.</p>
+            <div class="skill-inspect-cue">🔍 Click to inspect pattern code</div>
+          </div>
+
+          <div class="skill-node unlocked" data-skill="cpp-foundations">
+            <div class="skill-node-header">
+              <span class="skill-node-name">C++ & Data Structures</span>
+              <span class="skill-node-badge" style="color: #a855f7; border-color: rgba(168, 85, 247, 0.4); background: rgba(168, 85, 247, 0.12);">SYSTEMS CS</span>
+            </div>
+            <p class="skill-node-desc">Pointers & references, manual memory management, arrays, queues, vectors, and 3D linear algebra (Dot, Cross, Lerp).</p>
+            <div class="skill-inspect-cue">🔍 Click to inspect C++ math struct</div>
+          </div>
+        </div>
+
+        <!-- Category 4: Tools & Expansion -->
+        <div class="skilltree-col">
+          <div class="skilltree-col-title">TOOLS & EXPANSION</div>
+
+          <div class="cyber-card" style="padding: 1.15rem; margin-bottom: 1rem; border-color: rgba(255, 255, 255, 0.15);">
+            <div style="font-family: var(--font-display); font-weight: 700; font-size: 0.95rem; color: var(--accent-primary); margin-bottom: 0.5rem;">Production Tools</div>
+            <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-secondary); line-height: 1.8;">
+              • Git & GitHub Version Control<br>
+              • Visual Studio & Rider IDEs<br>
+              • Blender (3D Blockouts & Colliders)<br>
+              • Photoshop & Figma (UI Layouts)<br>
+              • Unity Profiler & Memory Profiler
+            </div>
+          </div>
+
+          <div class="cyber-card" style="padding: 1.15rem; border-color: rgba(0, 210, 255, 0.3);">
+            <div style="font-family: var(--font-display); font-weight: 700; font-size: 0.95rem; color: #00d2ff; margin-bottom: 0.5rem;">Skill Expansion</div>
+            <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-secondary); line-height: 1.8;">
+              ⚡ Advanced C# Performance<br>
+              ⚡ Unity Burst & DOTS ECS<br>
+              ⚡ Netcode for GameObjects (Multiplayer)<br>
+              ⚡ Unreal Engine 5 C++ & GAS
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PROGRAMMING KNOWLEDGE & CORE COMPETENCIES -->
+  <section id="programming-knowledge-section">
+    <div class="section-tag">ENGINEERING PROFICIENCY</div>
+    <h2 class="section-title">PROGRAMMING KNOWLEDGE</h2>
+    <p class="section-desc">
+      A transparent look at core language proficiencies, mathematical principles, and architectural concepts applied in my game releases.
+    </p>
+
+    <div class="programming-grid">
+      <!-- Languages & Environments Card -->
+      <div class="cyber-card" style="padding: 1.75rem;">
+        <h3 style="font-family: var(--font-display); font-size: 1.15rem; color: var(--accent-primary); margin-bottom: 1.5rem;">
+          // Core Languages & Engines
+        </h3>
+
+        <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+          <div style="background: var(--bg-tertiary); padding: 0.85rem 1rem; border-radius: 6px; border-left: 3px solid var(--accent-primary);">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
+              <span style="font-family: var(--font-display); font-weight: 700; color: #fff; font-size: 0.95rem;">C# (Unity Engine & .NET)</span>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-primary); font-weight: bold;">PRODUCTION READY</span>
+            </div>
+            <span style="font-size: 0.8rem; color: var(--text-secondary);">Decoupled event managers, ScriptableObjects, Time.timeScale dilation, Kinematic physics.</span>
+          </div>
+
+          <div style="background: var(--bg-tertiary); padding: 0.85rem 1rem; border-radius: 6px; border-left: 3px solid #ff5555;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
+              <span style="font-family: var(--font-display); font-weight: 700; color: #fff; font-size: 0.95rem;">Unreal Engine 5 (Visual Blueprints)</span>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #ff5555; font-weight: bold;">PRODUCTION READY</span>
+            </div>
+            <span style="font-size: 0.8rem; color: var(--text-secondary);">Trigger Box overlap listeners, Shadow Entity AI chase logic, UMG UI menus, and Lumen lighting.</span>
+          </div>
+
+          <div style="background: var(--bg-tertiary); padding: 0.85rem 1rem; border-radius: 6px; border-left: 3px solid #00d2ff;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
+              <span style="font-family: var(--font-display); font-weight: 700; color: #fff; font-size: 0.95rem;">C++ & Data Structures</span>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #00d2ff; font-weight: bold;">CORE CS FOUNDATIONS</span>
+            </div>
+            <span style="font-size: 0.8rem; color: var(--text-secondary);">Pointers, manual memory structures, arrays, queues, and 3D vector mathematics.</span>
+          </div>
+
+          <div style="background: var(--bg-tertiary); padding: 0.85rem 1rem; border-radius: 6px; border-left: 3px solid #27c93f;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
+              <span style="font-family: var(--font-display); font-weight: 700; color: #fff; font-size: 0.95rem;">Universal Render Pipeline (URP) & Shaders</span>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #27c93f; font-weight: bold;">GRAPHICS & POST-FX</span>
+            </div>
+            <span style="font-size: 0.8rem; color: var(--text-secondary);">Custom post-processing chromatic effects, Shader Graph materials, and particle VFX.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Concepts & Architecture Tag Cloud -->
+      <div class="cyber-card" style="padding: 1.75rem;">
+        <h3 style="font-family: var(--font-display); font-size: 1.15rem; color: var(--accent-primary); margin-bottom: 1.5rem;">
+          // Architectural Patterns Applied In Projects
+        </h3>
+        <div class="concepts-tag-cloud">
+          <span class="concept-tag">Finite State Machines (FSM)</span>
+          <span class="concept-tag">Generic Object Pooling</span>
+          <span class="concept-tag">C# Action & UnityEvents</span>
+          <span class="concept-tag">Time.timeScale Dilation</span>
+          <span class="concept-tag">Interface Polymorphism</span>
+          <span class="concept-tag">ScriptableObject Architecture</span>
+          <span class="concept-tag">NavMesh Dynamic Pathfinding</span>
+          <span class="concept-tag">Kinematics & Raycasting</span>
+          <span class="concept-tag">Command & Replay Pattern</span>
+          <span class="concept-tag">Observer Pattern</span>
+          <span class="concept-tag">Singleton & Service Locators</span>
+          <span class="concept-tag">JSON Serialization Save/Load</span>
+          <span class="concept-tag">Trigger Box Dispatchers</span>
+          <span class="concept-tag">3D Vector Math (Lerp/Dot/Cross)</span>
+          <span class="concept-tag">Zero-GC Optimization</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. GAME DEVELOPMENT SPECIALIZATIONS -->
+  <section id="specializations-section">
+    <div class="section-tag">CORE DISCIPLINES</div>
+    <h2 class="section-title">GAME DEV SPECIALIZATIONS</h2>
+    <p class="section-desc">
+      The specific domains where I excel as a game programmer, turning game design concepts into responsive, crash-free code.
+    </p>
+
+    <div class="specs-grid">
+      <!-- Specialization 1 -->
+      <div class="cyber-card" style="border-top: 3px solid var(--accent-primary);">
+        <div class="spec-icon">⏱️</div>
+        <h3 class="spec-title">Gameplay Systems & Time Manipulation</h3>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+          Signature time-freeze and slow-motion dilation systems, energy tension loops, responsive kinematic character controllers, and tight one-touch game feel.
+        </p>
+      </div>
+
+      <!-- Specialization 2 -->
+      <div class="cyber-card" style="border-top: 3px solid #00d2ff;">
+        <div class="spec-icon">🤖</div>
+        <h3 class="spec-title">AI & Pathfinding Systems</h3>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+          Decoupled Finite State Machines (FSM), NavMesh path recalculation throttling, line-of-sight vision checks, and dynamic spotlight safe zone stun triggers.
+        </p>
+      </div>
+
+      <!-- Specialization 3 -->
+      <div class="cyber-card" style="border-top: 3px solid #ff5555;">
+        <div class="spec-icon">⚡</div>
+        <h3 class="spec-title">Multi-Engine Architecture (Unity & UE5)</h3>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+          Modular C# event-driven state pipelines in Unity 3D alongside visual Blueprint node graphs, Trigger Box collision dispatchers, and UMG interfaces in Unreal Engine 5.
+        </p>
+      </div>
+
+      <!-- Specialization 4 -->
+      <div class="cyber-card" style="border-top: 3px solid #27c93f;">
+        <div class="spec-icon">🚀</div>
+        <h3 class="spec-title">Performance & Zero-GC Optimization</h3>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
+          Generic Object Pooling frameworks, deep memory profiling, garbage collection elimination, and rock-solid 60 FPS mobile and PC performance.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. PLAY MY GAMES (PLAYABLE ARCADE & WEB DEMOS) -->
+  <section id="arcade-section">
+    <div class="section-tag">INTERACTIVE SHOWCASE</div>
+    <h2 class="section-title">PLAY MY GAMES</h2>
+    <p class="section-desc">
+      Test drive playable mobile & desktop builds directly on Itch.io or try the interactive time-freeze simulation on this page!
+    </p>
+
+    <!-- Playable List Grid -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
+      <div class="cyber-card" style="display: flex; justify-content: space-between; align-items: center; padding: 1.5rem; border-color: rgba(0, 210, 255, 0.3);">
+        <div>
+          <div style="font-family: var(--font-display); font-weight: 700; color: #00d2ff; font-size: 1.1rem;">Stasis Run (Freeze Run)</div>
+          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);">Unity 3D · Android (Mobile)</span>
+          <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.4rem;">Time-control mobile runner with one-touch hold mechanics.</p>
+        </div>
+        <a href="#projects-section" class="cyber-btn" style="padding: 0.5rem 1rem; font-size: 0.75rem; text-decoration: none; white-space: nowrap;">▶ SHOWCASE</a>
+      </div>
+
+      <div class="cyber-card" style="display: flex; justify-content: space-between; align-items: center; padding: 1.5rem; border-color: rgba(255, 60, 60, 0.3);">
+        <div>
+          <div style="font-family: var(--font-display); font-weight: 700; color: #ff5555; font-size: 1.1rem;">Don't Look Back</div>
+          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);">Unreal Engine 5 · PC (Windows)</span>
+          <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.4rem;">Story-driven corridor horror experience with safe light zones.</p>
+        </div>
+        <a href="#projects-section" class="cyber-btn" style="padding: 0.5rem 1rem; font-size: 0.75rem; text-decoration: none; white-space: nowrap; background: rgba(255, 60, 60, 0.15); border-color: #ff3c3c; color: #ff5555;">▶ SHOWCASE</a>
+      </div>
+
+      <div class="cyber-card" style="display: flex; justify-content: space-between; align-items: center; padding: 1.5rem; border-color: rgba(255, 170, 0, 0.3);">
+        <div>
+          <div style="font-family: var(--font-display); font-weight: 700; color: #ffbb33; font-size: 1.1rem;">Time Shards</div>
+          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);">Unity 3D · PC (3D Isometric)</span>
+          <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.4rem;">Manipulate time to solve hazards, platforms, and laser puzzles.</p>
+        </div>
+        <a href="#projects-section" class="cyber-btn" style="padding: 0.5rem 1rem; font-size: 0.75rem; text-decoration: none; white-space: nowrap; background: rgba(255, 170, 0, 0.15); border-color: #ffaa00; color: #ffbb33;">▶ SHOWCASE</a>
+      </div>
+
+      <div class="cyber-card" style="display: flex; justify-content: space-between; align-items: center; padding: 1.5rem; border-color: rgba(255, 107, 0, 0.3);">
+        <div>
+          <div style="font-family: var(--font-display); font-weight: 700; color: var(--accent-primary); font-size: 1.1rem;">Himanshu's Itch.io Hub</div>
+          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);">Playable Indie Builds & Game Jams</span>
+          <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.4rem;">Download standalone APKs and executables as they release.</p>
+        </div>
+        <a href="https://himanshumeshrm.itch.io/" target="_blank" class="cyber-btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.75rem; text-decoration: none; white-space: nowrap;">🕹️ ITCH.IO</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. EXPERIENCE / EDUCATION & 9. ACHIEVEMENTS -->
+  <section id="experience-section">
+    <div class="section-tag">BACKGROUND & MILESTONES</div>
+    <h2 class="section-title">EDUCATION & ACHIEVEMENTS</h2>
+    <p class="section-desc">
+      Academic journey, game jam participations, and continuous technical growth.
+    </p>
+
+    <div class="timeline-grid">
+      <!-- Education & Academic Projects -->
+      <div class="cyber-card">
+        <h3 style="font-family: var(--font-display); font-size: 1.2rem; color: var(--accent-primary); margin-bottom: 1.5rem;">
+          🎓 Education & Academic Projects
+        </h3>
+
+        <div class="timeline-card">
+          <span class="timeline-date">2024 — 2027</span>
+          <h4 class="timeline-title">BCA — Game Development</h4>
+          <p class="timeline-sub">Seamedu School of Pro-Expressionism, Mumbai, India</p>
+          <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.35rem;">
+            Specializing in game engine architecture, C# programming, 3D mathematics, and physics simulations.
+          </p>
+        </div>
+
+        <div class="timeline-card">
+          <span class="timeline-date">ACADEMIC HIGHLIGHTS</span>
+          <h4 class="timeline-title">Key College Projects</h4>
+          <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.7;">
+            • <strong>3D Isometric Explorer:</strong> Custom camera perspective and click-to-move NavMesh.<br>
+            • <strong>Top-Down Combat Arena:</strong> Enemy waves, weapon upgrades, and dynamic lighting.<br>
+            • <strong>AI Enemy State Machine:</strong> FSM framework for patrolling and alert states.<br>
+            • <strong>Multiplayer Prototype:</strong> Basic peer-to-peer lobby and player synchronization.
+          </p>
+        </div>
+      </div>
+
+      <!-- Achievements & Recognition -->
+      <div class="cyber-card">
+        <h3 style="font-family: var(--font-display); font-size: 1.2rem; color: var(--accent-primary); margin-bottom: 1.5rem;">
+          🏆 Achievements & Competitions
+        </h3>
+
+        <div class="timeline-card" style="border-color: var(--accent-tertiary);">
+          <span class="timeline-date">GAME JAMS</span>
+          <h4 class="timeline-title">Game Jam Competitions</h4>
+          <p class="timeline-sub">Global Game Jam & GMTK Game Jam Participant</p>
+          <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.35rem;">
+            Successfully built and shipped complete playable prototypes within 48-hour time limits.
+          </p>
+        </div>
+
+        <div class="timeline-card" style="border-color: #39ff14;">
+          <span class="timeline-date">PUBLISHED RELEASES</span>
+          <h4 class="timeline-title">Itch.io Playable Portfolio</h4>
+          <p class="timeline-sub">3+ Published WebGL & PC Builds</p>
+          <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.35rem;">
+            Demonstrating playable game feel, cross-platform Android & PC support, and player feedback loops.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. GITHUB SECTION -->
+  <section id="github-section">
+    <div class="section-tag">OPEN SOURCE</div>
+    <h2 class="section-title">FEATURED GITHUB REPOSITORIES</h2>
+    <p class="section-desc">
+      Quality repositories with clean commit history, modular architecture, and thorough documentation.
+    </p>
+
+    <div class="github-grid">
+      <!-- Repo 1 -->
+      <a href="https://github.com/HimanshuMeshrm" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Stasis-Run-Mobile-Engine</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-tertiary);">C# 96%</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Unity C# source code for time-scale manipulation, energy management loops, and one-touch gesture handlers.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Unity 3D</span>
+        </div>
+      </a>
+
+      <!-- Repo 2 -->
+      <a href="https://github.com/HimanshuMeshrm" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Unity-AI-FSM-Framework</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-tertiary);">C# 100%</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Lightweight, decoupled finite state machine architecture for Unity enemy AI behaviors and patrol loops.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Framework</span>
+        </div>
+      </a>
+
+      <!-- Repo 3 -->
+      <a href="https://github.com/HimanshuMeshrm" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Unity-ObjectPooling-Kit</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-tertiary);">C# 100%</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Generic, thread-safe object pooling utility to achieve zero GC allocations during bullet-hell spawns.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Optimization</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- 5. ABOUT ME SECTION -->
+  <section id="about-section">
+    <div class="section-tag">WHO I AM</div>
+    <h2 class="section-title">ABOUT ME</h2>
+    <p class="section-desc">
+      A gameplay programmer committed to turning creative game concepts into fluid, optimized, and responsive interactive experiences.
+    </p>
+
+    <div class="cyber-card" style="padding: 2.5rem; border-color: rgba(255, 107, 0, 0.25);">
+      <!-- Top Bio Intro -->
+      <div style="display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin-bottom: 2rem;">
+        <p style="font-size: 1.08rem; color: var(--text-primary); line-height: 1.85; margin: 0;">
+          Hi, I'm <strong>Himanshu Meshram</strong>—a dedicated <strong>Game Development student & Gameplay Programmer</strong> based in Mumbai, India. My passion lies at the intersection of game systems architecture and tactile player experience. I specialize in writing clean, modular <strong>C# architecture in Unity</strong> and visual <strong>Blueprints in Unreal Engine 5</strong> to build games that feel instantly responsive, mechanically deep, and rock-solid in performance.
+        </p>
+      </div>
+
+      <!-- 3 Engineering Pillars -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-bottom: 2.25rem;">
+        <div style="background: var(--bg-tertiary); padding: 1.4rem; border-radius: 8px; border: 1px solid var(--border-color); border-top: 3px solid var(--accent-primary);">
+          <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">⏱️</div>
+          <h4 style="font-family: var(--font-display); font-size: 1rem; color: #fff; margin-bottom: 0.4rem;">
+            Game Feel & Temporal Mechanics
+          </h4>
+          <p style="font-size: 0.84rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
+            Obsessed with player kinesthetics, time-freeze mechanics, input buffering, and tight character controllers that respond with zero input latency.
+          </p>
+        </div>
+
+        <div style="background: var(--bg-tertiary); padding: 1.4rem; border-radius: 8px; border: 1px solid var(--border-color); border-top: 3px solid #00d2ff;">
+          <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">🤖</div>
+          <h4 style="font-family: var(--font-display); font-size: 1rem; color: #fff; margin-bottom: 0.4rem;">
+            AI State Machines & Systems
+          </h4>
+          <p style="font-size: 0.84rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
+            Building decoupled Finite State Machines (FSM), NavMesh pursuit and search algorithms, sensory vision cones, and environmental safe zone stun triggers.
+          </p>
+        </div>
+
+        <div style="background: var(--bg-tertiary); padding: 1.4rem; border-radius: 8px; border: 1px solid var(--border-color); border-top: 3px solid #27c93f;">
+          <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">🚀</div>
+          <h4 style="font-family: var(--font-display); font-size: 1rem; color: #fff; margin-bottom: 0.4rem;">
+            Optimization & Zero-GC Profiling
+          </h4>
+          <p style="font-size: 0.84rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
+            Utilizing generic object pooling frameworks, memory profiling, and event-driven architectures to deliver locked 60 FPS performance on Mobile and PC.
+          </p>
+        </div>
+      </div>
+
+      <!-- Quick Info / Status Badges Grid -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; background: rgba(0, 0, 0, 0.3); padding: 1.25rem 1.5rem; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.08); margin-bottom: 2rem;">
+        <div>
+          <span style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase;">PRIMARY ENGINES</span>
+          <div style="font-weight: 700; font-size: 0.9rem; color: var(--accent-primary); margin-top: 0.2rem;">Unity 3D & Unreal Engine 5</div>
+        </div>
+        <div>
+          <span style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase;">LANGUAGES</span>
+          <div style="font-weight: 700; font-size: 0.9rem; color: #fff; margin-top: 0.2rem;">C# • C++ • Blueprints</div>
+        </div>
+        <div>
+          <span style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase;">LOCATION</span>
+          <div style="font-weight: 700; font-size: 0.9rem; color: #00d2ff; margin-top: 0.2rem;">Mumbai, India (Open to Relocation & Remote)</div>
+        </div>
+        <div>
+          <span style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase;">CAREER FOCUS</span>
+          <div style="font-weight: 700; font-size: 0.9rem; color: #27c93f; margin-top: 0.2rem;">Gameplay Programmer / Systems Dev</div>
+        </div>
+      </div>
+
+      <!-- Career Goal & Action CTA -->
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.25rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+        <p style="font-size: 0.92rem; color: var(--text-secondary); line-height: 1.6; margin: 0; max-width: 600px;">
+          <strong>Career Objective:</strong> Seeking a Gameplay Programmer or Junior Game Developer role at a game studio where I can contribute to core mechanics, tackle gameplay systems challenges, and collaborate with passionate developers to ship unforgettable titles.
+        </p>
+        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+          <a href="#contact-section" class="cyber-btn" style="text-decoration: none;">
+            LET'S TALK 💬
+          </a>
+          <a href="https://github.com/HimanshuMeshrm" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            GITHUB PROFILE 💻
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15. RESUME & 16. CONTACT SECTION -->
+  <section id="contact-section">
+    <div class="section-tag">LET'S CONNECT</div>
+    <h2 class="section-title">LET'S BUILD SOMETHING</h2>
+    <p class="section-desc">
+      Have a game development role, internship opening, or exciting indie project? Send me a message or download my resume below.
+    </p>
+
+    <div class="transmission-grid">
+      <!-- Contact Form -->
+      <form id="transmission-form" class="cyber-card">
+        <div class="form-group">
+          <label class="form-label">YOUR NAME / STUDIO</label>
+          <input type="text" id="tx-codename" class="form-input" placeholder="e.g. Lead Recruiter / Studio Lead" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">YOUR EMAIL ADDRESS</label>
+          <input type="email" id="tx-email" class="form-input" placeholder="e.g. recruiter@studio.com" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">MESSAGE</label>
+          <textarea id="tx-message" class="form-textarea" placeholder="Detail your open position, internship opportunity, or project..." required></textarea>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+          <button type="submit" class="cyber-btn">
+            SEND MESSAGE 📡
+          </button>
+          <span id="transmission-status" style="font-family: var(--font-mono); font-size: 0.78rem;"></span>
+        </div>
+      </form>
+
+      <!-- Resume Download Station -->
+      <div class="cyber-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+        <div>
+          <h3 style="font-family: var(--font-display); font-size: 1.25rem; color: var(--accent-primary); margin-bottom: 1rem;">
+            COMMUNICATION & RESUME
+          </h3>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+            Direct Email: <strong style="color: var(--accent-primary);">himanshumeshram.gamedev@gmail.com</strong>
+          </p>
+
+          <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+            <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-secondary);">
+              📍 Location: Mumbai, India (Open to Relocation & Remote)
+            </div>
+            <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-secondary);">
+              💼 Status: Open for Gameplay Programmer Roles & Internships
+            </div>
+            <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-secondary);">
+              ⏱ Response Time: &lt; 24 Hours
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 2rem;">
+          <button id="btn-download-cv" class="cyber-btn btn-secondary" style="width: 100%;">
+            DOWNLOAD RESUME (PDF / TXT) 📄
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quake-Style Dev Console -->
+  <div id="dev-console-modal">
+    <div class="console-topbar">
+      <span>HIMANSHU MESHRAM // GAME DEV TERMINAL (v2.4.0)</span>
+      <span>PRESS '~' OR ESC TO CLOSE</span>
+    </div>
+    <div id="console-output" class="console-output"></div>
+    <div class="console-input-bar">
+      <span class="console-prompt-sym">$&gt;</span>
+      <input type="text" id="console-input" placeholder="Type 'help', 'godmode', 'matrix', 'skills', 'theme <name>'..." autocomplete="off" />
+    </div>
+  </div>
+
+  <!-- Skill Node Code Modal -->
+  <div id="skill-modal" class="modal-overlay">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="skill-modal-title" class="modal-title"></h3>
+        <button id="skill-modal-close" class="modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <span id="skill-modal-branch" class="section-tag"></span>
+        <p id="skill-modal-desc"></p>
+        <span id="skill-modal-codetitle" style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--accent-primary); display: block; margin-top: 1rem;"></span>
+        <pre class="code-preview-box"><code id="skill-modal-code"></code></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Case Study Modal -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="project-modal-title" class="modal-title"></h3>
+        <button id="project-modal-close" class="modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="project-modal-genre" class="section-tag"></div>
+        <div id="project-modal-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Achievement Toast Notification Stack -->
+  <div id="achievement-toast-container"></div>
+
+  <!-- 22. FOOTER & PROFESSIONAL DETAILS -->
+  <footer>
+    <div>
+      © 2026 HIMANSHU MESHRAM // GAME PROGRAMMER &bull; UNITY &amp; UNREAL ENGINE 5.
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/HimanshuMeshrm" target="_blank" class="footer-link" style="display: inline-flex; align-items: center; gap: 0.4rem;">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        <span>GITHUB</span>
+      </a>
+      <a href="https://www.linkedin.com/in/himanshu-meshram-2782b4313/" target="_blank" class="footer-link" style="display: inline-flex; align-items: center; gap: 0.4rem;">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        <span>LINKEDIN</span>
+      </a>
+      <a href="https://himanshumeshrm.itch.io/" target="_blank" class="footer-link" style="display: inline-flex; align-items: center; gap: 0.4rem;">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M2.5 4.5A2.5 2.5 0 0 0 0 7v9.5a2.5 2.5 0 0 0 2.5 2.5h19a2.5 2.5 0 0 0 2.5-2.5V7a2.5 2.5 0 0 0-2.5-2.5h-19zm4 4.5h2v2h2v2H8.5v2H6.5v-2H4.5v-2h2v-2zm11 1a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm-3 3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/></svg>
+        <span>ITCH.IO</span>
+      </a>
+      <a href="https://www.youtube.com/@GameDevHimshu" target="_blank" class="footer-link" style="display: inline-flex; align-items: center; gap: 0.4rem;">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        <span>YOUTUBE</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- 23. FULL INTERACTIVE GDD MODAL (GAME CONCEPT DOCUMENT) -->
+  <div id="gdd-modal-overlay" class="gdd-modal-overlay">
+    <div class="gdd-modal-content">
+      <div class="gdd-modal-header">
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <span style="font-size: 1.3rem;">📄</span>
+          <div>
+            <h3 style="font-family: var(--font-display); font-size: 1.15rem; color: var(--accent-primary); margin: 0;">
+              GAME CONCEPT DOCUMENT // STASIS RUN
+            </h3>
+            <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">
+              Himanshu Meshram · Unity 3D & C# · Android Mobile
+            </span>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+          <a href="assets/docs/STASIS_RUN_GAME_CONCEPT_DOCUMENT.docx" download="STASIS_RUN_GAME_CONCEPT_DOCUMENT.docx" class="cyber-btn" style="padding: 0.4rem 0.85rem; font-size: 0.75rem; text-decoration: none;">
+            DOWNLOAD .DOCX ⬇️
+          </a>
+          <button id="btn-close-gdd-modal" class="modal-close" style="font-size: 1.6rem; cursor: pointer; background: none; border: none; color: var(--text-muted);">&times;</button>
+        </div>
+      </div>
+
+      <div class="gdd-modal-body">
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title">1. Game Overview & High Concept</div>
+          <p><strong>Game Title:</strong> Stasis Run (Freeze Run)<br>
+          <strong>Genre:</strong> Casual / Arcade / Endless Runner<br>
+          <strong>Platform:</strong> Mobile (Android)<br>
+          <strong>Engine:</strong> Unity 3D (C#)<br>
+          <strong>Target Audience:</strong> Casual mobile players (ages 12+)<br>
+          <strong>Game Type:</strong> Single-player</p>
+          <p style="background: var(--bg-tertiary); padding: 0.85rem 1rem; border-left: 3px solid var(--accent-primary); border-radius: 0 4px 4px 0;">
+            <strong>High Concept:</strong> Stasis Run is a time-control endless runner where the player automatically moves forward and must strategically freeze and resume time to pass through moving obstacles.
+          </p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title">2. Core Game Idea & Unique Mechanic</div>
+          <p>The game revolves around a single unique mechanic: <strong>freezing time by holding the screen</strong>.</p>
+          <p>Instead of controlling movement direction, the player controls time itself. By freezing time, the player can wait for the right moment to cross dangerous obstacles.</p>
+          <ul>
+            <li><strong>Strategic Gameplay:</strong> Assessing hazard patterns in slow-motion.</li>
+            <li><strong>Skill-Based Timing:</strong> Releasing at the exact millisecond safe gaps appear.</li>
+            <li><strong>High Tension & Satisfaction:</strong> Close calls and rapid-fire temporal navigation.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title">3. Core Mechanics & Supporting Systems</div>
+          <p><strong>Primary Mechanic:</strong> Freeze on Tap (Hold Input)</p>
+          <ul>
+            <li>Hold the screen → Time freezes (<code>Time.timeScale = 0.05f</code>)</li>
+            <li>Release the screen → Time resumes (<code>Time.timeScale = 1.0f</code>)</li>
+            <li>Freezing time consumes energy continuously</li>
+          </ul>
+          <p><strong>Supporting Systems:</strong> Energy depletion system, auto forward movement physics, and pattern-based obstacle generator.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title">4. Controls & Input Mapping</div>
+          <table style="width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.85rem; margin-top: 0.5rem;">
+            <thead>
+              <tr style="border-bottom: 1px solid var(--border-color); color: var(--accent-primary); text-align: left;">
+                <th style="padding: 0.5rem;">Action</th>
+                <th style="padding: 0.5rem;">Mobile / Touch Input</th>
+                <th style="padding: 0.5rem;">PC / Web Input</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                <td style="padding: 0.5rem; color: #fff;">Freeze Time</td>
+                <td style="padding: 0.5rem;">Hold Screen</td>
+                <td style="padding: 0.5rem;">Hold Left Click / Space</td>
+              </tr>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                <td style="padding: 0.5rem; color: #fff;">Resume Time</td>
+                <td style="padding: 0.5rem;">Release Screen</td>
+                <td style="padding: 0.5rem;">Release Click</td>
+              </tr>
+              <tr>
+                <td style="padding: 0.5rem; color: #fff;">Start / Restart</td>
+                <td style="padding: 0.5rem;">Tap Button</td>
+                <td style="padding: 0.5rem;">Click Button</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title">5. Player Character & Kinematics</div>
+          <p><strong>Shape:</strong> Ball / Capsule Runner<br>
+          <strong>Movement:</strong> Automatic constant forward velocity along the forward vector.<br>
+          The player has <em>no directional steering controls</em>. Interaction is conducted purely through temporal control, keeping the design cleanly focused on the central mechanic.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title">6. Obstacle Design Philosophy & Types</div>
+          <p>Obstacles are strictly designed to be: <strong>Predictable, Timing-Based, and Always Fair</strong>. Each hazard setup contains deterministic safe gap intervals.</p>
+          <ul>
+            <li><strong>Side-Moving Blocks:</strong> Oscillating left ↔ right across the track.</li>
+            <li><strong>Rotating Arms / Hammers:</strong> Revolving pendulum hazard blades.</li>
+            <li><strong>Sliding Gates / Doors:</strong> Periodic opening and closing barriers.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title">7. Energy Limitation System (Risk vs Reward)</div>
+          <ul>
+            <li>Player has a limited freeze energy bar (100 units).</li>
+            <li>Energy drains steadily while time is frozen.</li>
+            <li>Energy regenerates slowly when normal movement resumes.</li>
+            <li>If energy reaches zero, time <strong>automatically resumes</strong>.</li>
+          </ul>
+          <p><em>Design Goal:</em> Prevents stalling indefinitely and forces high-stakes decision making.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title">8. Game Flow Loop & Progression</div>
+          <p>Start Screen → Tap Start → Automatic Forward Run → Obstacles Spawn → Freeze Time for Safe Gaps → Distance Score Accrues → Difficulty Escalates → Collision / Out of Energy → Game Over & Instant Replay.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title">9. Scoring & Dynamic Difficulty Scaling</div>
+          <p>Score increases continuously based on survival time and distance traveled. As distance increases, difficulty scales gradually by:</p>
+          <ul>
+            <li>Increasing obstacle oscillation speeds</li>
+            <li>Increasing hazard spawn frequency</li>
+            <li>Accelerating energy drain rate</li>
+            <li>Moderate increase in forward running velocity</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title">10. Visual Style & Audio Feedback</div>
+          <p><strong>Visuals:</strong> Clean minimalist high-contrast aesthetics. Player: Cyan/Blue • Obstacles: Vivid Red • Environment: Dark Obsidian • Blue post-processing chromatic tint during freeze state.<br>
+          <strong>Audio:</strong> Ambient synth backdrop with low muffled temporal sound during freeze state, sharp high-frequency whoosh on resume, and impact SFX on collision.</p>
+        </div>
+
+        <div class="gdd-chapter" style="border-bottom: none; margin-bottom: 0;">
+          <div class="gdd-chapter-title">11. Technical Implementation & C# Architecture</div>
+          <p>Built with <strong>Unity 3D</strong> utilizing <code>Time.timeScale</code> and <code>Time.fixedDeltaTime</code> recalculations, New Input System one-touch gesture handlers, FIFO pooled obstacle recycling, and decoupled event-driven game states.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 24. FULL INTERACTIVE GDD MODAL // DON'T LOOK BACK (UNREAL ENGINE 5) -->
+  <div id="dont-look-back-gdd-modal" class="gdd-modal-overlay">
+    <div class="gdd-modal-content" style="border-color: rgba(255, 60, 60, 0.4);">
+      <div class="gdd-modal-header" style="border-bottom-color: rgba(255, 60, 60, 0.2);">
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <span style="font-size: 1.3rem;">📄</span>
+          <div>
+            <h3 style="font-family: var(--font-display); font-size: 1.15rem; color: #ff5555; margin: 0;">
+              GAME DESIGN DOCUMENT (GDD) // DON'T LOOK BACK
+            </h3>
+            <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">
+              Himanshu Meshram · Unreal Engine 5 (Blueprint) · PC Horror
+            </span>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+          <a href="assets/docs/DONT_LOOK_BACK_GDD.pdf" download="DONT_LOOK_BACK_GDD.pdf" class="cyber-btn" style="padding: 0.4rem 0.85rem; font-size: 0.75rem; text-decoration: none; background: rgba(255, 60, 60, 0.15); border-color: #ff3c3c; color: #ff5555;">
+            DOWNLOAD .PDF ⬇️
+          </a>
+          <button id="btn-close-dont-look-back-gdd" class="modal-close" style="font-size: 1.6rem; cursor: pointer; background: none; border: none; color: var(--text-muted);">&times;</button>
+        </div>
+      </div>
+
+      <div class="gdd-modal-body">
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">1. Game Overview & Specifications</div>
+          <p><strong>Game Title:</strong> Don't Look Back<br>
+          <strong>Genre:</strong> Horror / Suspense / First-Person<br>
+          <strong>Engine:</strong> Unreal Engine 5 (Blueprint System)<br>
+          <strong>Platform:</strong> PC<br>
+          <strong>Game Type:</strong> Story-driven corridor horror experience</p>
+          <p style="background: var(--bg-tertiary); padding: 0.85rem 1rem; border-left: 3px solid #ff3c3c; border-radius: 0 4px 4px 0;">
+            <strong>Overview:</strong> Don't Look Back is a short psychological horror game where the player must escape a dark abandoned underground facility while being chased by a mysterious shadow entity. The player progresses through dark corridors, avoiding the enemy and surviving by using safe light zones. The game focuses on tension, atmosphere, darkness, and environmental storytelling.
+          </p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">2. Narrative & Story Premise</div>
+          <p>The player wakes up alone inside an abandoned underground research facility with no memory of how they arrived there. Emergency lights flicker while strange whispers echo through the corridor.</p>
+          <p>Soon, the player notices a shadow figure slowly approaching from the darkness. The player discovers that light temporarily weakens the entity and becomes the only way to survive and escape.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">3. Game Objective</div>
+          <p>The player must move through the corridors, avoid being caught by the shadow entity, use light zones for safety, and reach the exit door to progress through levels.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">4. Core Gameplay Loop</div>
+          <div style="background: rgba(255, 60, 60, 0.08); padding: 0.85rem; border-radius: 4px; font-family: var(--font-mono); font-size: 0.85rem; color: #ff9999; text-align: center; border: 1px dashed rgba(255, 60, 60, 0.3);">
+            Run through corridor ➔ Avoid shadow enemy ➔ Use light zones ➔ Reach exit door ➔ Progress to next level
+          </div>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">5. Player Mechanics</div>
+          <ul>
+            <li>First-person kinematic character movement & mouse look</li>
+            <li>Walking & running through narrow facility corridors</li>
+            <li>Reaching and positioning inside safe light zones</li>
+            <li>Interacting with exit doors and level transition triggers</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">6. Enemy Design: Shadow Entity</div>
+          <p><strong>Visual:</strong> Dark ghost-like stalker figure.<br>
+          <strong>Behavior:</strong> Slowly follows and tracks the player through the corridor layout.<br>
+          <strong>Combat / Hazard:</strong> Kills the player instantly on physical collision contact.<br>
+          <strong>Level 2 Escalation:</strong> Faster movement speed and higher aggression.<br>
+          <strong>Weakness:</strong> Completely stops and enters a stunned idle state when the player is safely inside spotlight zones.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">7. Level Design & Progression</div>
+          <p><strong>Level 1 – Introduction:</strong></p>
+          <ul>
+            <li>Dark corridor setting establishing dread and isolation</li>
+            <li>Shadow enemy slowly stalks the player from behind</li>
+            <li>Player learns first-person locomotion and escape urgency</li>
+            <li>Reach the primary exit door to continue</li>
+          </ul>
+          <p><strong>Level 2 – Light Zones & Escalation:</strong></p>
+          <ul>
+            <li>Safe spotlight areas added along the path</li>
+            <li>Enemy stops advancing when player enters a light sanctuary</li>
+            <li>Enemy speed and pursuit rate increased</li>
+            <li>Dramatically heightened tension, urgency, and resource timing</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">8. Health & Death System</div>
+          <p>The player dies instantly when the shadow entity touches them. On death, the screen transitions cleanly to a horror Game Over menu with an instant restart option.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">9. UI & Widget Blueprints</div>
+          <ul>
+            <li><strong>Main Menu Screen:</strong> Horror background artwork, Start Game button, audio volume settings.</li>
+            <li><strong>In-Game HUD:</strong> Minimalist immersive presentation with zero screen clutter.</li>
+            <li><strong>Game Over Screen:</strong> Sinister death feedback with one-click Restart Mission button.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">10. Audio Design & Spatial Ambience</div>
+          <ul>
+            <li>Ambient horror subterranean drone sounds</li>
+            <li>Echoing footsteps and eerie spatialized whispers</li>
+            <li>Dynamic tension-based audio swelling during close proximity</li>
+            <li>Dark suspenseful stingers on enemy encounters</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">11. Lighting Design (Core Gameplay System)</div>
+          <p>Lighting is a core gameplay mechanic rather than just visual dressing. Pitch-black corridors create psychological tension and claustrophobia, while focused spotlight areas act as temporary sanctuaries where players catch their breath and calculate their next sprint.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">12. Technical Features & Unreal Engine 5 Blueprints</div>
+          <ul>
+            <li>Unreal Engine 5 Blueprint Architecture</li>
+            <li>Trigger Box collision overlap event dispatchers</li>
+            <li>Enemy NavMesh chase and stop AI controller</li>
+            <li>Level streaming and seamless map transitions</li>
+            <li>UMG Widget Blueprints for UI states</li>
+            <li>Dynamic Spotlight safe zones with Lumen global illumination</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff5555;">13. Win and Loss Conditions</div>
+          <p><strong>Win Condition:</strong> Navigate corridors, use safe zones, reach the exit door, and complete the level.<br>
+          <strong>Loss Condition:</strong> Shadow entity touches the player, triggering an immediate Game Over state.</p>
+        </div>
+
+        <div class="gdd-chapter" style="border-bottom: none; margin-bottom: 0;">
+          <div class="gdd-chapter-title" style="color: #ff5555;">14. Conclusion</div>
+          <p>Don't Look Back is an atmospheric psychological horror experience focused on tension, darkness, and survival. The game combines horror atmosphere with straightforward gameplay mechanics to create an engaging story-driven experience.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 25. FULL INTERACTIVE GDD MODAL // TIME SHARDS (UNITY 3D ISOMETRIC) -->
+  <div id="time-shards-gdd-modal" class="gdd-modal-overlay">
+    <div class="gdd-modal-content" style="border-color: rgba(255, 170, 0, 0.4);">
+      <div class="gdd-modal-header" style="border-bottom-color: rgba(255, 170, 0, 0.2);">
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <span style="font-size: 1.3rem;">📄</span>
+          <div>
+            <h3 style="font-family: var(--font-display); font-size: 1.15rem; color: #ffbb33; margin: 0;">
+              GAME DESIGN DOCUMENT (GDD) // TIME SHARDS
+            </h3>
+            <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">
+              Himanshu Meshram · Unity 3D & C# · 3D Isometric Puzzle-Action
+            </span>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+          <a href="assets/docs/TIME_SHARDS_GDD.pdf" download="TIME_SHARDS_GDD.pdf" class="cyber-btn" style="padding: 0.4rem 0.85rem; font-size: 0.75rem; text-decoration: none; background: rgba(255, 170, 0, 0.15); border-color: #ffaa00; color: #ffbb33;">
+            DOWNLOAD .PDF ⬇️
+          </a>
+          <button id="btn-close-time-shards-gdd" class="modal-close" style="font-size: 1.6rem; cursor: pointer; background: none; border: none; color: var(--text-muted);">&times;</button>
+        </div>
+      </div>
+
+      <div class="gdd-modal-body">
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ffbb33;">1. Executive Summary & High Concept</div>
+          <p><strong>Game Title:</strong> Time Shards<br>
+          <strong>Genre:</strong> 3D Isometric Puzzle-Action / Time Manipulation<br>
+          <strong>Engine:</strong> Unity 3D (C#)<br>
+          <strong>Platform:</strong> PC (Windows)<br>
+          <strong>Camera:</strong> 3D Elevated / Isometric Perspective<br>
+          <strong>Game Type:</strong> Single-player Prototype & Expansion Roadmap</p>
+          <p style="background: var(--bg-tertiary); padding: 0.85rem 1rem; border-left: 3px solid #ffaa00; border-radius: 0 4px 4px 0;">
+            <strong>High Concept:</strong> Time Shards is a futuristic 3D isometric puzzle-action game built around controlling time to control the environment. Rather than simply dodging obstacles, players manipulate them—freezing rotating blades, stopping moving platforms mid-flight, battling drone enemies, and collecting three Time Shards to disable a high-security laser grid.
+          </p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ffbb33;">2. Core Gameplay Loop & Target Experience</div>
+          <div style="background: rgba(255, 170, 0, 0.08); padding: 0.85rem; border-radius: 4px; font-family: var(--font-mono); font-size: 0.85rem; color: #ffd580; text-align: center; border: 1px dashed rgba(255, 170, 0, 0.3); margin-bottom: 1rem;">
+            Explore ➔ Observe ➔ Manipulate Time ➔ Solve ➔ Fight ➔ Collect 3 Shards ➔ Disable Laser ➔ Level Complete
+          </div>
+          <p><strong>Design Philosophy:</strong> The player should feel clever when solving a puzzle rather than simply fast. Key satisfaction comes from realizing: <em>“If I control time, I have full mastery over the environment.”</em></p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ffbb33;">3. Player Controls & Input Mapping</div>
+          <table style="width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.85rem; margin-top: 0.5rem;">
+            <thead>
+              <tr style="border-bottom: 1px solid var(--border-color); color: #ffbb33; text-align: left;">
+                <th style="padding: 0.5rem;">Input Key</th>
+                <th style="padding: 0.5rem;">System Action</th>
+                <th style="padding: 0.5rem;">Behavioral Effect</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                <td style="padding: 0.5rem; color: #fff;">WASD</td>
+                <td style="padding: 0.5rem;">3D Character Locomotion</td>
+                <td style="padding: 0.5rem;">Isometric ground movement with smooth acceleration</td>
+              </tr>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                <td style="padding: 0.5rem; color: #ffbb33;">Q</td>
+                <td style="padding: 0.5rem;">Freeze Blade Hazard</td>
+                <td style="padding: 0.5rem;">Halts rotating saw blade rotation instantaneously</td>
+              </tr>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                <td style="padding: 0.5rem; color: #ffbb33;">E</td>
+                <td style="padding: 0.5rem;">Stop Moving Platform</td>
+                <td style="padding: 0.5rem;">Freezes platform in mid-air to construct custom bridge</td>
+              </tr>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                <td style="padding: 0.5rem; color: #fff;">Left Mouse Button</td>
+                <td style="padding: 0.5rem;">Combat Attack</td>
+                <td style="padding: 0.5rem;">Strikes and defeats mechanical flying enemies</td>
+              </tr>
+              <tr>
+                <td style="padding: 0.5rem; color: #ff5555;">F / Button</td>
+                <td style="padding: 0.5rem;">Disable Security Laser</td>
+                <td style="padding: 0.5rem;">Interacts with terminal & red button to finish mission</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ffbb33;">4. Time Manipulation Systems</div>
+          <ul>
+            <li><strong>Freeze Blade (Q):</strong> Halts rotating saw blades at the exact current angular rotation, opening deterministic safe corridors.</li>
+            <li><strong>Platform Halting (E):</strong> Stops reciprocating platform trajectories at will, testing spatial timing and vertical alignment.</li>
+            <li><strong>Decoupled C# State Machines:</strong> Interactive hazards implement an <code>ITimeManipulatable</code> contract, isolating hazard physics from input handlers.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ffbb33;">5. Level Progression & 5 Core Zones</div>
+          <p><strong>Section 01 — Blade Hazard Area:</strong> Teaches contextual time-freeze inputs by freezing high-speed saw hazards.<br>
+          <strong>Section 02 — Moving Platform Area:</strong> Tests timing by stopping elevated platforms to span deep chasms ➔ <strong>Collect Time Shard #1</strong>.<br>
+          <strong>Section 03 — Combat Arena:</strong> Enclosed combat sector facing mechanical drone swarms with live HUD enemy counters ➔ <strong>Collect Time Shard #2</strong>.<br>
+          <strong>Section 04 — Security Laser Puzzle:</strong> High-voltage laser barrier requiring contextual interaction (F) and red button terminal sequencing ➔ <strong>Collect Time Shard #3</strong>.<br>
+          <strong>Section 05 — Level Completion:</strong> Success state triggered with all shards collected and facility systems stabilized.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ffbb33;">6. Collectibles & HUD Architecture</div>
+          <ul>
+            <li><strong>Time Shards Counter:</strong> Upper-left HUD displaying real-time fraction (`0/3`, `1/3`, `2/3`, `3/3`).</li>
+            <li><strong>Combat Objective Counter:</strong> Displays `Enemies Remaining: X` during arena encounters.</li>
+            <li><strong>Contextual Action Prompts:</strong> On-screen tooltips (`Press Q to Freeze Blade`, `Press E to Stop Platform`, `Press F to Disable Laser`).</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ffbb33;">7. Art Direction & Camera System</div>
+          <p><strong>Visual Theme:</strong> Industrial Sci-Fi Research Facility with metallic trusses, modular machinery, glowing energy conduits, and URP volumetric lighting.<br>
+          <strong>Camera:</strong> Elevated 3D isometric perspective giving full tactical visibility over hazard timings, platform trajectories, and combat spacing.</p>
+        </div>
+
+        <div class="gdd-chapter" style="border-bottom: none; margin-bottom: 0;">
+          <div class="gdd-chapter-title" style="color: #ffbb33;">8. Technical Implementation & Architecture</div>
+          <p>Built with <strong>Unity 3D</strong> utilizing Universal Render Pipeline (URP), Kinematic Character Controller platform synchronization, event-driven HUD updates, and generic modular C# systems.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/audio.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/achievements.js"></script>
+  <script src="js/hud.js"></script>
+  <script src="js/skill-tree.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/mobile-showcase.js"></script>
+  <script src="js/console.js"></script>
+  <script src="js/transmission.js"></script>
+
+  <script>
+    // Bind Hero Resume button to transmission CV generator
+    document.addEventListener('DOMContentLoaded', () => {
+      const heroResumeBtn = document.getElementById('btn-hero-resume');
+      if (heroResumeBtn && window.transmission) {
+        heroResumeBtn.addEventListener('click', () => {
+          window.transmission.generateAndDownloadCV();
+        });
+      }
+    });
+  </script>
+</body>
+</html>
