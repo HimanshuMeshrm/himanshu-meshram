@@ -947,14 +947,14 @@ section {
   border: 1px solid var(--border-color);
   border-radius: 6px;
   padding: 2rem;
-  overflow-x: auto;
+  width: 100%;
 }
 .skilltree-branches {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.75rem;
   position: relative;
-  min-width: 900px;
+  width: 100%;
 }
 .skilltree-col {
   display: flex;
@@ -1202,7 +1202,8 @@ section {
   box-shadow: 0 0 25px var(--shadow-glow);
   animation: badgeUnlock 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
   pointer-events: auto;
-  min-width: 320px;
+  max-width: calc(100vw - 2rem);
+  width: auto;
 }
 .achievement-icon-box {
   width: 40px;
@@ -1265,6 +1266,34 @@ section {
   min-height: 120px;
 }
 
+/* Playable Arcade Cards */
+.arcade-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+.arcade-card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  gap: 1rem;
+}
+@media (max-width: 600px) {
+  .arcade-card-row {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: left;
+  }
+  .arcade-card-row .cyber-btn {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}
+
 /* Footer */
 footer {
   position: relative;
@@ -1292,23 +1321,13 @@ footer {
   color: var(--accent-primary);
 }
 
-/* Responsive */
-@media (max-width: 1200px) {
-  .hero-floating-code {
-    right: -20px;
-    transform: scale(0.9);
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.25rem;
+    padding: 2.25rem 1rem;
   }
-}
-
-@media (max-width: 992px) {
-  .hero-grid { grid-template-columns: 1fr; }
-  .hero-headline { font-size: 2.8rem; }
-  .programming-grid { grid-template-columns: 1fr; }
-  .timeline-grid { grid-template-columns: 1fr; }
-  .transmission-grid { grid-template-columns: 1fr; }
-  .hud-nav { display: none; }
-  .hero-floating-code { display: none; }
-  .mobile-showcase-grid { grid-template-columns: 1fr !important; }
 }
 
 /* ==========================================================================
@@ -1590,7 +1609,7 @@ footer {
 }
 
 /* ==========================================================================
-   COMPREHENSIVE MOBILE & TABLET RESPONSIVE SYSTEM
+   COMPREHENSIVE MOBILE & TOUCH RESPONSIVE SYSTEM
    ========================================================================== */
 
 /* Touch Device Optimization */
@@ -1598,12 +1617,12 @@ footer {
   .custom-cursor {
     display: none !important;
   }
-  body, a, button, input, textarea {
+  body, a, button, input, textarea, select {
     cursor: auto !important;
   }
 }
 
-/* Tablet & Smaller Desktops (<= 992px) */
+/* Tablet & Smaller Screen Desktops (<= 992px) */
 @media (max-width: 992px) {
   .hero-grid { 
     grid-template-columns: 1fr; 
@@ -1614,10 +1633,31 @@ footer {
   .hero-headline { 
     font-size: clamp(2.2rem, 7vw, 3.2rem); 
   }
-  
-  .hero-avatar-wrapper {
+
+  .hero-visual-stage {
+    height: 480px;
+    width: 100%;
+    max-width: 380px;
     margin: 0 auto;
-    max-width: 300px;
+  }
+
+  .hero-halo-glow {
+    width: 350px;
+    height: 350px;
+  }
+
+  .hero-neon-diamond {
+    width: 270px;
+    height: 270px;
+  }
+
+  .hero-portrait-cutout {
+    height: 460px;
+    max-width: 100%;
+  }
+
+  .hero-portrait-cutout img {
+    transform: scale(1.1);
   }
 
   .mobile-menu-toggle { 
@@ -1643,7 +1683,7 @@ footer {
     padding: 1.25rem 1.5rem;
     gap: 0.75rem;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.95);
-    z-index: 999;
+    z-index: 9999;
   }
 
   .hud-nav.mobile-open .nav-link {
@@ -1657,7 +1697,7 @@ footer {
 
   .hero-floating-code,
   .hero-floating-badge { 
-    display: none; 
+    display: none !important; 
   }
 
   .mobile-showcase-grid { 
@@ -1677,20 +1717,40 @@ footer {
     grid-template-columns: 1fr; 
   }
 
-  .skilltree-branches {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
+  .hero-social-profiles {
+    justify-content: center;
+  }
+
+  .hero-cta-group {
+    justify-content: center;
   }
 }
 
-/* Standard Mobile Devices (<= 768px) */
+/* Standard Mobile Phones & Phablets (<= 768px) */
 @media (max-width: 768px) {
+  /* Prevent horizontal scrolling entirely */
+  html, body {
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100vw;
+  }
+
+  /* Compact HUD actions on mobile */
+  #btn-crt-toggle,
+  #btn-console-toggle {
+    display: none !important;
+  }
+
+  .game-hud-header {
+    padding: 0.6rem 1rem;
+  }
+
   section {
-    padding: 3.5rem 1.2rem;
+    padding: 3.5rem 1rem;
   }
 
   .section-title {
-    font-size: 1.8rem;
+    font-size: 1.75rem;
   }
 
   .section-desc {
@@ -1698,31 +1758,96 @@ footer {
     margin-bottom: 2rem;
   }
 
+  /* Scaled Hero Avatar Stage */
+  .hero-visual-stage {
+    height: 380px;
+    max-width: 300px;
+  }
+
+  .hero-halo-glow {
+    width: 280px;
+    height: 280px;
+  }
+
+  .hero-neon-diamond {
+    width: 210px;
+    height: 210px;
+  }
+
+  .hero-portrait-cutout {
+    height: 360px;
+  }
+
+  .hero-portrait-cutout img {
+    transform: scale(1.05);
+  }
+
+  .hero-headline {
+    font-size: clamp(1.85rem, 6.5vw, 2.6rem);
+  }
+
+  .hero-role-tag {
+    font-size: 0.72rem;
+    letter-spacing: 1px;
+    padding: 0.35rem 0.75rem;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta-group .cyber-btn {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero-social-profiles {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem;
+  }
+
+  .hero-social-btn {
+    padding: 0.45rem 0.8rem;
+    font-size: 0.75rem;
+  }
+
+  /* Phone Mockup on Mobile */
   .cyber-phone-mockup {
-    max-width: 270px;
-    height: 520px;
+    max-width: 260px;
+    height: 500px;
     border-radius: 28px;
   }
 
   .cyber-desktop-mockup {
     border-radius: 8px;
+    width: 100%;
+    aspect-ratio: 16/9;
+  }
+
+  .cyber-card {
+    padding: 1.25rem !important;
   }
 
   .gdd-features-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 0.75rem;
   }
 
   .gdd-feature-card {
-    padding: 1rem;
+    padding: 0.85rem 1rem;
   }
 
+  /* Touch-ready scrollable filter bar */
   .projects-filter-bar {
     display: flex;
     overflow-x: auto;
     white-space: nowrap;
     gap: 0.5rem;
-    padding-bottom: 0.6rem;
+    padding: 0.4rem 0.2rem 0.8rem 0.2rem;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
   }
@@ -1741,28 +1866,39 @@ footer {
     grid-template-columns: 1fr;
   }
 
+  /* Full-width modals on mobile */
+  .modal-overlay,
+  .gdd-modal-overlay {
+    padding: 0.5rem;
+  }
+
   .modal-content,
   .gdd-modal-content {
-    width: 95vw;
-    max-height: 90vh;
+    width: 96vw;
+    max-height: 92vh;
     border-radius: 8px;
+    margin: 0;
   }
 
-  .gdd-modal-header {
-    padding: 1rem;
+  .gdd-modal-header,
+  .modal-header {
+    padding: 0.85rem 1rem;
     flex-direction: column;
     align-items: flex-start;
-    gap: 0.75rem;
+    gap: 0.6rem;
   }
 
-  .gdd-modal-body {
-    padding: 1.25rem 1rem;
+  .gdd-modal-body,
+  .modal-body {
+    padding: 1rem;
     font-size: 0.86rem;
+    -webkit-overflow-scrolling: touch;
   }
 
   .form-input,
   .form-textarea {
     font-size: 16px !important; /* Prevents auto-zoom in iOS Safari */
+    width: 100%;
   }
 
   .footer-links {
@@ -1772,28 +1908,38 @@ footer {
   }
 }
 
-/* Small Screen Phones (<= 480px) */
+/* Compact Mobile Screens (<= 480px) */
 @media (max-width: 480px) {
   .hero-headline {
-    font-size: 2rem;
-  }
-
-  .hero-role-tag {
-    font-size: 0.72rem;
-    letter-spacing: 1px;
+    font-size: 1.85rem;
   }
 
   .hero-subtitle {
-    font-size: 0.88rem;
+    font-size: 0.86rem;
   }
 
-  .gdd-features-grid {
-    grid-template-columns: 1fr;
+  .hero-visual-stage {
+    height: 320px;
+    max-width: 260px;
+  }
+
+  .hero-halo-glow {
+    width: 240px;
+    height: 240px;
+  }
+
+  .hero-neon-diamond {
+    width: 175px;
+    height: 175px;
+  }
+
+  .hero-portrait-cutout {
+    height: 300px;
   }
 
   .cyber-phone-mockup {
-    max-width: 250px;
-    height: 480px;
+    max-width: 240px;
+    height: 460px;
   }
 
   .cyber-btn {
@@ -1809,6 +1955,7 @@ footer {
     flex-wrap: wrap;
     justify-content: center;
     gap: 0.4rem;
+    width: 100%;
   }
 
   .phone-ctrl-btn {
