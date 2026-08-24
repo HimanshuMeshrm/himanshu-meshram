@@ -32,8 +32,71 @@ class TransmissionPortal {
 
     if (this.downloadCvBtn) {
       this.downloadCvBtn.addEventListener('click', () => {
-        this.generateAndDownloadCV();
+        this.openResumeModal();
       });
+    }
+
+    // Bind In-Browser Resume Modal controls
+    const resumeModal = document.getElementById('resume-modal');
+    const closeResumeBtn = document.getElementById('btn-close-resume-modal');
+    const downloadPdfBtn = document.getElementById('btn-modal-download-pdf');
+
+    if (closeResumeBtn && resumeModal) {
+      closeResumeBtn.addEventListener('click', () => {
+        this.closeResumeModal();
+      });
+      resumeModal.addEventListener('click', (e) => {
+        if (e.target === resumeModal) this.closeResumeModal();
+      });
+    }
+
+    if (downloadPdfBtn) {
+      downloadPdfBtn.addEventListener('click', () => {
+        this.downloadPDFResume();
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && resumeModal && resumeModal.classList.contains('open')) {
+        this.closeResumeModal();
+      }
+    });
+  }
+
+  openResumeModal() {
+    const modal = document.getElementById('resume-modal');
+    if (modal) {
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      if (window.soundFX) window.soundFX.playModalOpen();
+      if (window.achievementSystem) {
+        window.achievementSystem.addXP(25);
+        window.achievementSystem.showToast("Resume Inspected", "Viewing Himanshu Meshram's Technical Resume.");
+      }
+    }
+  }
+
+  closeResumeModal() {
+    const modal = document.getElementById('resume-modal');
+    if (modal) {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+      if (window.soundFX) window.soundFX.playModalClose();
+    }
+  }
+
+  downloadPDFResume() {
+    if (window.soundFX) window.soundFX.playClick();
+    const a = document.createElement('a');
+    a.href = 'assets/docs/Himanshu_Meshram_Resume.pdf';
+    a.download = 'Himanshu_Meshram_Resume.pdf';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+
+    if (window.achievementSystem) {
+      window.achievementSystem.addXP(50);
+      window.achievementSystem.showToast("PDF Downloaded", "Official PDF Resume saved to your device!");
     }
   }
 

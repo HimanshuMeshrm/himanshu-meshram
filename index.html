@@ -92,7 +92,7 @@
             VIEW MY GAMES 🕹️
           </a>
           <button id="btn-hero-resume" class="cyber-btn btn-secondary">
-            DOWNLOAD RESUME 📄
+            VIEW &amp; DOWNLOAD RESUME (PDF) 📄
           </button>
         </div>
 
@@ -1033,10 +1033,13 @@
           </div>
         </div>
 
-        <div style="margin-top: 2rem;">
-          <button id="btn-download-cv" class="cyber-btn btn-secondary" style="width: 100%;">
-            DOWNLOAD RESUME (PDF / TXT) 📄
+        <div style="margin-top: 2rem; display: flex; flex-direction: column; gap: 0.75rem;">
+          <button id="btn-download-cv" class="cyber-btn" style="width: 100%;">
+            VIEW RESUME IN BROWSER 📄
           </button>
+          <a href="assets/docs/Himanshu_Meshram_Resume.pdf" download="Himanshu_Meshram_Resume.pdf" class="cyber-btn btn-secondary" style="width: 100%; text-align: center; text-decoration: none; justify-content: center;">
+            DIRECT PDF DOWNLOAD ⬇️
+          </a>
         </div>
       </div>
     </div>
@@ -1532,6 +1535,138 @@
     </div>
   </div>
 
+  <!-- Interactive Technical Resume Viewer Modal -->
+  <div id="resume-modal" class="gdd-modal-overlay">
+    <div class="gdd-modal-content" style="max-width: 920px; height: 90vh;">
+      <div class="gdd-modal-header" style="background: var(--bg-tertiary);">
+        <div>
+          <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-primary); letter-spacing: 1px;">CURRICULUM VITAE // DIRECT PREVIEW</span>
+          <h3 style="font-family: var(--font-display); font-size: 1.15rem; color: #fff; margin-top: 0.2rem;">Himanshu Meshram — Technical Resume</h3>
+        </div>
+        <div style="display: flex; gap: 0.6rem; align-items: center; flex-wrap: wrap;">
+          <a href="assets/docs/Himanshu_Meshram_Resume.pdf" download="Himanshu_Meshram_Resume.pdf" class="cyber-btn" style="padding: 0.45rem 0.9rem; font-size: 0.75rem; text-decoration: none;">
+            ⬇️ DOWNLOAD PDF
+          </a>
+          <a href="assets/docs/Himanshu_Meshram_Resume.pdf" target="_blank" class="cyber-btn btn-secondary" style="padding: 0.45rem 0.9rem; font-size: 0.75rem; text-decoration: none;">
+            👁️ OPEN PDF TAB
+          </a>
+          <button id="btn-close-resume-modal" class="hud-icon-btn" style="width: 32px; height: 32px; font-size: 1.1rem;" title="Close Resume">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="gdd-modal-body" style="padding: 1.5rem 1rem; background: #080c14;">
+        <!-- Clean Interactive Paper Document -->
+        <div style="background: #ffffff; color: #0f172a; border-radius: 6px; padding: 2.5rem 2rem; box-shadow: 0 10px 40px rgba(0,0,0,0.6); max-width: 800px; margin: 0 auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+          
+          <!-- Header -->
+          <div style="border-bottom: 2px solid #ea580c; padding-bottom: 1rem; margin-bottom: 1.25rem;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem;">
+              <div>
+                <h1 style="font-size: 1.65rem; font-weight: 800; color: #0f172a; margin: 0; letter-spacing: -0.5px;">HIMANSHU MESHRAM</h1>
+                <div style="font-size: 0.88rem; font-weight: 700; color: #ea580c; margin-top: 0.25rem;">GAME PROGRAMMER | UNITY &amp; UNREAL ENGINE 5 DEVELOPER</div>
+              </div>
+              <div style="font-size: 0.8rem; color: #475569; text-align: right; line-height: 1.5;">
+                <div>📍 Mumbai, India (Open to Remote &amp; Relocation)</div>
+                <div>✉️ <a href="mailto:himanshumeshram.gamedev@gmail.com" style="color: #0284c7; text-decoration: none;">himanshumeshram.gamedev@gmail.com</a></div>
+              </div>
+            </div>
+            
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.78rem; color: #0284c7; margin-top: 0.6rem;">
+              <a href="https://github.com/HimanshuMeshrm" target="_blank" style="color: #0284c7; text-decoration: none; font-weight: 600;">🔗 GitHub: HimanshuMeshrm</a>
+              <a href="https://www.linkedin.com/in/himanshu-meshram-2782b4313/" target="_blank" style="color: #0284c7; text-decoration: none; font-weight: 600;">🔗 LinkedIn: Himanshu Meshram</a>
+              <a href="https://himanshumeshrm.itch.io/" target="_blank" style="color: #0284c7; text-decoration: none; font-weight: 600;">🕹️ Itch.io: himanshumeshrm</a>
+              <a href="https://www.youtube.com/@GameDevHimshu" target="_blank" style="color: #0284c7; text-decoration: none; font-weight: 600;">📺 YouTube: @GameDevHimshu</a>
+            </div>
+          </div>
+
+          <!-- Summary -->
+          <div style="margin-bottom: 1.25rem;">
+            <div style="font-size: 0.9rem; font-weight: 800; color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.25rem; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.5px;">Professional Summary</div>
+            <p style="font-size: 0.82rem; color: #334155; line-height: 1.6; margin: 0;">
+              Dedicated <strong>Game Programmer</strong> and Game Development student specializing in gameplay systems engineering, responsive character controllers, intelligent enemy AI state machines, dynamic temporal mechanics, and zero-GC memory optimization. Experienced in translating technical Game Design Documents (GDD) into high-performance release builds across <strong>Unity (C#)</strong> and <strong>Unreal Engine 5 (Blueprints)</strong>.
+            </p>
+          </div>
+
+          <!-- Featured Projects -->
+          <div style="margin-bottom: 1.25rem;">
+            <div style="font-size: 0.9rem; font-weight: 800; color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.25rem; margin-bottom: 0.6rem; text-transform: uppercase; letter-spacing: 0.5px;">Featured Game Projects</div>
+            
+            <!-- Stasis Run -->
+            <div style="margin-bottom: 0.75rem;">
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700; color: #0f172a;">
+                <span>Stasis Run (Freeze Run) — <span style="color: #ea580c; font-weight: 600;">Unity 3D | C# | Android Mobile</span></span>
+                <span style="font-size: 0.78rem; color: #64748b;">Solo Developer</span>
+              </div>
+              <ul style="font-size: 0.78rem; color: #334155; line-height: 1.5; margin: 0.25rem 0 0 1.2rem; padding: 0;">
+                <li>Implemented signature time-dilation mechanic with <code>Time.timeScale</code> and <code>Time.fixedDeltaTime</code> recalculations triggered by screen-hold gestures.</li>
+                <li>Engineered continuous energy depletion/regeneration loop with real-time UI canvas feedback and fail-safe time resumption.</li>
+                <li>Designed deterministic hazard recycling using a FIFO object pooling pipeline, eliminating GC allocs during runtime.</li>
+              </ul>
+            </div>
+
+            <!-- Don't Look Back -->
+            <div style="margin-bottom: 0.75rem;">
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700; color: #0f172a;">
+                <span>Don't Look Back — <span style="color: #ea580c; font-weight: 600;">Unreal Engine 5 | Visual Blueprints | PC Windows</span></span>
+                <span style="font-size: 0.78rem; color: #64748b;">Solo Developer</span>
+              </div>
+              <ul style="font-size: 0.78rem; color: #334155; line-height: 1.5; margin: 0.25rem 0 0 1.2rem; padding: 0;">
+                <li>Developed atmospheric first-person corridor horror game with modular Trigger Box collision dispatchers and dynamic lighting safe zones.</li>
+                <li>Architected Shadow Entity AI pursuit behavior with sensory detection cones, speed multipliers, and safe-light stun triggers.</li>
+                <li>Integrated multi-layered spatial audio ambiance, heartbeat proximity frequency modulation, and jump-scare camera shake.</li>
+              </ul>
+            </div>
+
+            <!-- Time Shards -->
+            <div>
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700; color: #0f172a;">
+                <span>Time Shards — <span style="color: #ea580c; font-weight: 600;">Unity 3D | C# | PC 3D Isometric</span></span>
+                <span style="font-size: 0.78rem; color: #64748b;">Solo Developer</span>
+              </div>
+              <ul style="font-size: 0.78rem; color: #334155; line-height: 1.5; margin: 0.25rem 0 0 1.2rem; padding: 0;">
+                <li>Created 3D isometric puzzle-action game with polymorphic <code>ITimeManipulatable</code> interface decoupling time control from physics.</li>
+                <li>Engineered temporal abilities: Saw Blade Stasis (Q), Platform Mid-Air Freezing (E), and 3-Shard Laser Barrier Unlock (F).</li>
+                <li>Built enemy drone AI with NavMesh patrol/pursuit states, custom raycast projectile shooting, and interactive health/energy HUDs.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Technical Skills -->
+          <div style="margin-bottom: 1.25rem;">
+            <div style="font-size: 0.9rem; font-weight: 800; color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.25rem; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.5px;">Technical Skills &amp; Competencies</div>
+            <div style="display: grid; grid-template-columns: 140px 1fr; gap: 0.35rem 0.75rem; font-size: 0.78rem; color: #334155; line-height: 1.5;">
+              <div style="font-weight: 700; color: #0f172a;">Engines &amp; Tools:</div>
+              <div>Unity 3D (6 / LTS), Unreal Engine 5, Visual Studio, Git, GitHub, Blender, Figma</div>
+              <div style="font-weight: 700; color: #0f172a;">Languages:</div>
+              <div>C#, C++, Visual Scripting / Blueprints, ShaderLab / HLSL (Basics)</div>
+              <div style="font-weight: 700; color: #0f172a;">Architecture:</div>
+              <div>Finite State Machines (FSM), Generic Object Pooling (Zero-GC), Command Pattern, Interface Polymorphism, Decoupled Event Systems</div>
+              <div style="font-weight: 700; color: #0f172a;">Math &amp; Physics:</div>
+              <div>Vector Mathematics, Quaternions, Raycasting, Kinematics, Unscaled Time Interpolation</div>
+            </div>
+          </div>
+
+          <!-- Education & Milestones -->
+          <div>
+            <div style="font-size: 0.9rem; font-weight: 800; color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.25rem; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.5px;">Education &amp; Milestones</div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.82rem; font-weight: 700; color: #0f172a;">
+              <span>Bachelor of Computer Applications (BCA) — Game Development</span>
+              <span style="color: #64748b;">2024 — 2027</span>
+            </div>
+            <div style="font-size: 0.78rem; color: #64748b; margin-bottom: 0.4rem;">Seamedu School of Pro-Expressionism, Mumbai, India</div>
+            <ul style="font-size: 0.78rem; color: #334155; line-height: 1.5; margin: 0 0 0 1.2rem; padding: 0;">
+              <li><strong>Game Jams:</strong> Global Game Jam &amp; GMTK Game Jam participant — delivered complete prototypes within 48-hour sprints.</li>
+              <li><strong>Playable Portfolio:</strong> 3+ published builds across Android APK and PC Windows on Itch.io.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Scripts -->
   <script src="js/audio.js"></script>
   <script src="js/cursor.js"></script>
@@ -1544,12 +1679,12 @@
   <script src="js/transmission.js"></script>
 
   <script>
-    // Bind Hero Resume button to transmission CV generator
+    // Bind Hero Resume button to resume viewer modal
     document.addEventListener('DOMContentLoaded', () => {
       const heroResumeBtn = document.getElementById('btn-hero-resume');
       if (heroResumeBtn && window.transmission) {
         heroResumeBtn.addEventListener('click', () => {
-          window.transmission.generateAndDownloadCV();
+          window.transmission.openResumeModal();
         });
       }
     });
