@@ -779,13 +779,13 @@
 
     <!-- Filter Bar -->
     <div class="projects-filter-bar" style="margin-bottom: 2rem;">
-      <button class="filter-btn active" data-filter="all">ALL PROJECTS (6)</button>
-      <button class="filter-btn" data-filter="unity">UNITY / C# (5)</button>
+      <button class="filter-btn active" data-filter="all">ALL PROJECTS (16)</button>
+      <button class="filter-btn" data-filter="unity">UNITY / C# (15)</button>
       <button class="filter-btn" data-filter="unreal">UNREAL ENGINE 5 (1)</button>
-      <button class="filter-btn" data-filter="mobile">MOBILE (2)</button>
-      <button class="filter-btn" data-filter="pc">PC (5)</button>
-      <button class="filter-btn" data-filter="jam">GAME JAMS / HACKATHONS (2)</button>
-      <button class="filter-btn" data-filter="team">GROUP / TEAM (2)</button>
+      <button class="filter-btn" data-filter="mobile">MOBILE (5)</button>
+      <button class="filter-btn" data-filter="pc">PC (11)</button>
+      <button class="filter-btn" data-filter="jam">GAME JAMS (2)</button>
+      <button class="filter-btn" data-filter="systems">SYSTEMS &amp; PHYSICS (4)</button>
     </div>
 
     <!-- Projects Grid -->
@@ -1181,22 +1181,22 @@
 
   <!-- 11. GITHUB SECTION -->
   <section id="github-section">
-    <div class="section-tag">OPEN SOURCE</div>
-    <h2 class="section-title">FEATURED GITHUB REPOSITORIES</h2>
+    <div class="section-tag">OPEN SOURCE &amp; REPOSITORIES</div>
+    <h2 class="section-title">MORE PROJECTS ON GITHUB</h2>
     <p class="section-desc">
-      Quality repositories with clean commit history, modular architecture, and thorough documentation.
+      Explore all gameplay systems, mechanics prototypes, and open-source game repositories created by Himanshu Meshram.
     </p>
 
     <div class="github-grid">
-      <!-- Repo 1 -->
-      <a href="https://github.com/HimanshuMeshrm" target="_blank" class="repo-card">
+      <!-- Repo 1: Advanced-Parkour-System -->
+      <a href="https://github.com/HimanshuMeshrm/Advanced-Parkour-System" target="_blank" class="repo-card">
         <div>
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Stasis-Run-Mobile-Engine</strong>
-            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-tertiary);">C# 96%</span>
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Advanced-Parkour-System</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #00d2ff;">C# // Kinematics</span>
           </div>
           <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
-            Unity C# source code for time-scale manipulation, energy management loops, and one-touch gesture handlers.
+            Procedural 3D ledge detection raycasts, obstacle vaulting, wall climbing, sliding, and root-motion animations.
           </p>
         </div>
         <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
@@ -1206,15 +1206,33 @@
         </div>
       </a>
 
-      <!-- Repo 2 -->
-      <a href="https://github.com/HimanshuMeshrm" target="_blank" class="repo-card">
+      <!-- Repo 2: First-Person-Shooter -->
+      <a href="https://github.com/HimanshuMeshrm/First-Person-Shooter" target="_blank" class="repo-card">
         <div>
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Unity-AI-FSM-Framework</strong>
-            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-tertiary);">C# 100%</span>
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">First-Person-Shooter</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #ff5555;">C# // Combat</span>
           </div>
           <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
-            Lightweight, decoupled finite state machine architecture for Unity enemy AI behaviors and patrol loops.
+            Modular FPS framework with procedural weapon sway, spring recoil kickback, hitscan ballistics, and crosshair bloom.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Unity 3D</span>
+        </div>
+      </a>
+
+      <!-- Repo 3: EnemyAI_StateMachine -->
+      <a href="https://github.com/HimanshuMeshrm/EnemyAI_StateMachine" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">EnemyAI_StateMachine</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #39ff14;">C# // AI FSM</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Decoupled Finite State Machine AI architecture for patrol paths, sensory cones, alert checks, and attack states.
           </p>
         </div>
         <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
@@ -1224,21 +1242,165 @@
         </div>
       </a>
 
-      <!-- Repo 3 -->
-      <a href="https://github.com/HimanshuMeshrm" target="_blank" class="repo-card">
+      <!-- Repo 4: Save-the-tree-game -->
+      <a href="https://github.com/HimanshuMeshrm/Save-the-tree-game" target="_blank" class="repo-card">
         <div>
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Unity-ObjectPooling-Kit</strong>
-            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-tertiary);">C# 100%</span>
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Save-the-tree-game</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #27c93f;">C# // Survival</span>
           </div>
           <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
-            Generic, thread-safe object pooling utility to achieve zero GC allocations during bullet-hell spawns.
+            Environmental survival defense game protecting the sacred ancient tree from incoming blight creature waves.
           </p>
         </div>
         <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
           <span>⭐ Star</span>
           <span>🍴 Fork</span>
-          <span>Optimization</span>
+          <span>Unity 3D</span>
+        </div>
+      </a>
+
+      <!-- Repo 5: Trash-Collector -->
+      <a href="https://github.com/HimanshuMeshrm/Trash-Collector" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Trash-Collector</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #ffaa00;">C# // Physics</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Physics-driven recycling arcade game with sorting trigger classification, multiplier combos, and item physics.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Unity 3D</span>
+        </div>
+      </a>
+
+      <!-- Repo 6: Rocket-Shooter -->
+      <a href="https://github.com/HimanshuMeshrm/Rocket-Shooter" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Rocket-Shooter</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #ff3cb4;">C# // Arcade</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Retro space arcade shooter featuring high-density projectile pooling, zero-GC particle thrusters, and explosive VFX.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Arcade</span>
+        </div>
+      </a>
+
+      <!-- Repo 7: Cat-Runner -->
+      <a href="https://github.com/HimanshuMeshrm/Cat-Runner" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Cat-Runner</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #00d2ff;">C# // Mobile</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            3D endless runner featuring multi-lane swipe gestures, collectible streaks, double jumping, and procedural tracks.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Mobile</span>
+        </div>
+      </a>
+
+      <!-- Repo 8: Fruit-Collector -->
+      <a href="https://github.com/HimanshuMeshrm/Fruit-Collector" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Fruit-Collector</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #ffaa00;">C# // Casual</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Reflex catch-and-collect game with falling object physics, hazardous bombs, combo multipliers, and score UI.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Casual</span>
+        </div>
+      </a>
+
+      <!-- Repo 9: Ball-Dodge -->
+      <a href="https://github.com/HimanshuMeshrm/Ball-Dodge" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Ball-Dodge</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #ff5555;">C# // Reflex</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Fast-paced reflex survival game dodging geometric projectile barrages with dynamic near-miss score scaling.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Reflex</span>
+        </div>
+      </a>
+
+      <!-- Repo 10: Player-Runner -->
+      <a href="https://github.com/HimanshuMeshrm/Player-Runner" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Player-Runner</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #39ff14;">C# // Runner</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Dynamic 3D obstacle runner featuring low-profile sliding, hurdle jumping, speed pads, and touch navigation.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Mobile</span>
+        </div>
+      </a>
+
+      <!-- Repo 11: Statis-Run-Mobile-Ball-Runner-Game -->
+      <a href="https://github.com/HimanshuMeshrm/Statis-Run-Mobile-Ball-Runner-Game" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Statis-Run-Mobile-Engine</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-tertiary);">C# // Mobile</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Unity C# source code for time-scale manipulation, energy management loops, and one-touch gesture handlers.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Mobile</span>
+        </div>
+      </a>
+
+      <!-- Repo 12: Dont-Look-Back-Unreal-Game -->
+      <a href="https://github.com/HimanshuMeshrm/Dont-Look-Back-Unreal-Game" target="_blank" class="repo-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <strong style="color: var(--accent-primary); font-family: var(--font-display);">Dont-Look-Back-Unreal-Game</strong>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #ff5555;">UE5 // Horror</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+            Unreal Engine 5 project files, shadow entity AI behavior trees, safe light triggers, and Lumen lighting.
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem;">
+          <span>⭐ Star</span>
+          <span>🍴 Fork</span>
+          <span>Unreal 5</span>
         </div>
       </a>
     </div>
