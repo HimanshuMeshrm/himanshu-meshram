@@ -7,6 +7,7 @@ const PROJECTS_DATA = [
   {
     id: "stasis-run",
     title: "Stasis Run (Freeze Run)",
+    isFeatured: true,
     genre: "Casual / Arcade / Time-Control Mobile Runner",
     badge: "SOLO MOBILE RELEASE // 60 FPS",
     engine: "Unity 3D / C#",
@@ -85,6 +86,7 @@ public class TimeFreezeController : MonoBehaviour {
   {
     id: "dont-look-back",
     title: "Don't Look Back",
+    isFeatured: true,
     genre: "First-Person Atmospheric / Psychological Horror",
     badge: "UNREAL ENGINE 5 // BLUEPRINTS",
     engine: "Unreal Engine 5",
@@ -144,6 +146,7 @@ Event OnOverlapEnd (OverlappedComponent, OtherActor) {
   {
     id: "time-shards",
     title: "Time Shards",
+    isFeatured: true,
     genre: "3D Isometric / Puzzle-Action & Combat",
     badge: "FEATURED PC TITLE // 60 FPS",
     engine: "Unity 3D / C#",
@@ -213,6 +216,7 @@ public class StasisPlatform : MonoBehaviour, ITimeManipulatable {
   {
     id: "echoes-of-the-past",
     title: "Echoes of the Past",
+    isFeatured: true,
     genre: "First-Person Psychological Horror & Reality Shifting",
     badge: "TEAM PROJECT // REALITY LOCK CAMERA",
     engine: "Unity 3D / C#",
@@ -277,6 +281,7 @@ public class AnomalyObject : MonoBehaviour {
   {
     id: "plateformer",
     title: "PlateFormer",
+    isFeatured: true,
     genre: "2.5D Puzzle-Platformer / Dimension Shifter",
     badge: "HACKATHON GAME JAM // 48-HR SPRINT",
     engine: "Unity 3D / C#",
@@ -357,6 +362,7 @@ public class DimensionManager : MonoBehaviour {
   {
     id: "supermarket-tycoon",
     title: "SuperMarket Tycoon",
+    isFeatured: true,
     genre: "Business Management / Idle Tycoon Simulator",
     badge: "HACKATHON GAME JAM // BUSINESS SIMULATOR",
     engine: "Unity 3D / C#",
@@ -431,6 +437,7 @@ public class SupermarketShelf : MonoBehaviour {
   {
     id: "advanced-parkour-system",
     title: "Advanced 3D Parkour System",
+    isFeatured: false,
     genre: "Kinematic Locomotion / Procedural Traversal",
     badge: "PHYSICS & KINEMATICS // 3D PARKOUR",
     engine: "Unity 3D / C#",
@@ -488,6 +495,7 @@ public class ParkourController : MonoBehaviour {
   {
     id: "first-person-shooter",
     title: "FPS Controller & Weapon System",
+    isFeatured: false,
     genre: "First-Person Shooter / Modular Ballistics",
     badge: "COMBAT FRAMEWORK // BALLISTICS",
     engine: "Unity 3D / C#",
@@ -543,6 +551,7 @@ public class WeaponRecoil : MonoBehaviour {
   {
     id: "enemy-ai-statemachine",
     title: "Enemy AI Finite State Machine",
+    isFeatured: false,
     genre: "AI Architecture / Gameplay Systems",
     badge: "AI ARCHITECTURE // FSM",
     engine: "Unity 3D / C#",
@@ -600,6 +609,7 @@ public class ChaseState : IEnemyState {
   {
     id: "trash-collector",
     title: "Trash Collector",
+    isFeatured: false,
     genre: "Physics-Based Action / Sorting Arcade",
     badge: "PHYSICS ARCADE // 3D",
     engine: "Unity 3D / C#",
@@ -652,6 +662,7 @@ public class RecyclingBin : MonoBehaviour {
   {
     id: "save-the-tree",
     title: "Save the Tree",
+    isFeatured: false,
     genre: "Environmental Action / Survival Defense",
     badge: "ACTION DEFENSE // SURVIVAL",
     engine: "Unity 3D / C#",
@@ -705,6 +716,7 @@ public class SacredTree : MonoBehaviour {
   {
     id: "rocket-shooter",
     title: "Rocket Shooter",
+    isFeatured: false,
     genre: "Space Arcade / Bullet-Hell Combat",
     badge: "ARCADE SHOOTER // RETRO",
     engine: "Unity 3D / C#",
@@ -764,6 +776,7 @@ public class LaserPool : MonoBehaviour {
   {
     id: "cat-runner",
     title: "Cat Runner 3D",
+    isFeatured: false,
     genre: "Endless Runner / Mobile Arcade",
     badge: "3D RUNNER // CASUAL",
     engine: "Unity 3D / C#",
@@ -818,6 +831,7 @@ public class TrackManager : MonoBehaviour {
   {
     id: "fruit-collector",
     title: "Fruit Collector Arcade",
+    isFeatured: false,
     genre: "Catch & Score / Reflex Casual",
     badge: "CASUAL ARCADE // 2D/3D",
     engine: "Unity 3D / C#",
@@ -867,6 +881,7 @@ public class BasketController : MonoBehaviour {
   {
     id: "ball-dodge",
     title: "Ball Dodge Reflex",
+    isFeatured: false,
     genre: "Survival Reflex / Arcade Action",
     badge: "REFLEX SURVIVAL // ARCADE",
     engine: "Unity 3D / C#",
@@ -915,6 +930,7 @@ public class DodgeDetector : MonoBehaviour {
   {
     id: "player-runner",
     title: "Player Runner",
+    isFeatured: false,
     genre: "Obstacle Traversal / Parkour Runner",
     badge: "RUNNER // OBSTACLES",
     engine: "Unity 3D / C#",
@@ -977,7 +993,13 @@ class ProjectsManager {
     this.modalBody = document.getElementById('project-modal-body');
     this.modalCloseBtn = document.getElementById('project-modal-close');
 
-    this.currentFilter = 'all';
+    // More Projects Modal
+    this.moreProjectsModal = document.getElementById('more-projects-modal');
+    this.moreProjectsGrid = document.getElementById('more-projects-grid');
+    this.closeMoreProjectsBtn = document.getElementById('btn-close-more-projects');
+    this.moreSearchInput = document.getElementById('more-projects-search');
+
+    this.currentFilter = 'featured';
     this.init();
   }
 
@@ -985,6 +1007,7 @@ class ProjectsManager {
     this.renderCards();
     this.bindFilters();
     this.bindModalEvents();
+    this.bindMoreProjectsModal();
   }
 
   bindFilters() {
@@ -994,6 +1017,7 @@ class ProjectsManager {
         btn.classList.add('active');
         this.currentFilter = btn.dataset.filter;
         this.renderCards();
+        if (window.soundFX) window.soundFX.playClick();
       });
     });
   }
@@ -1002,18 +1026,25 @@ class ProjectsManager {
     if (!this.grid) return;
     this.grid.innerHTML = '';
 
-    const filtered = this.currentFilter === 'all' 
-      ? PROJECTS_DATA 
-      : PROJECTS_DATA.filter(p => {
-          if (this.currentFilter === 'unity') return p.engine.toLowerCase().includes('unity');
-          if (this.currentFilter === 'unreal') return p.engine.toLowerCase().includes('unreal');
-          if (this.currentFilter === 'mobile') return p.platform.toLowerCase().includes('android') || p.platform.toLowerCase().includes('mobile');
-          if (this.currentFilter === 'pc') return p.platform.toLowerCase().includes('pc');
-          if (this.currentFilter === 'team') return p.team.toLowerCase().includes('team') || p.tags.some(t => t.toLowerCase().includes('team'));
-          if (this.currentFilter === 'jam') return p.tags.some(t => t.toLowerCase().includes('jam') || t.toLowerCase().includes('hackathon'));
-          if (this.currentFilter === 'systems') return p.tags.some(t => t.toLowerCase().includes('parkour') || t.toLowerCase().includes('ai') || t.toLowerCase().includes('fsm') || t.toLowerCase().includes('fps') || t.toLowerCase().includes('physics'));
-          return true;
-        });
+    let filtered = [];
+
+    if (this.currentFilter === 'featured' || this.currentFilter === 'all') {
+      // By default, only show the 6 Featured projects on screen
+      filtered = PROJECTS_DATA.filter(p => p.isFeatured);
+    } else if (this.currentFilter === 'unity') {
+      filtered = PROJECTS_DATA.filter(p => p.isFeatured && p.engine.toLowerCase().includes('unity'));
+    } else if (this.currentFilter === 'unreal') {
+      filtered = PROJECTS_DATA.filter(p => p.isFeatured && p.engine.toLowerCase().includes('unreal'));
+    } else if (this.currentFilter === 'mobile') {
+      filtered = PROJECTS_DATA.filter(p => p.isFeatured && (p.platform.toLowerCase().includes('android') || p.platform.toLowerCase().includes('mobile')));
+    } else if (this.currentFilter === 'pc') {
+      filtered = PROJECTS_DATA.filter(p => p.isFeatured && p.platform.toLowerCase().includes('pc'));
+    } else if (this.currentFilter === 'jam') {
+      filtered = PROJECTS_DATA.filter(p => p.isFeatured && p.tags.some(t => t.toLowerCase().includes('jam') || t.toLowerCase().includes('hackathon')));
+    } else if (this.currentFilter === 'more') {
+      // "More Projects" option clicked: display the 10 additional GitHub repositories!
+      filtered = PROJECTS_DATA.filter(p => !p.isFeatured);
+    }
 
     filtered.forEach(p => {
       const card = document.createElement('div');
@@ -1067,11 +1098,114 @@ class ProjectsManager {
       });
     });
 
-    this.initCardCanvases();
+    this.initCardCanvases(this.grid);
   }
 
-  initCardCanvases() {
-    const canvases = this.grid.querySelectorAll('.project-canvas-preview');
+  bindMoreProjectsModal() {
+    const openBtns = document.querySelectorAll('.btn-trigger-more-projects, #btn-open-more-projects-modal, #nav-btn-more-projects, #btn-open-more-projects-github');
+    
+    openBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        this.openMoreProjectsModal();
+      });
+    });
+
+    if (this.closeMoreProjectsBtn && this.moreProjectsModal) {
+      this.closeMoreProjectsBtn.addEventListener('click', () => {
+        this.closeMoreProjectsModal();
+      });
+
+      this.moreProjectsModal.addEventListener('click', (e) => {
+        if (e.target === this.moreProjectsModal) this.closeMoreProjectsModal();
+      });
+    }
+
+    if (this.moreSearchInput) {
+      this.moreSearchInput.addEventListener('input', (e) => {
+        this.renderMoreProjectsGrid(e.target.value.toLowerCase());
+      });
+    }
+  }
+
+  openMoreProjectsModal() {
+    if (!this.moreProjectsModal) return;
+    this.renderMoreProjectsGrid('');
+    this.moreProjectsModal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    if (window.soundFX) window.soundFX.playPowerUp();
+  }
+
+  closeMoreProjectsModal() {
+    if (!this.moreProjectsModal) return;
+    this.moreProjectsModal.classList.remove('open');
+    document.body.style.overflow = '';
+    if (window.soundFX) window.soundFX.playClick();
+  }
+
+  renderMoreProjectsGrid(searchTerm = '') {
+    if (!this.moreProjectsGrid) return;
+    this.moreProjectsGrid.innerHTML = '';
+
+    const moreRepos = PROJECTS_DATA.filter(p => !p.isFeatured && (
+      !searchTerm ||
+      p.title.toLowerCase().includes(searchTerm) ||
+      p.desc.toLowerCase().includes(searchTerm) ||
+      p.tags.some(t => t.toLowerCase().includes(searchTerm))
+    ));
+
+    moreRepos.forEach(p => {
+      const card = document.createElement('div');
+      card.className = 'project-card';
+      card.style.background = 'rgba(15, 23, 42, 0.95)';
+      card.style.borderColor = 'rgba(0, 210, 255, 0.25)';
+
+      card.innerHTML = `
+        <div class="project-media-wrapper" style="height: 180px;">
+          <canvas class="project-canvas-preview" data-effect="${p.canvasEffect}"></canvas>
+          <span class="project-badge-tag">${p.badge}</span>
+        </div>
+        <div class="project-body">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.35rem;">
+            <h3 class="project-title" style="font-size: 1.1rem;">${p.title}</h3>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #00d2ff; background: rgba(0, 210, 255, 0.1); padding: 0.15rem 0.45rem; border-radius: 3px;">${p.platform}</span>
+          </div>
+          <span class="project-genre" style="color: var(--accent-primary);">${p.genre}</span>
+          <p class="project-desc" style="font-size: 0.85rem;">${p.desc}</p>
+          
+          <div class="project-tech-tags" style="margin-bottom: 1rem;">
+            ${p.tags.map(t => `<span class="tech-pill" style="font-size: 0.7rem;">${t}</span>`).join('')}
+          </div>
+
+          <div class="project-card-footer" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <button class="cyber-btn btn-view-more-case" data-id="${p.id}" style="padding: 0.45rem 0.9rem; font-size: 0.75rem; flex: 1;">
+              CASE STUDY 📖
+            </button>
+            <a href="${p.githubUrl}" target="_blank" class="cyber-btn btn-secondary" style="padding: 0.45rem 0.8rem; font-size: 0.75rem; text-decoration: none;">
+              GITHUB 💻
+            </a>
+          </div>
+        </div>
+      `;
+
+      this.moreProjectsGrid.appendChild(card);
+    });
+
+    const caseBtns = this.moreProjectsGrid.querySelectorAll('.btn-view-more-case');
+    caseBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.id;
+        const proj = PROJECTS_DATA.find(p => p.id === id);
+        if (proj) this.openModal(proj);
+      });
+    });
+
+    this.initCardCanvases(this.moreProjectsGrid);
+  }
+
+  initCardCanvases(container = this.grid) {
+    if (!container) return;
+    const canvases = container.querySelectorAll('.project-canvas-preview');
     canvases.forEach(cvs => {
       const ctx = cvs.getContext('2d');
       cvs.width = cvs.parentElement.clientWidth || 380;
@@ -1249,8 +1383,9 @@ class ProjectsManager {
       if (e.target === this.modal) this.closeModal();
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && this.modal.classList.contains('open')) {
-        this.closeModal();
+      if (e.key === 'Escape') {
+        if (this.modal && this.modal.classList.contains('open')) this.closeModal();
+        if (this.moreProjectsModal && this.moreProjectsModal.classList.contains('open')) this.closeMoreProjectsModal();
       }
     });
   }
