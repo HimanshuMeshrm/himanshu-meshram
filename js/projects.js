@@ -286,6 +286,160 @@ public class RealityAnomalyNode : MonoBehaviour {
         solution: "Implemented asynchronous material alpha dithering shaders and unified reflection probes across anomaly bounds, preventing visual jarring.",
         result: "Seamless, unsettling reality shifts that maintain high atmospheric tension without rendering artifacts."
     }
+  },
+  {
+    id: "plateformer",
+    title: "PlateFormer",
+    genre: "2.5D Puzzle-Platformer / Dimension Shifter",
+    badge: "HACKATHON GAME JAM // 48-HR SPRINT",
+    engine: "Unity 3D / C#",
+    role: "Gameplay Programmer & Systems Designer",
+    team: "Game Jam Team (4 Devs: Himanshu Meshram, Shreyas, Sujal, Harsh Kumar)",
+    duration: "Game Jam Prototype (48 Hours)",
+    platform: "PC (Controller / Keyboard)",
+    desc: "A fast-paced 2.5D puzzle-platformer set in a giant kitchen where reality becomes unstable. An Unstable Dimension Timer counts down, periodically shifting the environment into alternate dimensional configurations with new platforms, hazards, and traversal routes.",
+    tags: ["Unity 3D", "C#", "Game Jam", "Hackathon", "Dimension Switching", "2.5D Platformer", "Giant Kitchen", "GDD Included"],
+    githubUrl: "https://github.com/HimanshuMeshrm",
+    demoUrl: "#projects-section",
+    itchUrl: "https://himanshumeshrm.itch.io/",
+    videoUrl: "assets/videos/plateformer_gameplay.mp4",
+    thumbnail: "assets/plateformer_thumbnail.jpg",
+    actionThumbnail: "assets/plateformer_thumb_2.jpg",
+    gddPdfUrl: "assets/docs/PLATEFORMER_GDD.pdf",
+    canvasEffect: "drift",
+    stats: {
+      fps: "60 FPS on PC",
+      codeLines: "Modular C# Dimension Engine",
+      entities: "3 Dimension Configurations & Kitchen Hazards"
+    },
+    whatIBuilt: [
+      "Unstable Dimension Switching Engine: Programmed the central countdown manager that alternates between Dimensions A, B, and C with screen glitch shaders and audio cues.",
+      "2.5D Responsive Kinematic Controller: Built fluid player locomotion, jump curves, grounded raycasts, and joystick controller support.",
+      "Giant Kitchen Level Traversal: Collaborated on oversized environment layout utilizing kettles, stoves, bottles, and countertops as platform structures.",
+      "Dimension State Transition Handler: Managed active level hierarchy swapping to cleanly activate/deactivate platform geometry without physics hiccups.",
+      "Game Jam Rapid Prototyping: Delivered a complete, polished, and playable build with Start/End/Credits menus within the 48-hour sprint.",
+      "Comprehensive 12-Page GDD: Co-authored technical GDD covering core vision, dimension design, difficulty curve, and camera systems."
+    ],
+    technicalBreakdown: {
+      title: "Dimension Shifter & Unstable Timer Manager (C#)",
+      explanation: "Manages periodic countdown cycles that smoothly alternate active level dimension configurations (Dimension A, B, and C) while maintaining player kinematic state.",
+      code: `// PlateFormer - Unstable Dimension Manager
+public class DimensionManager : MonoBehaviour {
+    [Header("Dimension Configurations")]
+    [SerializeField] private GameObject[] dimensionRoots;
+    [SerializeField] private float dimensionDuration = 10.0f;
+    [SerializeField] private AudioSource dimensionGlitchSFX;
+
+    private float currentTimer;
+    private int currentDimensionIndex = 0;
+
+    private void Start() {
+        currentTimer = dimensionDuration;
+        ActivateDimension(0);
+    }
+
+    private void Update() {
+        currentTimer -= Time.deltaTime;
+        UIManager.Instance.UpdateTimerDisplay(currentTimer);
+
+        if (currentTimer <= 0f) {
+            SwitchToNextDimension();
+            currentTimer = dimensionDuration;
+        }
+    }
+
+    private void SwitchToNextDimension() {
+        if (dimensionGlitchSFX) dimensionGlitchSFX.Play();
+        currentDimensionIndex = (currentDimensionIndex + 1) % dimensionRoots.Length;
+        ActivateDimension(currentDimensionIndex);
+    }
+
+    private void ActivateDimension(int index) {
+        for (int i = 0; i < dimensionRoots.Length; i++) {
+            dimensionRoots[i].SetActive(i == index);
+        }
+    }
+}`
+    },
+    challengeSolution: {
+      problem: "Switching dimensions while the player was mid-air could deactivate the platform beneath them, causing unfair instant deaths.",
+      solution: "Implemented a 1.5s visual glitch warning and a grace-period raycast check that slightly delays platform removal until player apex or landing.",
+      result: "Fair, frantic, and satisfying platforming with zero unintended clipping."
+    }
+  },
+  {
+    id: "supermarket-tycoon",
+    title: "SuperMarket Tycoon",
+    genre: "Business Management / Idle Tycoon Simulator",
+    badge: "HACKATHON GAME JAM // BUSINESS SIMULATOR",
+    engine: "Unity 3D / C#",
+    role: "Gameplay Programmer & Systems Designer",
+    team: "Game Jam Project (Design & Code)",
+    duration: "Game Jam Prototype",
+    platform: "PC / Mobile",
+    desc: "A vibrant 3D business management tycoon game where players grow a mini-mart into a bustling shopping hub. Collect stock from storage, restock shelves in real-time, serve dynamic customer queues, collect cashier profits, and reinvest into store expansions and staff.",
+    tags: ["Unity 3D", "C#", "Game Jam", "Hackathon", "Tycoon Simulator", "AI Customer Queues", "Economy System", "GDD Included"],
+    githubUrl: "https://github.com/HimanshuMeshrm",
+    demoUrl: "#projects-section",
+    itchUrl: "https://himanshumeshrm.itch.io/",
+    videoUrl: "assets/videos/supermarket_tycoon_gameplay.mp4",
+    thumbnail: "assets/supermarket_thumbnail.jpg",
+    actionThumbnail: "assets/supermarket_thumb_2.jpg",
+    gddPdfUrl: "assets/docs/SUPERMARKET_TYCOON_GDD.pdf",
+    canvasEffect: "vulkan",
+    stats: {
+      fps: "60 FPS Locked",
+      codeLines: "Modular C# Economy & AI Queues",
+      entities: "Restock Loop, Cashier & NPC Shoppers"
+    },
+    whatIBuilt: [
+      "Core Tycoon Gameplay Loop: Programmed pickup mechanics from storage boxes to empty shelf restocking with visual stack counters.",
+      "AI Customer & Queue System: Built autonomous shopper navigation (entering store, browsing stocked items, moving to checkout, and paying).",
+      "Cashier Profit & Currency Manager: Engineered dynamic currency pickup, transaction settlement, and floating cash particles.",
+      "Store Expansion & Upgrade Tree: Implemented unlockable frozen food / electronics sections, helper assistants, and stocking speed multipliers.",
+      "Dual Control Input Scheme: Designed seamless PC (WASD + Click) and Mobile (virtual joystick + tap) support.",
+      "Official Game Design Brief: Authored comprehensive GDD covering economy balancing, progression milestones, and low-poly art direction."
+    ],
+    technicalBreakdown: {
+      title: "Shelf Restocking & Customer Queue Controller (C#)",
+      explanation: "Handles item stack pickup from warehouse storage crates, inventory stacking, and automated shelf transfer with event-driven customer checkout dispatching.",
+      code: `// SuperMarket Tycoon - Shelf Stocking Controller
+public class SupermarketShelf : MonoBehaviour {
+    [Header("Shelf Inventory")]
+    [SerializeField] private string productID;
+    [SerializeField] private int maxCapacity = 10;
+    [SerializeField] private Transform[] itemSlotTransforms;
+
+    private int currentStock = 0;
+    public bool HasStock => currentStock > 0;
+    public bool IsFull => currentStock >= maxCapacity;
+
+    public bool TryAddStock() {
+        if (IsFull) return false;
+        currentStock++;
+        UpdateVisualDisplay();
+        return true;
+    }
+
+    public bool TryTakeStock() {
+        if (currentStock <= 0) return false;
+        currentStock--;
+        UpdateVisualDisplay();
+        return true;
+    }
+
+    private void UpdateVisualDisplay() {
+        for (int i = 0; i < itemSlotTransforms.Length; i++) {
+            itemSlotTransforms[i].gameObject.SetActive(i < currentStock);
+        }
+    }
+}`
+    },
+    challengeSolution: {
+      problem: "High volume of customer pathfinding to popular shelves caused NavMesh agent logjams at aisle intersections.",
+      solution: "Architected a staggered queue slot registry with localized agent avoidance priorities and non-blocking shelf interaction cones.",
+      result: "Smooth customer traffic flow through checkout counters even during peak store upgrade volumes."
+    }
   }
 ];
 
@@ -332,6 +486,7 @@ class ProjectsManager {
           if (this.currentFilter === 'mobile') return p.platform.toLowerCase().includes('android') || p.platform.toLowerCase().includes('mobile');
           if (this.currentFilter === 'pc') return p.platform.toLowerCase().includes('pc');
           if (this.currentFilter === 'team') return p.team.toLowerCase().includes('team') || p.tags.some(t => t.toLowerCase().includes('team'));
+          if (this.currentFilter === 'jam') return p.tags.some(t => t.toLowerCase().includes('jam') || t.toLowerCase().includes('hackathon'));
           return true;
         });
 

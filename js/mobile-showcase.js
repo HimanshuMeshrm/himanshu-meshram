@@ -373,6 +373,160 @@ class MobileShowcaseController {
         });
       }
     }
+
+    // PlateFormer GDD Modal
+    const openPfGddBtns = document.querySelectorAll('.btn-open-plateformer-gdd');
+    const pfGddModal = document.getElementById('plateformer-gdd-modal');
+    const closePfGddBtn = document.getElementById('btn-close-plateformer-gdd');
+
+    if (openPfGddBtns) {
+      openPfGddBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          if (pfGddModal) {
+            pfGddModal.classList.add('open');
+            document.body.style.overflow = 'hidden';
+            if (window.soundFX) window.soundFX.playPowerUp();
+          }
+        });
+      });
+    }
+
+    if (closePfGddBtn && pfGddModal) {
+      closePfGddBtn.addEventListener('click', () => {
+        pfGddModal.classList.remove('open');
+        document.body.style.overflow = '';
+        if (window.soundFX) window.soundFX.playClick();
+      });
+
+      pfGddModal.addEventListener('click', (e) => {
+        if (e.target === pfGddModal) {
+          pfGddModal.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+      });
+    }
+
+    // PlateFormer Video Controls
+    const pfVideo = document.getElementById('plateformer-video');
+    const pfPlayBtn = document.getElementById('btn-pf-play');
+    const pfAudioBtn = document.getElementById('btn-pf-audio');
+    const pfRestartBtn = document.getElementById('btn-pf-restart');
+
+    if (pfVideo) {
+      pfVideo.play().catch(() => {
+        console.log("PlateFormer Autoplay waiting for interaction");
+      });
+
+      if (pfPlayBtn) {
+        pfPlayBtn.addEventListener('click', () => {
+          if (pfVideo.paused) {
+            pfVideo.play();
+            pfPlayBtn.innerHTML = '⏸️ PAUSE';
+            pfPlayBtn.classList.add('active');
+          } else {
+            pfVideo.pause();
+            pfPlayBtn.innerHTML = '▶️ PLAY';
+            pfPlayBtn.classList.remove('active');
+          }
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+
+      if (pfAudioBtn) {
+        pfAudioBtn.addEventListener('click', () => {
+          pfVideo.muted = !pfVideo.muted;
+          pfAudioBtn.classList.toggle('active', !pfVideo.muted);
+          pfAudioBtn.innerHTML = pfVideo.muted ? '🔇 MUTED' : '🔊 AUDIO';
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+
+      if (pfRestartBtn) {
+        pfRestartBtn.addEventListener('click', () => {
+          pfVideo.currentTime = 0;
+          pfVideo.play();
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+    }
+
+    // SuperMarket Tycoon GDD Modal
+    const openSmGddBtns = document.querySelectorAll('.btn-open-supermarket-gdd');
+    const smGddModal = document.getElementById('supermarket-gdd-modal');
+    const closeSmGddBtn = document.getElementById('btn-close-supermarket-gdd');
+
+    if (openSmGddBtns) {
+      openSmGddBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          if (smGddModal) {
+            smGddModal.classList.add('open');
+            document.body.style.overflow = 'hidden';
+            if (window.soundFX) window.soundFX.playPowerUp();
+          }
+        });
+      });
+    }
+
+    if (closeSmGddBtn && smGddModal) {
+      closeSmGddBtn.addEventListener('click', () => {
+        smGddModal.classList.remove('open');
+        document.body.style.overflow = '';
+        if (window.soundFX) window.soundFX.playClick();
+      });
+
+      smGddModal.addEventListener('click', (e) => {
+        if (e.target === smGddModal) {
+          smGddModal.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+      });
+    }
+
+    // SuperMarket Tycoon Video Controls
+    const smVideo = document.getElementById('supermarket-video');
+    const smPlayBtn = document.getElementById('btn-sm-play');
+    const smAudioBtn = document.getElementById('btn-sm-audio');
+    const smRestartBtn = document.getElementById('btn-sm-restart');
+
+    if (smVideo) {
+      smVideo.play().catch(() => {
+        console.log("SuperMarket Autoplay waiting for interaction");
+      });
+
+      if (smPlayBtn) {
+        smPlayBtn.addEventListener('click', () => {
+          if (smVideo.paused) {
+            smVideo.play();
+            smPlayBtn.innerHTML = '⏸️ PAUSE';
+            smPlayBtn.classList.add('active');
+          } else {
+            smVideo.pause();
+            smPlayBtn.innerHTML = '▶️ PLAY';
+            smPlayBtn.classList.remove('active');
+          }
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+
+      if (smAudioBtn) {
+        smAudioBtn.addEventListener('click', () => {
+          smVideo.muted = !smVideo.muted;
+          smAudioBtn.classList.toggle('active', !smVideo.muted);
+          smAudioBtn.innerHTML = smVideo.muted ? '🔇 MUTED' : '🔊 AUDIO';
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+
+      if (smRestartBtn) {
+        smRestartBtn.addEventListener('click', () => {
+          smVideo.currentTime = 0;
+          smVideo.play();
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+    }
   }
 }
 

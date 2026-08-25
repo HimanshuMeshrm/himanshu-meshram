@@ -197,11 +197,24 @@ FEATURED PROJECTS & CASE STUDIES
    • Programmed dynamic anomaly state-switching, reactive audio distortion, and first-person kinematic controllers.
    • Co-authored complete 11-section Game Design Document detailing reality manipulation pillars and puzzles.
 
+5. PlateFormer — Unity 3D / C# / PC (2.5D Dimension Platformer)
+   Role: Gameplay Programmer & Systems Designer (48-Hr Game Jam — Team of 4)
+   • Programmed Unstable Dimension Timer managing level hierarchy swapping across 3 alternating configurations.
+   • Engineered 2.5D player kinematics, variable jumps, grounded raycasts, and joystick controller mapping.
+   • Shipped complete playable hackathon build with menus, audio glitch feedback, and credits.
+
+6. SuperMarket Tycoon — Unity 3D / C# / PC & Mobile (Business Sim)
+   Role: Gameplay & Economy Programmer (Hackathon Game Jam)
+   • Programmed real-time inventory restock loop: warehouse box fetching, item stacking, and shelf transfer.
+   • Engineered autonomous customer shopping AI, aisle browsing, cart filling, and checkout queuing logic.
+   • Implemented currency settlement, store expansion tiers, and automated worker helpers.
+
 -----------------------------------------------------
 ACADEMIC & JAM ACHIEVEMENTS
 -----------------------------------------------------
-• Published 4+ playable indie builds across PC & Android on Itch.io
-• Active participant in Global Game Jam & GMTK Jam
+• Published 6+ playable indie builds across PC & Android on Itch.io and GitHub
+• Game Jam 1: Shipped "PlateFormer" (48-Hour Hackathon Dimension Switcher Platformer)
+• Game Jam 2: Shipped "SuperMarket Tycoon" (Hackathon Business Management Simulator)
 • Winner of College Game Design Showcase (2025)
 =====================================================`;
 

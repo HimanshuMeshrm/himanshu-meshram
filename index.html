@@ -570,14 +570,222 @@
       </div>
     </div>
 
+    <!-- Premier Spotlight 5: PlateFormer (Game Jam / 2.5D Dimension Shifter) -->
+    <div class="mobile-showcase-grid" style="margin-bottom: 3.5rem;">
+      <!-- Left Column: Desktop Cinema Frame & Video Player -->
+      <div class="cyber-phone-container">
+        <div class="cyber-desktop-mockup" style="border: 2px solid rgba(255, 60, 180, 0.4); border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 0 30px rgba(255, 60, 180, 0.2);">
+          <div style="background: #111; padding: 0.5rem 0.8rem; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1);">
+            <div style="display: flex; gap: 6px;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #ff5f56; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #ffbd2e; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #27c93f; display: inline-block;"></span>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #ff3cb4;">UNITY 3D // 2.5D DIMENSION SWITCHER</span>
+          </div>
+          
+          <div style="position: relative; width: 100%; aspect-ratio: 16/9; background: #000;">
+            <video id="plateformer-video" class="phone-gameplay-video" src="assets/videos/plateformer_gameplay.mp4" poster="assets/plateformer_thumbnail.jpg" loop playsinline muted autoplay style="width: 100%; height: 100%; object-fit: cover;"></video>
+            <div class="ue5-badge-indicator" style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.75); border: 1px solid #ff3cb4; color: #ff3cb4; padding: 0.25rem 0.6rem; font-family: var(--font-mono); font-size: 0.72rem; border-radius: 4px;">🏆 GAME JAM ENTRY</div>
+          </div>
+        </div>
+
+        <!-- Desktop Controls Bar -->
+        <div class="phone-controls-bar" style="margin-top: 0.75rem;">
+          <button id="btn-pf-play" class="phone-ctrl-btn active" title="Play / Pause Video">
+            ⏸️ PAUSE
+          </button>
+          <button id="btn-pf-audio" class="phone-ctrl-btn" title="Toggle Sound">
+            🔇 MUTED
+          </button>
+          <button id="btn-pf-restart" class="phone-ctrl-btn" title="Restart Gameplay Loop">
+            🔄 REPLAY
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Column: PlateFormer GDD Deep Dive & Team Highlights -->
+      <div class="cyber-card" style="padding: 2.25rem; border-color: rgba(255, 60, 180, 0.25);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <span class="tech-pill" style="border-color: #ff3cb4; color: #ff3cb4;">🏆 Game Jam 1 (48h Sprint)</span>
+            <span class="tech-pill" style="border-color: var(--accent-primary); color: var(--accent-primary);">🎮 Unity 3D / C#</span>
+            <span class="tech-pill" style="border-color: #00d2ff; color: #00d2ff;">🌀 Dimension Switching</span>
+            <span class="tech-pill">👥 Team of 4</span>
+          </div>
+          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #ff3cb4;">GDD VERIFIED ✓</span>
+        </div>
+
+        <h3 style="font-family: var(--font-display); font-size: 1.35rem; color: var(--text-primary); margin-bottom: 0.75rem;">
+          PlateFormer // Giant Kitchen Dimension Platformer
+        </h3>
+        <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.25rem;">
+          A fast-paced 2.5D puzzle-platformer built during a 48-hour Game Jam. Set across a giant kitchen countertop, an <strong>Unstable Dimension Timer</strong> continuously counts down—periodically shifting the level into alternate dimensional configurations with rearranged platforms, newly opened routes, and kitchen hazards.
+        </p>
+
+        <!-- Team Credits Banner -->
+        <div style="background: rgba(255, 60, 180, 0.05); border: 1px solid rgba(255, 60, 180, 0.2); border-radius: 6px; padding: 0.85rem 1rem; margin-bottom: 1.25rem;">
+          <div style="font-family: var(--font-mono); font-size: 0.72rem; color: #ff3cb4; text-transform: uppercase; margin-bottom: 0.4rem; letter-spacing: 0.5px;">GAME JAM TEAM:</div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.4rem; font-size: 0.8rem; color: var(--text-secondary);">
+            <div>• <strong style="color: #fff;">Himanshu Meshram:</strong> Gameplay Programmer &amp; Systems</div>
+            <div>• <strong style="color: #fff;">Shreyas:</strong> Developer</div>
+            <div>• <strong style="color: #fff;">Sujal:</strong> Developer</div>
+            <div>• <strong style="color: #fff;">Harsh Kumar:</strong> Developer</div>
+          </div>
+        </div>
+
+        <!-- 4 GDD Highlight Cards -->
+        <div class="gdd-features-grid">
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">⏱️</div>
+            <h4 class="gdd-feature-title">Unstable Dimension Timer</h4>
+            <p class="gdd-feature-desc">Active HUD timer periodically triggers dynamic world-state transitions between Dimensions A, B, and C.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">🍳</div>
+            <h4 class="gdd-feature-title">Giant Kitchen Setting</h4>
+            <p class="gdd-feature-desc">Traverse oversized kettles, stove burners, glass bottles, and countertop chasms in a playful scale.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">🎮</div>
+            <h4 class="gdd-feature-title">Fluid Kinematics</h4>
+            <p class="gdd-feature-desc">Responsive horizontal traversal, variable height jumps, grounded raycasts, and joystick controller mapping.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">⚡</div>
+            <h4 class="gdd-feature-title">48-Hr Shipped Build</h4>
+            <p class="gdd-feature-desc">Complete game loop with Main Menu, visual steam VFX, dynamic glitch transitions, and End/Credits scene.</p>
+          </div>
+        </div>
+
+        <!-- Action / Download Buttons -->
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+          <a href="assets/docs/PLATEFORMER_GDD.pdf" download="PLATEFORMER_GDD.pdf" class="cyber-btn" style="background: rgba(255, 60, 180, 0.15); border-color: #ff3cb4; color: #ff3cb4; text-decoration: none;">
+            DOWNLOAD GDD (.PDF) 📄
+          </a>
+          <button class="cyber-btn btn-secondary btn-open-plateformer-gdd">
+            READ GDD ONLINE 📖
+          </button>
+          <a href="https://himanshumeshrm.itch.io/" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            PLAY ON ITCH.IO 🕹️
+          </a>
+          <a href="https://github.com/HimanshuMeshrm" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            GITHUB REPO 💻
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Premier Spotlight 6: SuperMarket Tycoon (Game Jam / Business Tycoon Simulator) -->
+    <div class="mobile-showcase-grid" style="margin-bottom: 3.5rem;">
+      <!-- Left Column: Desktop Cinema Frame & Video Player -->
+      <div class="cyber-phone-container">
+        <div class="cyber-desktop-mockup" style="border: 2px solid rgba(39, 201, 63, 0.4); border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 0 30px rgba(39, 201, 63, 0.2);">
+          <div style="background: #111; padding: 0.5rem 0.8rem; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1);">
+            <div style="display: flex; gap: 6px;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #ff5f56; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #ffbd2e; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #27c93f; display: inline-block;"></span>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #27c93f;">UNITY 3D // 3D BUSINESS MANAGEMENT TYCOON</span>
+          </div>
+          
+          <div style="position: relative; width: 100%; aspect-ratio: 16/9; background: #000;">
+            <video id="supermarket-video" class="phone-gameplay-video" src="assets/videos/supermarket_tycoon_gameplay.mp4" poster="assets/supermarket_thumbnail.jpg" loop playsinline muted autoplay style="width: 100%; height: 100%; object-fit: cover;"></video>
+            <div class="ue5-badge-indicator" style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.75); border: 1px solid #27c93f; color: #27c93f; padding: 0.25rem 0.6rem; font-family: var(--font-mono); font-size: 0.72rem; border-radius: 4px;">🏆 GAME JAM ENTRY</div>
+          </div>
+        </div>
+
+        <!-- Desktop Controls Bar -->
+        <div class="phone-controls-bar" style="margin-top: 0.75rem;">
+          <button id="btn-sm-play" class="phone-ctrl-btn active" title="Play / Pause Video">
+            ⏸️ PAUSE
+          </button>
+          <button id="btn-sm-audio" class="phone-ctrl-btn" title="Toggle Sound">
+            🔇 MUTED
+          </button>
+          <button id="btn-sm-restart" class="phone-ctrl-btn" title="Restart Gameplay Loop">
+            🔄 REPLAY
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Column: SuperMarket Tycoon GDD Deep Dive & Mechanics -->
+      <div class="cyber-card" style="padding: 2.25rem; border-color: rgba(39, 201, 63, 0.25);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <span class="tech-pill" style="border-color: #27c93f; color: #27c93f;">🏆 Game Jam 2 (Hackathon)</span>
+            <span class="tech-pill" style="border-color: var(--accent-primary); color: var(--accent-primary);">🎮 Unity 3D / C#</span>
+            <span class="tech-pill" style="border-color: #ffaa00; color: #ffbb33;">🛒 Idle Tycoon &amp; Economy</span>
+            <span class="tech-pill">📱 PC &amp; Mobile Controls</span>
+          </div>
+          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #27c93f;">GDD VERIFIED ✓</span>
+        </div>
+
+        <h3 style="font-family: var(--font-display); font-size: 1.35rem; color: var(--text-primary); margin-bottom: 0.75rem;">
+          SuperMarket Tycoon // Business Simulation &amp; Expansion
+        </h3>
+        <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.25rem;">
+          A vibrant 3D business management tycoon game where players grow a mini-mart into a booming shopping empire. Manage the continuous inventory supply chain: fetch boxes from the warehouse, restock shelves in real-time, serve autonomous NPC customer queues, collect cashier profits, and invest into store upgrades.
+        </p>
+
+        <!-- 4 GDD Highlight Cards -->
+        <div class="gdd-features-grid">
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">📦</div>
+            <h4 class="gdd-feature-title">Storage &amp; Restocking</h4>
+            <p class="gdd-feature-desc">Warehouse box pickups, physical item stacking on player character, and rapid shelf replenishment.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">👥</div>
+            <h4 class="gdd-feature-title">AI Customer Queues</h4>
+            <p class="gdd-feature-desc">Autonomous NPC pathfinding to stocked shelves, basket collection, and checkout counter queue logic.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">💵</div>
+            <h4 class="gdd-feature-title">Cashier &amp; Economy</h4>
+            <p class="gdd-feature-desc">Dynamic cash drop settlement, floating currency particle rewards, and real-time revenue accumulation.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">🏗️</div>
+            <h4 class="gdd-feature-title">Expansion &amp; Helpers</h4>
+            <p class="gdd-feature-desc">Unlock frozen foods &amp; electronics aisles, hire automated restock helpers, and upgrade speed multipliers.</p>
+          </div>
+        </div>
+
+        <!-- Action / Download Buttons -->
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+          <a href="assets/docs/SUPERMARKET_TYCOON_GDD.pdf" download="SUPERMARKET_TYCOON_GDD.pdf" class="cyber-btn" style="background: rgba(39, 201, 63, 0.15); border-color: #27c93f; color: #27c93f; text-decoration: none;">
+            DOWNLOAD GDD (.PDF) 📄
+          </a>
+          <button class="cyber-btn btn-secondary btn-open-supermarket-gdd">
+            READ GDD ONLINE 📖
+          </button>
+          <a href="https://himanshumeshrm.itch.io/" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            PLAY ON ITCH.IO 🕹️
+          </a>
+          <a href="https://github.com/HimanshuMeshrm" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            GITHUB REPO 💻
+          </a>
+        </div>
+      </div>
+    </div>
+
     <!-- Filter Bar -->
     <div class="projects-filter-bar" style="margin-bottom: 2rem;">
-      <button class="filter-btn active" data-filter="all">ALL PROJECTS (4)</button>
-      <button class="filter-btn" data-filter="unity">UNITY / C# (3)</button>
+      <button class="filter-btn active" data-filter="all">ALL PROJECTS (6)</button>
+      <button class="filter-btn" data-filter="unity">UNITY / C# (5)</button>
       <button class="filter-btn" data-filter="unreal">UNREAL ENGINE 5 (1)</button>
-      <button class="filter-btn" data-filter="mobile">MOBILE (1)</button>
-      <button class="filter-btn" data-filter="pc">PC (3)</button>
-      <button class="filter-btn" data-filter="team">GROUP / TEAM (1)</button>
+      <button class="filter-btn" data-filter="mobile">MOBILE (2)</button>
+      <button class="filter-btn" data-filter="pc">PC (5)</button>
+      <button class="filter-btn" data-filter="jam">GAME JAMS / HACKATHONS (2)</button>
+      <button class="filter-btn" data-filter="team">GROUP / TEAM (2)</button>
     </div>
 
     <!-- Projects Grid -->
@@ -870,10 +1078,28 @@
         <a href="#projects-section" class="cyber-btn" style="padding: 0.5rem 1rem; font-size: 0.75rem; text-decoration: none; white-space: nowrap; background: rgba(0, 210, 255, 0.15); border-color: #00d2ff; color: #00d2ff;">▶ SHOWCASE</a>
       </div>
 
+      <div class="cyber-card arcade-card-row" style="border-color: rgba(255, 60, 180, 0.3);">
+        <div>
+          <div style="font-family: var(--font-display); font-weight: 700; color: #ff3cb4; font-size: 1.1rem;">PlateFormer</div>
+          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);">Unity 3D · 2.5D Dimension Platformer · 48h Game Jam</span>
+          <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.4rem;">Survive shifting kitchen dimensions with an unstable countdown timer.</p>
+        </div>
+        <a href="#projects-section" class="cyber-btn" style="padding: 0.5rem 1rem; font-size: 0.75rem; text-decoration: none; white-space: nowrap; background: rgba(255, 60, 180, 0.15); border-color: #ff3cb4; color: #ff3cb4;">▶ SHOWCASE</a>
+      </div>
+
+      <div class="cyber-card arcade-card-row" style="border-color: rgba(39, 201, 63, 0.3);">
+        <div>
+          <div style="font-family: var(--font-display); font-weight: 700; color: #27c93f; font-size: 1.1rem;">SuperMarket Tycoon</div>
+          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);">Unity 3D · PC &amp; Mobile · Hackathon Business Sim</span>
+          <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.4rem;">Restock shelves, serve customer queues, and expand your shopping empire.</p>
+        </div>
+        <a href="#projects-section" class="cyber-btn" style="padding: 0.5rem 1rem; font-size: 0.75rem; text-decoration: none; white-space: nowrap; background: rgba(39, 201, 63, 0.15); border-color: #27c93f; color: #27c93f;">▶ SHOWCASE</a>
+      </div>
+
       <div class="cyber-card arcade-card-row" style="border-color: rgba(255, 107, 0, 0.3);">
         <div>
           <div style="font-family: var(--font-display); font-weight: 700; color: var(--accent-primary); font-size: 1.1rem;">Himanshu's Itch.io Hub</div>
-          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);">Playable Indie Builds & Game Jams</span>
+          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);">Playable Indie Builds &amp; Game Jams</span>
           <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.4rem;">Download standalone APKs and executables as they release.</p>
         </div>
         <a href="https://himanshumeshrm.itch.io/" target="_blank" class="cyber-btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.75rem; text-decoration: none; white-space: nowrap;">🕹️ ITCH.IO</a>
@@ -883,17 +1109,17 @@
 
   <!-- 8. EXPERIENCE / EDUCATION & 9. ACHIEVEMENTS -->
   <section id="experience-section">
-    <div class="section-tag">BACKGROUND & MILESTONES</div>
-    <h2 class="section-title">EDUCATION & ACHIEVEMENTS</h2>
+    <div class="section-tag">BACKGROUND &amp; MILESTONES</div>
+    <h2 class="section-title">EDUCATION &amp; ACHIEVEMENTS</h2>
     <p class="section-desc">
-      Academic journey, game jam participations, and continuous technical growth.
+      Academic journey, authentic hackathons, game jam milestones, and continuous technical growth.
     </p>
 
     <div class="timeline-grid">
       <!-- Education & Academic Projects -->
       <div class="cyber-card">
         <h3 style="font-family: var(--font-display); font-size: 1.2rem; color: var(--accent-primary); margin-bottom: 1.5rem;">
-          🎓 Education & Academic Projects
+          🎓 Education &amp; Academic Projects
         </h3>
 
         <div class="timeline-card">
@@ -920,24 +1146,33 @@
       <!-- Achievements & Recognition -->
       <div class="cyber-card">
         <h3 style="font-family: var(--font-display); font-size: 1.2rem; color: var(--accent-primary); margin-bottom: 1.5rem;">
-          🏆 Achievements & Competitions
+          🏆 Hackathons &amp; Game Jam Achievements
         </h3>
 
-        <div class="timeline-card" style="border-color: var(--accent-tertiary);">
-          <span class="timeline-date">GAME JAMS</span>
-          <h4 class="timeline-title">Game Jam Competitions</h4>
-          <p class="timeline-sub">Global Game Jam & GMTK Game Jam Participant</p>
+        <div class="timeline-card" style="border-color: #ff3cb4;">
+          <span class="timeline-date">GAME JAM 1 // 48-HR SPRINT</span>
+          <h4 class="timeline-title">PlateFormer (2.5D Dimension Platformer)</h4>
+          <p class="timeline-sub">Gameplay Programmer &amp; Systems Designer · Team of 4</p>
           <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.35rem;">
-            Successfully built and shipped complete playable prototypes within 48-hour time limits.
+            Shipped complete dimension-switching platformer prototype in giant kitchen setting within 48-hour sprint.
           </p>
         </div>
 
-        <div class="timeline-card" style="border-color: #39ff14;">
-          <span class="timeline-date">PUBLISHED RELEASES</span>
-          <h4 class="timeline-title">Itch.io Playable Portfolio</h4>
-          <p class="timeline-sub">3+ Published WebGL & PC Builds</p>
+        <div class="timeline-card" style="border-color: #27c93f;">
+          <span class="timeline-date">GAME JAM 2 // HACKATHON</span>
+          <h4 class="timeline-title">SuperMarket Tycoon (Business Sim)</h4>
+          <p class="timeline-sub">Gameplay Programmer &amp; Economy Designer · PC &amp; Mobile</p>
           <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.35rem;">
-            Demonstrating playable game feel, cross-platform Android & PC support, and player feedback loops.
+            Engineered real-time inventory restock loop, AI customer queue navigation, and cashier currency systems.
+          </p>
+        </div>
+
+        <div class="timeline-card" style="border-color: #00d2ff;">
+          <span class="timeline-date">PUBLISHED RELEASES</span>
+          <h4 class="timeline-title">Itch.io &amp; GitHub Portfolio</h4>
+          <p class="timeline-sub">6+ Published Projects &amp; Prototypes</p>
+          <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.35rem;">
+            Demonstrating gameplay polish, zero-GC profiling, temporal mechanics, and cross-platform Android &amp; PC support.
           </p>
         </div>
       </div>
@@ -1783,6 +2018,158 @@
     </div>
   </div>
 
+  <!-- Modal: PlateFormer GDD Document -->
+  <div id="plateformer-gdd-modal" class="gdd-modal-overlay">
+    <div class="gdd-modal-content" style="border-color: rgba(255, 60, 180, 0.4); box-shadow: 0 25px 60px rgba(0,0,0,0.9), 0 0 35px rgba(255, 60, 180, 0.3);">
+      <div class="gdd-modal-header" style="background: rgba(255, 60, 180, 0.08); border-bottom-color: rgba(255, 60, 180, 0.25);">
+        <div>
+          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #ff3cb4; letter-spacing: 1px;">HACKATHON GAME JAM // OFFICIAL GAME DESIGN DOCUMENT</span>
+          <h3 style="font-family: var(--font-display); font-size: 1.25rem; color: #fff; margin-top: 0.25rem;">PLATEFORMER — GDD &amp; DIMENSION SWITCHING SPECS</h3>
+        </div>
+        <div style="display: flex; gap: 0.75rem; align-items: center;">
+          <a href="assets/docs/PLATEFORMER_GDD.pdf" download="PLATEFORMER_GDD.pdf" class="cyber-btn" style="padding: 0.45rem 0.9rem; font-size: 0.75rem; background: rgba(255, 60, 180, 0.2); border-color: #ff3cb4; color: #ff3cb4; text-decoration: none;">
+            DOWNLOAD .PDF ⬇️
+          </a>
+          <button id="btn-close-plateformer-gdd" class="hud-icon-btn" style="width: 32px; height: 32px; font-size: 1.1rem;" title="Close Modal">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="gdd-modal-body">
+        <!-- Team Credits Block -->
+        <div style="background: rgba(255, 60, 180, 0.06); border: 1px solid rgba(255, 60, 180, 0.2); border-radius: 6px; padding: 1rem 1.25rem; margin-bottom: 1.75rem;">
+          <h4 style="font-family: var(--font-display); font-size: 0.95rem; color: #ff3cb4; margin-bottom: 0.6rem;">👥 48-Hour Game Jam Development Team</h4>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.5rem; font-size: 0.85rem; color: var(--text-secondary);">
+            <div>• <strong style="color: #fff;">Himanshu Meshram:</strong> Gameplay Programmer &amp; Systems</div>
+            <div>• <strong style="color: #fff;">Shreyas:</strong> Developer</div>
+            <div>• <strong style="color: #fff;">Sujal:</strong> Developer</div>
+            <div>• <strong style="color: #fff;">Harsh Kumar:</strong> Developer</div>
+          </div>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff3cb4;">1. Game Overview &amp; Vision</div>
+          <table style="width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 1rem;">
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #ff3cb4; width: 140px;">Title:</td><td style="padding: 0.4rem; color: #fff;">PlateFormer</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #ff3cb4;">Genre:</td><td style="padding: 0.4rem; color: #fff;">2.5D Side-Scrolling Platformer / Puzzle-Platformer</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #ff3cb4;">Core Mechanic:</td><td style="padding: 0.4rem; color: #fff;">Timer-Based Dimension Switching</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #ff3cb4;">Setting:</td><td style="padding: 0.4rem; color: #fff;">Stylized Giant Kitchen Countertop</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #ff3cb4;">Development:</td><td style="padding: 0.4rem; color: #fff;">48-Hour Hackathon Game Jam</td></tr>
+          </table>
+          <p><strong>Design Tagline:</strong> <em>“The level itself changes when reality becomes unstable.”</em></p>
+          <p>PlateFormer is a fast-paced platforming game set inside a giant kitchen environment. The player controls a small character navigating across oversized kitchen surfaces, appliances, bottles, kettles, containers, and stoves while adapting to an unstable dimension countdown that periodically transforms the level layout.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff3cb4;">2. Unstable Dimension Switching Engine</div>
+          <ul>
+            <li><strong>The Unstable Countdown:</strong> Located in the upper-left HUD (`Unstable in: 10.0 → 6.2 → 0.0`). When the countdown reaches zero, the world dynamically transitions to an alternate dimensional configuration.</li>
+            <li><strong>Dimension A:</strong> Open countertop surfaces, small condiment bottles, straightforward gap jumping, and introductory stove obstacles.</li>
+            <li><strong>Dimension B:</strong> Reconfigured platform geometry, elevated kitchen appliances, large vertical objects, and newly revealed routes.</li>
+            <li><strong>Dimension C:</strong> High-altitude container tops, narrow ledge perches, intense steam hazards, and high-precision timing jumps.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff3cb4;">3. Level Progression &amp; Giant Kitchen Setting</div>
+          <p>The level progresses across an oversized household kitchen environment with playful scale:</p>
+          <ul>
+            <li><strong>Phase 1 — Introduction:</strong> Movement, jumping, and baseline platforming across safe cutting boards.</li>
+            <li><strong>Phase 2 — Environmental Obstacles:</strong> Navigating around giant olive oil bottles, seasoning shakers, and elevated containers.</li>
+            <li><strong>Phase 3 — First Dimension Shift:</strong> Teaches players to react to sudden platform shifts without panicking.</li>
+            <li><strong>Phase 4 — Hot Stove Hazards:</strong> Active burner zones and steam pipe vents requiring synchronized leaps.</li>
+            <li><strong>Phase 5 — Climax &amp; Finish:</strong> High-speed dimension swapping toward the level finish line and development credits.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #ff3cb4;">4. Controls &amp; Kinematics</div>
+          <table style="width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.85rem; margin-top: 0.5rem;">
+            <thead>
+              <tr style="border-bottom: 1px solid var(--border-color); color: #ff3cb4; text-align: left;">
+                <th style="padding: 0.5rem;">Input</th>
+                <th style="padding: 0.5rem;">Action</th>
+                <th style="padding: 0.5rem;">Kinematic Behavior</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);"><td style="padding: 0.5rem; color: #fff;">Left Stick / Joystick / A-D</td><td style="padding: 0.5rem;">Horizontal Locomotion</td><td style="padding: 0.5rem;">Smooth 2.5D horizontal movement with snappy turnarounds</td></tr>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);"><td style="padding: 0.5rem; color: #ff3cb4;">A Button / Spacebar</td><td style="padding: 0.5rem;">Variable Height Jump</td><td style="padding: 0.5rem;">Grounded raycast detection with peak apex hang time</td></tr>
+              <tr><td style="padding: 0.5rem; color: #fff;">Auto Countdown</td><td style="padding: 0.5rem;">Dimension Shift</td><td style="padding: 0.5rem;">Instantaneous world hierarchy toggle with audio glitch</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="gdd-chapter" style="border-bottom: none; margin-bottom: 0;">
+          <div class="gdd-chapter-title" style="color: #ff3cb4;">5. Technical Implementation (C# &amp; Unity)</div>
+          <p>Engineered using <strong>Unity 3D</strong> featuring a decoupled <code>DimensionManager</code> managing level hierarchy state arrays, zero-GC player kinematics, dynamic UI timer interpolation, and custom particle steam emitters.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: SuperMarket Tycoon GDD Document -->
+  <div id="supermarket-gdd-modal" class="gdd-modal-overlay">
+    <div class="gdd-modal-content" style="border-color: rgba(39, 201, 63, 0.4); box-shadow: 0 25px 60px rgba(0,0,0,0.9), 0 0 35px rgba(39, 201, 63, 0.3);">
+      <div class="gdd-modal-header" style="background: rgba(39, 201, 63, 0.08); border-bottom-color: rgba(39, 201, 63, 0.25);">
+        <div>
+          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #27c93f; letter-spacing: 1px;">HACKATHON GAME JAM // GAME DESIGN BRIEF</span>
+          <h3 style="font-family: var(--font-display); font-size: 1.25rem; color: #fff; margin-top: 0.25rem;">SUPERMARKET TYCOON — DESIGN &amp; ECONOMY BRIEF</h3>
+        </div>
+        <div style="display: flex; gap: 0.75rem; align-items: center;">
+          <a href="assets/docs/SUPERMARKET_TYCOON_GDD.pdf" download="SUPERMARKET_TYCOON_GDD.pdf" class="cyber-btn" style="padding: 0.45rem 0.9rem; font-size: 0.75rem; background: rgba(39, 201, 63, 0.2); border-color: #27c93f; color: #27c93f; text-decoration: none;">
+            DOWNLOAD .PDF ⬇️
+          </a>
+          <button id="btn-close-supermarket-gdd" class="hud-icon-btn" style="width: 32px; height: 32px; font-size: 1.1rem;" title="Close Modal">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="gdd-modal-body">
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #27c93f;">1. Concept &amp; High-Level Overview</div>
+          <table style="width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 1rem;">
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #27c93f; width: 140px;">Title:</td><td style="padding: 0.4rem; color: #fff;">SuperMarket Tycoon (Supermarket Simulator)</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #27c93f;">Genre:</td><td style="padding: 0.4rem; color: #fff;">Idle Tycoon / Business Management Simulator</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #27c93f;">Theme:</td><td style="padding: 0.4rem; color: #fff;">Supermarket Retail &amp; Logistics Management</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #27c93f;">Platforms:</td><td style="padding: 0.4rem; color: #fff;">PC (WASD + Click) &amp; Mobile (Joystick + Tap)</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #27c93f;">Engine:</td><td style="padding: 0.4rem; color: #fff;">Unity 3D / C#</td></tr>
+          </table>
+          <p><strong>Concept:</strong> Manage and grow your own supermarket business from a modest mini-mart into a booming retail shopping hub. The player takes direct physical control of collecting warehouse stock, replenishing empty shelves, serving dynamic NPC customer flows, collecting cash from the cashier counter, and reinvesting revenue into store expansions.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #27c93f;">2. Core Gameplay Loop</div>
+          <ol style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.7; margin-left: 1.25rem;">
+            <li><strong>Storage Collection:</strong> Navigate to the rear warehouse crate zone to pick up item stacks.</li>
+            <li><strong>Shelf Stocking:</strong> Approach empty store aisles to dynamically transfer boxes onto display racks.</li>
+            <li><strong>Shopper Purchases:</strong> Autonomous NPC customers spawn, navigate aisles, pick items, and queue at the cashier.</li>
+            <li><strong>Cashier Collection:</strong> Cash registers generate floating currency bundles for instant player pickup.</li>
+            <li><strong>Reinvestment &amp; Upgrades:</strong> Spend profits to expand floor space, unlock new product tiers, hire AI helpers, and boost stocking speed.</li>
+          </ol>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #27c93f;">3. Key Systems &amp; Upgrades</div>
+          <ul>
+            <li><strong>Dynamic Inventory Stacking:</strong> Visual box carry limit on the player avatar with smooth pickup/drop lerp animations.</li>
+            <li><strong>AI Customer Flow &amp; Queuing:</strong> State-machine-driven customer pathfinding with aisle browsing, cart filling, and FIFO checkout lines.</li>
+            <li><strong>Store Expansion Tiers:</strong> Unlock specialized departments including Fresh Groceries, Frozen Foods, Electronics, and Beverage Coolers.</li>
+            <li><strong>Automation Helpers:</strong> Hire automated worker NPCs that assist in fetching boxes from storage to maintain shelf capacity during rushes.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter" style="border-bottom: none; margin-bottom: 0;">
+          <div class="gdd-chapter-title" style="color: #27c93f;">4. Visual &amp; Audio Art Direction</div>
+          <p><strong>Visual Style:</strong> Bright, clean, colorful low-poly 3D aesthetics with readable UI icons and high-contrast currency visual feedback.<br>
+          <strong>Audio Design:</strong> Upbeat background music, satisfying cash register chimes (<em>cha-ching!</em>), footsteps, and rhythmic shelf stocking sound effects.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Interactive Technical Resume Viewer Modal -->
   <div id="resume-modal" class="gdd-modal-overlay">
     <div class="gdd-modal-content" style="max-width: 920px; height: 90vh;">
@@ -1881,15 +2268,41 @@
             </div>
 
             <!-- Echoes of the Past -->
-            <div>
+            <div style="margin-bottom: 0.75rem;">
               <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700; color: #0f172a;">
                 <span>Echoes of the Past — <span style="color: #ea580c; font-weight: 600;">Unity 3D | C# | PC Psychological Horror</span></span>
                 <span style="font-size: 0.78rem; color: #64748b;">Programmer &amp; Level Designer (Team of 4)</span>
               </div>
               <ul style="font-size: 0.78rem; color: #334155; line-height: 1.5; margin: 0.25rem 0 0 1.2rem; padding: 0;">
                 <li>Engineered Reality Lock Camera mechanism detecting dual-state anomalies and permanently locking chosen reality states.</li>
-                <li>Co-designed 3-zone psychological clinic layout (Reception Tutorial, Patient Ward, and Echo Room finale) with controlled atmospheric tension.</li>
+                <li>Co-designed 3-zone clinic layout (Reception Tutorial, Patient Ward, and Echo Room finale) with controlled atmospheric tension.</li>
                 <li>Integrated dynamic environmental/perceptual anomaly state switching and reactive audio distortion systems.</li>
+              </ul>
+            </div>
+
+            <!-- PlateFormer -->
+            <div style="margin-bottom: 0.75rem;">
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700; color: #0f172a;">
+                <span>PlateFormer — <span style="color: #ea580c; font-weight: 600;">Unity 3D | C# | 2.5D Dimension Platformer</span></span>
+                <span style="font-size: 0.78rem; color: #64748b;">Gameplay Programmer (Game Jam 48h)</span>
+              </div>
+              <ul style="font-size: 0.78rem; color: #334155; line-height: 1.5; margin: 0.25rem 0 0 1.2rem; padding: 0;">
+                <li>Programmed core Unstable Dimension Timer managing level hierarchy swapping across 3 alternating dimensional layouts.</li>
+                <li>Engineered fluid 2.5D player locomotion, jump gravity curves, grounded raycasts, and joystick controller mapping.</li>
+                <li>Collaborated with team of 4 to design oversized kitchen setting, environmental steam hazards, and credits flow.</li>
+              </ul>
+            </div>
+
+            <!-- SuperMarket Tycoon -->
+            <div>
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700; color: #0f172a;">
+                <span>SuperMarket Tycoon — <span style="color: #ea580c; font-weight: 600;">Unity 3D | C# | Business Tycoon Sim</span></span>
+                <span style="font-size: 0.78rem; color: #64748b;">Gameplay &amp; Economy Programmer</span>
+              </div>
+              <ul style="font-size: 0.78rem; color: #334155; line-height: 1.5; margin: 0.25rem 0 0 1.2rem; padding: 0;">
+                <li>Engineered real-time inventory restock loop: warehouse box fetching, item stacking, and dynamic shelf transfer.</li>
+                <li>Built autonomous NPC customer navigation, shopping cart collection, and cashier checkout queuing logic.</li>
+                <li>Implemented currency settlement, floating cash particles, store expansion tiers, and automated worker helpers.</li>
               </ul>
             </div>
           </div>
@@ -1918,8 +2331,8 @@
             </div>
             <div style="font-size: 0.78rem; color: #64748b; margin-bottom: 0.4rem;">Seamedu School of Pro-Expressionism, Mumbai, India</div>
             <ul style="font-size: 0.78rem; color: #334155; line-height: 1.5; margin: 0 0 0 1.2rem; padding: 0;">
-              <li><strong>Game Jams:</strong> Global Game Jam &amp; GMTK Game Jam participant — delivered complete prototypes within 48-hour sprints.</li>
-              <li><strong>Playable Portfolio:</strong> 4+ published builds across Android APK and PC Windows on Itch.io.</li>
+              <li><strong>Game Jams &amp; Hackathons:</strong> Shipped <em>PlateFormer</em> (48-hr dimension switcher) &amp; <em>SuperMarket Tycoon</em> (business management sim).</li>
+              <li><strong>Playable Portfolio:</strong> 6+ published builds across Android APK and PC Windows on Itch.io.</li>
             </ul>
           </div>
 
