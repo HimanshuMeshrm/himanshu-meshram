@@ -208,6 +208,84 @@ public class SawBladeHazard : MonoBehaviour, ITimeManipulatable {
       solution: "Architected a Kinematic Character Controller kinematic link that transfers platform delta movement directly to player position via fixedUpdate physics ticks.",
       result: "Silky smooth platform stopping and traversal with 100% reliable player contact physics."
     }
+  },
+  {
+    id: "echoes-of-the-past",
+    title: "Echoes of the Past",
+    genre: "First-Person Psychological Horror / Investigation",
+    badge: "UNITY 3D // TEAM OF 4 (PROGRAMMER & LEVEL DESIGNER)",
+    engine: "Unity 3D / C#",
+    role: "Programmer & Level Designer",
+    team: "Team Badies (4 Devs: Himanshu Meshram, Advait Rege, Shreyash Shejwal, Shubham Gurav)",
+    duration: "Team Project (4 Developers)",
+    platform: "PC (Windows)",
+    desc: "A first-person psychological horror and investigation experience set in the abandoned St. Aurora Restoration Clinic where reality is unstable. Using a specialized Reality Lock Camera, detect impossible anomalies and choose which version of the past becomes real.",
+    tags: ["Unity 3D", "C#", "Psychological Horror", "Reality Lock Camera", "Investigation", "Level Design", "Team of 4", "GDD Included"],
+    githubUrl: "https://github.com/HimanshuMeshrm",
+    demoUrl: "#projects-section",
+    itchUrl: "https://himanshumeshrm.itch.io/",
+    videoUrl: "assets/videos/echoes_of_the_past_gameplay.mp4",
+    thumbnail: "assets/echoes_of_the_past_thumbnail.jpg",
+    actionThumbnail: "assets/echoes_thumb_2.jpg",
+    gddPdfUrl: "assets/docs/ECHOES_OF_THE_PAST_GDD.pdf",
+    canvasEffect: "vulkan",
+    stats: {
+      fps: "60 FPS on PC",
+      codeLines: "Modular C# Reality Systems",
+      entities: "8 Anomaly States & 3 Clinic Zones"
+    },
+    whatIBuilt: [
+      "Reality Lock Camera (USP): Programmed the primary investigation camera allowing players to detect anomalies, capture evidence, and permanently lock object states.",
+      "3-Zone Clinic Level Design: Designed the layout and player guidance across Entrance + Reception (Tutorial), Patient Ward (Investigation), and Echo Room (Finale).",
+      "Dynamic Anomaly State Engine: Built 6-8 distinct environmental, perceptual, and impossible anomalies (duplicate items, flickering lights, wrong reflections, blood apparitions).",
+      "Memory Echo & Reactive Audio: Engineered reactive audio cues (whispers, static, echoed dialogue) that modulate intensity based on player anomaly choices.",
+      "First-Person Interaction System: Developed smooth player movement, note/evidence examination, interactive doors, and contextual UI tooltips.",
+      "Complete 11-Section Game Design Document: Authored comprehensive GDD outlining core fantasy, puzzle architecture, 3-act narrative, and strict scope limits."
+    ],
+    technicalBreakdown: {
+      title: "Reality Lock Anomaly State Controller (C#)",
+      explanation: "Manages dual-state object entities (State A: Normal, State B: Anomaly). When photographed via the Reality Camera, the selected state is permanently locked into the scene hierarchy with audio-visual glitch feedbacks.",
+      code: `// Echoes of the Past - Reality Lock Anomaly Engine
+public class RealityAnomalyNode : MonoBehaviour {
+    [Header("State Geometry & Materials")]
+    [SerializeField] private GameObject stateANormal;
+    [SerializeField] private GameObject stateBAnomaly;
+    [SerializeField] private AudioSource distortionAudio;
+    [SerializeField] private ParticleSystem glitchVFX;
+
+    private bool isLocked = false;
+    private bool currentIsAnomaly = false;
+
+    public bool IsLocked => isLocked;
+
+    // Called when captured through the Investigation Camera
+    public void LockCurrentRealityState() {
+        if (isLocked) return;
+        isLocked = true;
+
+        if (distortionAudio) distortionAudio.Play();
+        if (glitchVFX) glitchVFX.Play();
+
+        // Permanentize chosen state
+        stateANormal.SetActive(!currentIsAnomaly);
+        stateBAnomaly.SetActive(currentIsAnomaly);
+
+        RealityManager.Instance.OnAnomalyResolved(this, currentIsAnomaly);
+    }
+
+    public void ToggleStatePreview(bool showAnomaly) {
+        if (isLocked) return;
+        currentIsAnomaly = showAnomaly;
+        stateANormal.SetActive(!showAnomaly);
+        stateBAnomaly.SetActive(showAnomaly);
+    }
+}`
+    },
+    challengeSolution: {
+        problem: "Simultaneous dual-mesh state toggling caused lightmap baking seams and sudden shadow pop-in during camera zoom inspection.",
+        solution: "Implemented asynchronous material alpha dithering shaders and unified reflection probes across anomaly bounds, preventing visual jarring.",
+        result: "Seamless, unsettling reality shifts that maintain high atmospheric tension without rendering artifacts."
+    }
   }
 ];
 
@@ -253,6 +331,7 @@ class ProjectsManager {
           if (this.currentFilter === 'unreal') return p.engine.toLowerCase().includes('unreal');
           if (this.currentFilter === 'mobile') return p.platform.toLowerCase().includes('android') || p.platform.toLowerCase().includes('mobile');
           if (this.currentFilter === 'pc') return p.platform.toLowerCase().includes('pc');
+          if (this.currentFilter === 'team') return p.team.toLowerCase().includes('team') || p.tags.some(t => t.toLowerCase().includes('team'));
           return true;
         });
 

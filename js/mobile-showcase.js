@@ -296,6 +296,83 @@ class MobileShowcaseController {
         });
       }
     }
+
+    // Echoes of the Past GDD Modal
+    const openEchoesGddBtns = document.querySelectorAll('.btn-open-echoes-gdd');
+    const echoesGddModal = document.getElementById('echoes-gdd-modal');
+    const closeEchoesGddBtn = document.getElementById('btn-close-echoes-gdd');
+
+    if (openEchoesGddBtns) {
+      openEchoesGddBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          if (echoesGddModal) {
+            echoesGddModal.classList.add('open');
+            document.body.style.overflow = 'hidden';
+            if (window.soundFX) window.soundFX.playPowerUp();
+          }
+        });
+      });
+    }
+
+    if (closeEchoesGddBtn && echoesGddModal) {
+      closeEchoesGddBtn.addEventListener('click', () => {
+        echoesGddModal.classList.remove('open');
+        document.body.style.overflow = '';
+        if (window.soundFX) window.soundFX.playClick();
+      });
+
+      echoesGddModal.addEventListener('click', (e) => {
+        if (e.target === echoesGddModal) {
+          echoesGddModal.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+      });
+    }
+
+    // Echoes of the Past Video Controls
+    const echoesVideo = document.getElementById('echoes-video');
+    const echoesPlayBtn = document.getElementById('btn-echoes-play');
+    const echoesAudioBtn = document.getElementById('btn-echoes-audio');
+    const echoesRestartBtn = document.getElementById('btn-echoes-restart');
+
+    if (echoesVideo) {
+      echoesVideo.play().catch(() => {
+        console.log("Echoes Autoplay waiting for interaction");
+      });
+
+      if (echoesPlayBtn) {
+        echoesPlayBtn.addEventListener('click', () => {
+          if (echoesVideo.paused) {
+            echoesVideo.play();
+            echoesPlayBtn.innerHTML = '⏸️ PAUSE';
+            echoesPlayBtn.classList.add('active');
+          } else {
+            echoesVideo.pause();
+            echoesPlayBtn.innerHTML = '▶️ PLAY';
+            echoesPlayBtn.classList.remove('active');
+          }
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+
+      if (echoesAudioBtn) {
+        echoesAudioBtn.addEventListener('click', () => {
+          echoesVideo.muted = !echoesVideo.muted;
+          echoesAudioBtn.classList.toggle('active', !echoesVideo.muted);
+          echoesAudioBtn.innerHTML = echoesVideo.muted ? '🔇 MUTED' : '🔊 AUDIO';
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+
+      if (echoesRestartBtn) {
+        echoesRestartBtn.addEventListener('click', () => {
+          echoesVideo.currentTime = 0;
+          echoesVideo.play();
+          if (window.soundFX) window.soundFX.playClick();
+        });
+      }
+    }
   }
 }
 

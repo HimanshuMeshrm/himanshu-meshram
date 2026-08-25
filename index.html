@@ -461,13 +461,123 @@
       </div>
     </div>
 
+    <!-- Premier Spotlight 4: Echoes of the Past (Unity 3D / Team Project) -->
+    <div class="mobile-showcase-grid" style="margin-bottom: 3.5rem;">
+      <!-- Left Column: Desktop Cinema Frame & Video Player -->
+      <div class="cyber-phone-container">
+        <div class="cyber-desktop-mockup" style="border: 2px solid rgba(0, 210, 255, 0.4); border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 0 30px rgba(0, 210, 255, 0.2);">
+          <div style="background: #111; padding: 0.5rem 0.8rem; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1);">
+            <div style="display: flex; gap: 6px;">
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #ff5f56; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #ffbd2e; display: inline-block;"></span>
+              <span style="width: 10px; height: 10px; border-radius: 50%; background: #27c93f; display: inline-block;"></span>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #00d2ff;">UNITY 3D // FIRST-PERSON PSYCHOLOGICAL HORROR</span>
+          </div>
+          
+          <div style="position: relative; width: 100%; aspect-ratio: 16/9; background: #000;">
+            <video id="echoes-video" class="phone-gameplay-video" src="assets/videos/echoes_of_the_past_gameplay.mp4" poster="assets/echoes_of_the_past_thumbnail.jpg" loop playsinline muted autoplay style="width: 100%; height: 100%; object-fit: cover;"></video>
+            <div class="ue5-badge-indicator" style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.75); border: 1px solid #00d2ff; color: #00d2ff; padding: 0.25rem 0.6rem; font-family: var(--font-mono); font-size: 0.72rem; border-radius: 4px;">🎮 TEAM OF 4 SHOWCASE</div>
+          </div>
+        </div>
+
+        <!-- Desktop Controls Bar -->
+        <div class="phone-controls-bar" style="margin-top: 0.75rem;">
+          <button id="btn-echoes-play" class="phone-ctrl-btn active" title="Play / Pause Video">
+            ⏸️ PAUSE
+          </button>
+          <button id="btn-echoes-audio" class="phone-ctrl-btn" title="Toggle Sound">
+            🔇 MUTED
+          </button>
+          <button id="btn-echoes-restart" class="phone-ctrl-btn" title="Restart Gameplay Loop">
+            🔄 REPLAY
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Column: Echoes of the Past GDD Deep Dive & Team Highlights -->
+      <div class="cyber-card" style="padding: 2.25rem; border-color: rgba(0, 210, 255, 0.25);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <span class="tech-pill" style="border-color: #00d2ff; color: #00d2ff;">🎮 Unity 3D / C#</span>
+            <span class="tech-pill" style="border-color: var(--accent-primary); color: var(--accent-primary);">👥 Team of 4 (Team Badies)</span>
+            <span class="tech-pill" style="border-color: #27c93f; color: #27c93f;">🛠️ Programmer &amp; Level Designer</span>
+            <span class="tech-pill">👁️ Psychological Horror</span>
+          </div>
+          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #00d2ff;">GDD VERIFIED ✓</span>
+        </div>
+
+        <h3 style="font-family: var(--font-display); font-size: 1.35rem; color: var(--text-primary); margin-bottom: 0.75rem;">
+          Echoes of the Past // Reality Lock Investigation
+        </h3>
+        <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.25rem;">
+          A first-person psychological horror and investigation experience where you explore the abandoned St. Aurora Restoration Clinic. Using a specialized <strong>Reality Lock Camera</strong>, you detect impossible anomalies and permanently lock reality into your chosen state—deciding which version of the past becomes real.
+        </p>
+
+        <!-- Team Credits Banner -->
+        <div style="background: rgba(0, 210, 255, 0.05); border: 1px solid rgba(0, 210, 255, 0.2); border-radius: 6px; padding: 0.85rem 1rem; margin-bottom: 1.25rem;">
+          <div style="font-family: var(--font-mono); font-size: 0.72rem; color: #00d2ff; text-transform: uppercase; margin-bottom: 0.4rem; letter-spacing: 0.5px;">TEAM CREDITS (TEAM BADIES):</div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.4rem; font-size: 0.8rem; color: var(--text-secondary);">
+            <div>• <strong style="color: #fff;">Himanshu Meshram:</strong> Programmer &amp; Level Designer</div>
+            <div>• <strong style="color: #fff;">Advait Rege:</strong> Game Designer &amp; Level Designer</div>
+            <div>• <strong style="color: #fff;">Shreyash Shejwal:</strong> Programmer</div>
+            <div>• <strong style="color: #fff;">Shubham Gurav:</strong> Technical Designer &amp; Programmer</div>
+          </div>
+        </div>
+
+        <!-- 4 GDD Highlight Cards -->
+        <div class="gdd-features-grid">
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">📸</div>
+            <h4 class="gdd-feature-title">Reality Lock Camera</h4>
+            <p class="gdd-feature-desc">Detect dual-state anomalies (State A vs. State B) and permanently lock chosen reality states.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">🗺️</div>
+            <h4 class="gdd-feature-title">3-Zone Level Design</h4>
+            <p class="gdd-feature-desc">Interconnected layout designed across Entrance/Reception (Tutorial), Patient Ward, and Echo Room finale.</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">👻</div>
+            <h4 class="gdd-feature-title">Dynamic Anomaly Engine</h4>
+            <p class="gdd-feature-desc">6-8 environmental, perceptual, and impossible anomalies (duplicate items, wrong reflections, blood apparitions).</p>
+          </div>
+
+          <div class="gdd-feature-card">
+            <div class="gdd-feature-icon">🔊</div>
+            <h4 class="gdd-feature-title">Memory Echoes &amp; Audio</h4>
+            <p class="gdd-feature-desc">Reactive audio distortion (whispers, static, echoed dialogue) and scripted memory reconstruction sequences.</p>
+          </div>
+        </div>
+
+        <!-- Action / Download Buttons -->
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+          <a href="assets/docs/ECHOES_OF_THE_PAST_GDD.pdf" download="ECHOES_OF_THE_PAST_GDD.pdf" class="cyber-btn" style="background: rgba(0, 210, 255, 0.15); border-color: #00d2ff; color: #00d2ff; text-decoration: none;">
+            DOWNLOAD GDD (.PDF) 📄
+          </a>
+          <button class="cyber-btn btn-secondary btn-open-echoes-gdd">
+            READ GDD ONLINE 📖
+          </button>
+          <a href="https://himanshumeshrm.itch.io/" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            PLAY ON ITCH.IO 🕹️
+          </a>
+          <a href="https://github.com/HimanshuMeshrm" target="_blank" class="cyber-btn btn-secondary" style="text-decoration: none;">
+            GITHUB REPO 💻
+          </a>
+        </div>
+      </div>
+    </div>
+
     <!-- Filter Bar -->
     <div class="projects-filter-bar" style="margin-bottom: 2rem;">
-      <button class="filter-btn active" data-filter="all">ALL PROJECTS (3)</button>
-      <button class="filter-btn" data-filter="unity">UNITY / C# (2)</button>
+      <button class="filter-btn active" data-filter="all">ALL PROJECTS (4)</button>
+      <button class="filter-btn" data-filter="unity">UNITY / C# (3)</button>
       <button class="filter-btn" data-filter="unreal">UNREAL ENGINE 5 (1)</button>
-      <button class="filter-btn" data-filter="mobile">MOBILE</button>
-      <button class="filter-btn" data-filter="pc">PC (2)</button>
+      <button class="filter-btn" data-filter="mobile">MOBILE (1)</button>
+      <button class="filter-btn" data-filter="pc">PC (3)</button>
+      <button class="filter-btn" data-filter="team">GROUP / TEAM (1)</button>
     </div>
 
     <!-- Projects Grid -->
@@ -749,6 +859,15 @@
           <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.4rem;">Manipulate time to solve hazards, platforms, and laser puzzles.</p>
         </div>
         <a href="#projects-section" class="cyber-btn" style="padding: 0.5rem 1rem; font-size: 0.75rem; text-decoration: none; white-space: nowrap; background: rgba(255, 170, 0, 0.15); border-color: #ffaa00; color: #ffbb33;">▶ SHOWCASE</a>
+      </div>
+
+      <div class="cyber-card arcade-card-row" style="border-color: rgba(0, 210, 255, 0.3);">
+        <div>
+          <div style="font-family: var(--font-display); font-weight: 700; color: #00d2ff; font-size: 1.1rem;">Echoes of the Past</div>
+          <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);">Unity 3D · PC (Psychological Horror) · Team of 4</span>
+          <p style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 0.4rem;">Investigate shifting clinic anomalies and lock reality with a camera.</p>
+        </div>
+        <a href="#projects-section" class="cyber-btn" style="padding: 0.5rem 1rem; font-size: 0.75rem; text-decoration: none; white-space: nowrap; background: rgba(0, 210, 255, 0.15); border-color: #00d2ff; color: #00d2ff;">▶ SHOWCASE</a>
       </div>
 
       <div class="cyber-card arcade-card-row" style="border-color: rgba(255, 107, 0, 0.3);">
@@ -1535,6 +1654,135 @@
     </div>
   </div>
 
+  <!-- Modal: Echoes of the Past GDD Document -->
+  <div id="echoes-gdd-modal" class="gdd-modal-overlay">
+    <div class="gdd-modal-content" style="border-color: rgba(0, 210, 255, 0.4); box-shadow: 0 25px 60px rgba(0,0,0,0.9), 0 0 35px rgba(0, 210, 255, 0.3);">
+      <div class="gdd-modal-header" style="background: rgba(0, 210, 255, 0.08); border-bottom-color: rgba(0, 210, 255, 0.25);">
+        <div>
+          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #00d2ff; letter-spacing: 1px;">TEAM BADIES // OFFICIAL GAME DESIGN DOCUMENT</span>
+          <h3 style="font-family: var(--font-display); font-size: 1.25rem; color: #fff; margin-top: 0.25rem;">ECHOES OF THE PAST — GDD &amp; TECHNICAL SPECIFICATIONS</h3>
+        </div>
+        <div style="display: flex; gap: 0.75rem; align-items: center;">
+          <a href="assets/docs/ECHOES_OF_THE_PAST_GDD.pdf" download="ECHOES_OF_THE_PAST_GDD.pdf" class="cyber-btn" style="padding: 0.45rem 0.9rem; font-size: 0.75rem; background: rgba(0, 210, 255, 0.2); border-color: #00d2ff; color: #00d2ff; text-decoration: none;">
+            DOWNLOAD .PDF ⬇️
+          </a>
+          <button id="btn-close-echoes-gdd" class="hud-icon-btn" style="width: 32px; height: 32px; font-size: 1.1rem;" title="Close Modal">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="gdd-modal-body">
+        <!-- Team Credits Block -->
+        <div style="background: rgba(0, 210, 255, 0.06); border: 1px solid rgba(0, 210, 255, 0.2); border-radius: 6px; padding: 1rem 1.25rem; margin-bottom: 1.75rem;">
+          <h4 style="font-family: var(--font-display); font-size: 0.95rem; color: #00d2ff; margin-bottom: 0.6rem;">👥 Development Team (Team Badies)</h4>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.5rem; font-size: 0.85rem; color: var(--text-secondary);">
+            <div>• <strong style="color: #fff;">Himanshu Meshram:</strong> Programmer &amp; Level Designer</div>
+            <div>• <strong style="color: #fff;">Advait Rege:</strong> Game Designer &amp; Level Designer</div>
+            <div>• <strong style="color: #fff;">Shreyash Shejwal:</strong> Programmer</div>
+            <div>• <strong style="color: #fff;">Shubham Gurav:</strong> Technical Designer &amp; Programmer</div>
+          </div>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #00d2ff;">1. High-Level Overview</div>
+          <table style="width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 1rem;">
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #00d2ff; width: 140px;">Game Title:</td><td style="padding: 0.4rem; color: #fff;">Echoes of the Past</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #00d2ff;">Genre:</td><td style="padding: 0.4rem; color: #fff;">First-Person Psychological Horror / Investigation</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #00d2ff;">Engine &amp; Platform:</td><td style="padding: 0.4rem; color: #fff;">Unity 3D / C# · PC (Windows)</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #00d2ff;">Target Playtime:</td><td style="padding: 0.4rem; color: #fff;">25 – 30 Minutes</td></tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);"><td style="padding: 0.4rem; color: #00d2ff;">Team Size:</td><td style="padding: 0.4rem; color: #fff;">4 Developers (Team Badies)</td></tr>
+          </table>
+          <p><strong>Core Concept:</strong> You play as a detective sent to investigate the abandoned St. Aurora Restoration Clinic where reality itself is unstable. Shifting between impossible environmental states, the player uses a specialized investigation camera to detect anomalies, capture evidence, and lock reality into a chosen permanent state.</p>
+          <p style="background: rgba(0, 210, 255, 0.08); padding: 0.75rem 1rem; border-left: 3px solid #00d2ff; color: #fff;">
+            <em>“You are not just investigating the past… You are deciding which version of it becomes real.”</em>
+          </p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #00d2ff;">2. Design Pillars</div>
+          <ul>
+            <li><strong>Investigation-Driven Gameplay:</strong> Deep observation, spatial deduction, and contextual environmental scanning drive forward progression.</li>
+            <li><strong>Reality Manipulation (USP):</strong> The player’s photographic choices alter the environment permanently between normal and distorted states.</li>
+            <li><strong>Psychological Horror:</strong> High tension built through psychological uncertainty, distorted perceptions, and auditory paranoia rather than cheap jump scares.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #00d2ff;">3. Narrative Arc &amp; 3-Act Structure</div>
+          <ul>
+            <li><strong>Act 1 — Arrival (0–5 min):</strong> Player arrives at the St. Aurora Clinic reception. Mechanics onboarding, basic movement, note reading, and first camera anomaly detection.</li>
+            <li><strong>Act 2 — Investigation (5–20 min):</strong> Explore the desolate patient ward. Escalating frequency of environmental anomalies, impossible geometry, audio logs, and first memory echo sequences.</li>
+            <li><strong>Act 3 — Revelation (20–30 min):</strong> Enter the Echo Room climax. Reality breakdown, high visual distortion, final multi-anomaly reconstruction puzzle, and narrative resolution.</li>
+          </ul>
+          <p><strong>Narrative Twist:</strong> By capturing and locking anomalies to force open doors, the detective realizes they may have preserved a manufactured, false version of history.</p>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #00d2ff;">4. Core Mechanics &amp; Controls</div>
+          <table style="width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.85rem; margin-top: 0.5rem;">
+            <thead>
+              <tr style="border-bottom: 1px solid var(--border-color); color: #00d2ff; text-align: left;">
+                <th style="padding: 0.5rem;">Input</th>
+                <th style="padding: 0.5rem;">System</th>
+                <th style="padding: 0.5rem;">Function</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);"><td style="padding: 0.5rem; color: #fff;">WASD / Mouse</td><td style="padding: 0.5rem;">Locomotion</td><td style="padding: 0.5rem;">First-person navigation and smooth camera look</td></tr>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);"><td style="padding: 0.5rem; color: #00d2ff;">Right Mouse</td><td style="padding: 0.5rem;">Camera Viewfinder</td><td style="padding: 0.5rem;">Raises investigation camera to reveal hidden reality states</td></tr>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);"><td style="padding: 0.5rem; color: #00d2ff;">Left Mouse</td><td style="padding: 0.5rem;">Reality Lock (Shutter)</td><td style="padding: 0.5rem;">Permanently locks targeted anomaly into selected state</td></tr>
+              <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);"><td style="padding: 0.5rem; color: #fff;">E Key</td><td style="padding: 0.5rem;">Interaction</td><td style="padding: 0.5rem;">Inspects notes, opens clinic doors, interacts with artifacts</td></tr>
+              <tr><td style="padding: 0.5rem; color: #fff;">Left Shift</td><td style="padding: 0.5rem;">Sprint / Fast Walk</td><td style="padding: 0.5rem;">Accelerated traversal through long corridors</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #00d2ff;">5. Reality Lock Camera System (USP)</div>
+          <p>The central pillar of the game. When raising the investigation camera:</p>
+          <ul>
+            <li><strong>Detection:</strong> Viewfinder highlights unstable object anomalies through subtle chromatic aberration and audio hums.</li>
+            <li><strong>State Alternation:</strong> Anomaly objects oscillate between <em>State A (Normal Clinic)</em> and <em>State B (Distorted Clinic)</em>.</li>
+            <li><strong>Permanent Lock:</strong> Snapping a photograph locks the active state into the physics and visual scene permanently.</li>
+            <li><strong>Sensory Feedback:</strong> Accompanied by camera flash, spatial audio static, and brief post-processing glitch distortion.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #00d2ff;">6. Anomaly Classification System</div>
+          <ul>
+            <li><strong>Environmental Anomalies:</strong> Displaced surgical furniture, doors slightly ajar, flickering overhead fluorescent tubes.</li>
+            <li><strong>Impossible Objects:</strong> Duplicated medical equipment, shifting bloodstain decals on walls, floating medical clipboards.</li>
+            <li><strong>Perceptual Distortions:</strong> Mirrors displaying incorrect angles/reflections, shadows moving without light source movement.</li>
+            <li><strong>Scope Limit:</strong> Controlled density of 2–3 interactive anomalies per room to maximize atmospheric pacing.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #00d2ff;">7. Level Design &amp; Architectural Flow</div>
+          <p>Designed by <strong>Himanshu Meshram</strong> and <strong>Advait Rege</strong>:</p>
+          <ul>
+            <li><strong>Linear with Circular Hubs:</strong> Tight corridor navigation connected by central nurse stations to maintain high player tension and clear navigation paths.</li>
+            <li><strong>Controlled Sightlines:</strong> Strategic 90-degree corner turns and frosted glass clinic partitions to allow sound design to anticipate visual reveals.</li>
+            <li><strong>Light Pacing:</strong> Intermittent pockets of flickering warm incandescent light contrasted against pitch-black examination rooms.</li>
+          </ul>
+        </div>
+
+        <div class="gdd-chapter">
+          <div class="gdd-chapter-title" style="color: #00d2ff;">8. Audio &amp; Environmental Art Direction</div>
+          <p><strong>Audio Design:</strong> Dynamic multi-track atmospheric engine with wind whistling through broken clinic windows, metallic pipe groans, binaural whispering, and high-frequency tinnitus on anomaly locks.<br>
+          <strong>Visual Direction:</strong> Gritty, desaturated realism with high-contrast shadows, volumetric dust motes, and abandoned 1980s medical aesthetics.</p>
+        </div>
+
+        <div class="gdd-chapter" style="border-bottom: none; margin-bottom: 0;">
+          <div class="gdd-chapter-title" style="color: #00d2ff;">9. Technical Implementation &amp; Architecture</div>
+          <p>Engineered using <strong>Unity 3D and C#</strong> featuring decoupled anomaly state controllers, custom post-process render passes, event-driven audio managers, and zero-allocation first-person player kinematics.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Interactive Technical Resume Viewer Modal -->
   <div id="resume-modal" class="gdd-modal-overlay">
     <div class="gdd-modal-content" style="max-width: 920px; height: 90vh;">
@@ -1620,7 +1868,7 @@
             </div>
 
             <!-- Time Shards -->
-            <div>
+            <div style="margin-bottom: 0.75rem;">
               <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700; color: #0f172a;">
                 <span>Time Shards — <span style="color: #ea580c; font-weight: 600;">Unity 3D | C# | PC 3D Isometric</span></span>
                 <span style="font-size: 0.78rem; color: #64748b;">Solo Developer</span>
@@ -1629,6 +1877,19 @@
                 <li>Created 3D isometric puzzle-action game with polymorphic <code>ITimeManipulatable</code> interface decoupling time control from physics.</li>
                 <li>Engineered temporal abilities: Saw Blade Stasis (Q), Platform Mid-Air Freezing (E), and 3-Shard Laser Barrier Unlock (F).</li>
                 <li>Built enemy drone AI with NavMesh patrol/pursuit states, custom raycast projectile shooting, and interactive health/energy HUDs.</li>
+              </ul>
+            </div>
+
+            <!-- Echoes of the Past -->
+            <div>
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700; color: #0f172a;">
+                <span>Echoes of the Past — <span style="color: #ea580c; font-weight: 600;">Unity 3D | C# | PC Psychological Horror</span></span>
+                <span style="font-size: 0.78rem; color: #64748b;">Programmer &amp; Level Designer (Team of 4)</span>
+              </div>
+              <ul style="font-size: 0.78rem; color: #334155; line-height: 1.5; margin: 0.25rem 0 0 1.2rem; padding: 0;">
+                <li>Engineered Reality Lock Camera mechanism detecting dual-state anomalies and permanently locking chosen reality states.</li>
+                <li>Co-designed 3-zone psychological clinic layout (Reception Tutorial, Patient Ward, and Echo Room finale) with controlled atmospheric tension.</li>
+                <li>Integrated dynamic environmental/perceptual anomaly state switching and reactive audio distortion systems.</li>
               </ul>
             </div>
           </div>
@@ -1658,7 +1919,7 @@
             <div style="font-size: 0.78rem; color: #64748b; margin-bottom: 0.4rem;">Seamedu School of Pro-Expressionism, Mumbai, India</div>
             <ul style="font-size: 0.78rem; color: #334155; line-height: 1.5; margin: 0 0 0 1.2rem; padding: 0;">
               <li><strong>Game Jams:</strong> Global Game Jam &amp; GMTK Game Jam participant — delivered complete prototypes within 48-hour sprints.</li>
-              <li><strong>Playable Portfolio:</strong> 3+ published builds across Android APK and PC Windows on Itch.io.</li>
+              <li><strong>Playable Portfolio:</strong> 4+ published builds across Android APK and PC Windows on Itch.io.</li>
             </ul>
           </div>
 

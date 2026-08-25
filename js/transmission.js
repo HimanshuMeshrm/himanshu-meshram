@@ -190,10 +190,17 @@ FEATURED PROJECTS & CASE STUDIES
    • Implemented mechanical drone combat encounters and 3-shard level progression objective loop.
    • Authored complete 50-section Game Design Document outlining puzzle design and technical specs.
 
+4. Echoes of the Past — Unity 3D / C# / PC (Psychological Horror)
+   Role: Programmer & Level Designer (Team of 4 — Team Badies)
+   • Engineered core Reality Lock Camera detecting dual-state anomalies and permanently locking reality states.
+   • Co-designed 3-zone clinic environment (Reception, Patient Ward, Echo Room) with controlled tension pacing.
+   • Programmed dynamic anomaly state-switching, reactive audio distortion, and first-person kinematic controllers.
+   • Co-authored complete 11-section Game Design Document detailing reality manipulation pillars and puzzles.
+
 -----------------------------------------------------
 ACADEMIC & JAM ACHIEVEMENTS
 -----------------------------------------------------
-• Published playable indie demos on Itch.io
+• Published 4+ playable indie builds across PC & Android on Itch.io
 • Active participant in Global Game Jam & GMTK Jam
 • Winner of College Game Design Showcase (2025)
 =====================================================`;
