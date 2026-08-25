@@ -101,33 +101,45 @@ class TransmissionPortal {
   }
 
   submitTransmission() {
-    const codename = document.getElementById('tx-codename').value;
-    const email = document.getElementById('tx-email').value;
-    const msg = document.getElementById('tx-message').value;
+    const codename = document.getElementById('tx-codename').value.trim();
+    const email = document.getElementById('tx-email').value.trim();
+    const msg = document.getElementById('tx-message').value.trim();
 
     if (!codename || !email || !msg) {
-      alert("Please fill in all mission transmission fields.");
+      alert("Please fill in all transmission fields (Name, Email, and Message).");
       return;
     }
 
     if (this.statusElem) {
-      this.statusElem.textContent = "ENCRYPTING & TRANSMITTING PACKET...";
+      this.statusElem.textContent = "ENCRYPTING & OPENING EMAIL CLIENT...";
       this.statusElem.style.color = "var(--accent-primary)";
     }
 
     if (window.soundFX) window.soundFX.playAchievement();
 
+    const recipient = "himanshumeshram.gamedev@gmail.com";
+    const subject = encodeURIComponent(`Game Dev Inquiry / Opportunity from ${codename}`);
+    const bodyContent = `Hi Himanshu,\n\n${msg}\n\n-------------------------\nSender Name / Studio: ${codename}\nSender Email: ${email}\nSent via Portfolio Contact Station`;
+    const body = encodeURIComponent(bodyContent);
+
+    const mailtoUrl = `mailto:${recipient}?subject=${subject}&body=${body}`;
+
     setTimeout(() => {
+      // Trigger default email app (Gmail, Outlook, Apple Mail, etc.)
+      window.location.href = mailtoUrl;
+
       if (this.statusElem) {
-        this.statusElem.textContent = "TRANSMISSION DISPATCHED TO HIMANSHU MESHRAM! 🚀";
+        this.statusElem.textContent = "EMAIL CLIENT LAUNCHED! 🚀 SENDING TO HIMANSHU";
         this.statusElem.style.color = "#39ff14";
       }
+
       if (window.achievementSystem) {
         window.achievementSystem.addXP(50);
-        window.achievementSystem.showToast("Transmission Logged", `Message from ${codename} dispatched to Himanshu.`);
+        window.achievementSystem.showToast("Email Launched", `Opening mail client to send message to Himanshu Meshram.`);
       }
+
       this.form.reset();
-    }, 1000);
+    }, 500);
   }
 
   generateAndDownloadCV() {
