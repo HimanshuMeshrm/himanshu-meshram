@@ -111,35 +111,55 @@ class TransmissionPortal {
     }
 
     if (this.statusElem) {
-      this.statusElem.textContent = "ENCRYPTING & OPENING EMAIL CLIENT...";
+      this.statusElem.textContent = "SENDING DIRECTLY TO HIMANSHU'S GMAIL...";
       this.statusElem.style.color = "var(--accent-primary)";
     }
 
     if (window.soundFX) window.soundFX.playAchievement();
 
-    const recipient = "himanshumeshram.gamedev@gmail.com";
-    const subject = encodeURIComponent(`Game Dev Inquiry / Opportunity from ${codename}`);
-    const bodyContent = `Hi Himanshu,\n\n${msg}\n\n-------------------------\nSender Name / Studio: ${codename}\nSender Email: ${email}\nSent via Portfolio Contact Station`;
-    const body = encodeURIComponent(bodyContent);
+    const payload = {
+      name: codename,
+      email: email,
+      message: msg,
+      _subject: `New Game Dev Portfolio Message from ${codename}`,
+      _template: "table"
+    };
 
-    const mailtoUrl = `mailto:${recipient}?subject=${subject}&body=${body}`;
-
-    setTimeout(() => {
-      // Trigger default email app (Gmail, Outlook, Apple Mail, etc.)
-      window.location.href = mailtoUrl;
-
+    fetch("https://formsubmit.co/ajax/himanshumeshram.gamedev@gmail.com", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json"
+      },
+      body: JSON.stringify(payload)
+    })
+    .then(response => response.json())
+    .then(data => {
       if (this.statusElem) {
-        this.statusElem.textContent = "EMAIL CLIENT LAUNCHED! 🚀 SENDING TO HIMANSHU";
+        this.statusElem.textContent = "MESSAGE DELIVERED TO HIMANSHU'S GMAIL INBOX! 🚀";
         this.statusElem.style.color = "#39ff14";
       }
 
       if (window.achievementSystem) {
         window.achievementSystem.addXP(50);
-        window.achievementSystem.showToast("Email Launched", `Opening mail client to send message to Himanshu Meshram.`);
+        window.achievementSystem.showToast("Message Sent", `Delivered to himanshumeshram.gamedev@gmail.com`);
       }
 
       this.form.reset();
-    }, 500);
+    })
+    .catch(error => {
+      console.warn("Direct API fallback to web Gmail:", error);
+      // Fallback: Open Gmail Web directly in browser (no Outlook desktop app)
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=himanshumeshram.gamedev@gmail.com&su=${encodeURIComponent("Game Dev Opportunity / Inquiry from " + codename)}&body=${encodeURIComponent("Hi Himanshu,\n\n" + msg + "\n\nFrom: " + codename + " (" + email + ")")}`;
+      window.open(gmailUrl, "_blank");
+
+      if (this.statusElem) {
+        this.statusElem.textContent = "OPENED GMAIL IN BROWSER! ✅";
+        this.statusElem.style.color = "#39ff14";
+      }
+
+      this.form.reset();
+    });
   }
 
   generateAndDownloadCV() {
